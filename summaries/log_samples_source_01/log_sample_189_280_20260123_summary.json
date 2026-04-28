@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_189_280_20260123.json",
+  "summary": "Total event volume reached 260 entries within a 14-minute window, exhibiting high velocity characterized by rapid interface state transitions. LINEPROTO-5-UPDOWN events comprise approximately 65% of the data, followed by PTP-6-PORT_STATE_CHANGE and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE messages which collectively account for 25% of the volume. The leaf-router-switch lf06.lax1 represents the highest impact density, recording continuous status cycles across Ethernet8, Ethernet9, and Ethernet40. The scale of activity encompasses 22 unique entities across 14 geographical sites, affecting core-switch, leaf-router, and transit-router roles. Recurring patterns include severity 6 TCP bad authentication messages regarding MD5 digests on core routers tr01.sea and tr01.sfg, alongside severity 3 process management warnings for the 'PhyIsland' agent on device legacy01.min and host flapping indicators at the nyc1 site.",
+  "record_count": 2007,
+  "generated_at": "2026-01-24T10:36:10.005685+00:00"
+}

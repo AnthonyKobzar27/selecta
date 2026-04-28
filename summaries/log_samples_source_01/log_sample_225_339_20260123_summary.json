@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_225_339_20260123.json",
+  "summary": "232 network events were recorded across 46 unique devices within a 12-minute window, characterized by sustained high-velocity state transitions. Interface line protocol changes (LINEPROTO-5-UPDOWN) represent the primary activity at approximately 68% of total volume, followed by spanning tree configuration changes (16%) and PTP port state transitions (10%). Activity is most dense at the chc, laa, and lax1 sites, specifically involving devices `lf02.chc`, `lf13.laa`, and `lf06.lax1`, which show recurring patterns of alternating interface states concurrent with root guard activations and PTP state transitions. While the majority of logs reflect low-severity indicators at levels 5 and 6, the data contains severity 3 notifications involving link-down events on `phisw23-9k-c5-02-boh` and repeated process restart delays for the 'PhyIsland-FixedSystem' agent on `legacy01.min`. Other observable patterns include MD5 digest authentication mismatches at the sea and sfg sites, host flapping on `lf01.chr.aaa`, and frequent hardware flow tracker sensor toggling on nyc1 access switches.",
+  "record_count": 1392,
+  "generated_at": "2026-01-24T10:48:16.655444+00:00"
+}

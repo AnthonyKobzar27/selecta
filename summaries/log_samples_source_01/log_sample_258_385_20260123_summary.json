@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_258_385_20260123.json",
+  "summary": "This 9-minute log window contains 231 total events, reflecting a high-velocity period of network activity across 34 unique devices. The dataset is dominated by LINEPROTO state transitions (approximately 72%) and SPANTREE root guard configuration updates (approximately 15%). The leaf-router-switch `lf06.lax1` and core-switch `lf02.chc` represent the highest impact density, generating frequent \"up\" and \"down\" line protocol logs for Ethernet interfaces 8, 9, and 39. Observable patterns include recurring MD5 authentication digest failures on core routers `tr01.sea` and `tr01.sfg`, PTP port state fluctuations between Master and Disabled roles at the `ari` and `sdp` sites, and periodic hardware flow tracker inactivity on NYC-based layer-2 switches. Additionally, the data captures multiple initialization attempts for the \"PhyIsland-FixedSystem\" agent on `legacy01.min`, accompanied by a process manager delay notification.",
+  "record_count": 800,
+  "generated_at": "2026-01-24T10:59:47.318699+00:00"
+}

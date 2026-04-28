@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_042_052_20260123.json",
+  "summary": "Log activity in this 13-minute window consists of 231 total events, representing a high-velocity peaking trend. The data is dominated by UPDOWN interface state transitions (65%), followed by ROOTGUARD_CONFIG_CHANGE (15%) and PTP PORT_STATE_CHANGE events (15%). The leaf-router-switch lf06.lax1 is the most active source, while the overall impact spans 32 unique entities across multiple sites including lax1, laa, chc, tex, and nyc1. Observable patterns include high-frequency line protocol state changes on specific interfaces—most notably Ethernet30, Ethernet39, and Ethernet9—which frequently trigger corresponding Spanning Tree root guard enabled messages and PTP transitions between Master and Disabled states. Technical indicators also include severity 3 PROCESS_DELAYRESTART messages for the 'PhyIsland-FixedSystem' on legacy01.min and informational BADAUTH MD5 digest notifications on core transit routers.",
+  "record_count": 1685,
+  "generated_at": "2026-01-24T09:42:18.275710+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_070_094_20260123.json",
+  "summary": "A total of 300 network events were logged over a 17-minute window, reflecting high activity across 16 unique sites and 32 distinct devices. LINEPROTO-5-UPDOWN transitions constitute the dominant event type at approximately 68%, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (15%) and PTP-6-PORT_STATE_CHANGE (10%). Impact density is highest at the lax1 site, primarily driven by the leaf-router-switch lf06.lax1, which exhibits frequent interface state changes on Ethernet9 and Ethernet8. Observable data patterns reveal rapid interface cycling—specifically on core and leaf switches—that triggers immediate root guard configuration updates and PTP port state shifts from master to disabled. While the majority of the telemetry consists of notice and informational level indicators (severities 5 and 6), the logs include severity 3 LINK-UPDOWN errors at the phi-boh site and repeated TCP-6-BADAUTH MD5 digest mismatches involving core routers at the sea and sfg sites.",
+  "record_count": 2066,
+  "generated_at": "2026-01-24T09:53:21.061155+00:00"
+}

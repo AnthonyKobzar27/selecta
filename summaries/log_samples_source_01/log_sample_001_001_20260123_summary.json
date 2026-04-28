@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_001_001_20260123.json",
+  "summary": "Activity volume encompasses 244 events captured over a six-minute window, reflecting a high velocity of network state reporting and session logging. The data is heavily dominated by VPN-related activity, specifically IKEv2 informational exchanges and session state machine traces, which comprise approximately 75% of the total event count. The impact is concentrated on the vpn-router `cltrtr01.nbopry` at the `tdc-nbopry` site, which serves as the primary source of the high-density session signaling. The scale of activity extends across 30 unique entities, including core switches, leaf routers, and firewalls across multiple geographic sites such as NYC1, LAX1, CHC, and LAA. Observable patterns include rapid interface state transitions (UP/DOWN) on Arista EOS switches, which frequently coincide with Spanning Tree Root Guard configuration updates. Additionally, the log set contains repeated indicators of cloud connection failures on firewall `sea-bp-fw02` and recurring process manager initialization sequences for fixed systems on legacy ballpark infrastructure.",
+  "record_count": 2335,
+  "generated_at": "2026-01-24T09:28:07.054797+00:00"
+}

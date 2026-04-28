@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_017_019_20260123.json",
+  "summary": "A total of 351 network events were recorded between 01:18 and 01:37, reflecting high-velocity interface and protocol activity across 28 unique entities. The dataset is dominated by line protocol state changes (LINEPROTO-5-UPDOWN, 68%) and spanning-tree configuration notifications (SPANTREE-6-ROOTGUARD_CONFIG_CHANGE, 16%), with the leaf-router-switch lf06.lax1 and core-switch lf02.chc identified as the most active sources. Impact is distributed across multiple sites including lax1, chc, laa, and nyc1, involving frequent state cycling on Ethernet interfaces 6, 8, 9, 30, and 39. Notable recurring patterns include PTP port state transitions on lf13.laa, TCP MD5 digest mismatches on core routers tr01.sea and tr01.sfg, and host flapping on lf01.chr.aaa. Additionally, the data captures repeated agent initializations on legacy01.min, triggering a severity-3 process manager delayed restart message after exceeding restart frequency thresholds.",
+  "record_count": 2072,
+  "generated_at": "2026-01-24T09:33:20.180213+00:00"
+}

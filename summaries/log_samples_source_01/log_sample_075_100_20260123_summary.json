@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_075_100_20260123.json",
+  "summary": "A total of 250 network events were captured over a 15-minute window, indicating high-velocity activity across 28 unique devices at 15 distinct sites. The logs are primarily composed of interface state notifications (65% LINEPROTO-5-UPDOWN), spanning tree configuration updates (15% SPANTREE-6-ROOTGUARD_CONFIG_CHANGE), and Precision Time Protocol (PTP) transitions (10% PTP-6-PORT_STATE_CHANGE). The core switch lf02.chc is the most active entity, exhibiting frequent up/down state toggling on interface Ethernet39. Observable patterns across the infrastructure include repetitive interface flapping on core and leaf switches, specifically affecting Ethernet30 on lf13.laa and Ethernet8 on lf06.lax1, alongside persistent BGP MD5 authentication failures on core routers in the sea and sfg regions. Additionally, the min site recorded multiple process-manager-initiated restarts for the PhyIsland agent, while the phi-boh site generated the highest severity indicators through state changes on TenGigabitEthernet links.",
+  "record_count": 1794,
+  "generated_at": "2026-01-24T09:55:24.277406+00:00"
+}

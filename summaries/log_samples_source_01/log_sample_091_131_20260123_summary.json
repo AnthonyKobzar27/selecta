@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_091_131_20260123.json",
+  "summary": "260 network events were recorded over a 14-minute window, characterized by high volatility in interface and protocol states across 39 unique devices. Activity is dominated by line protocol transitions (65%) and Spanning Tree root guard configuration changes (15%), with the highest volume of events originating from core switches `lf02.chc` and `lf13.laa`. The data set shows a broad geographic impact across multiple sites, including NYC1, LAX1, LAA, and CHC, primarily involving severity 5 (Notice) and severity 6 (Informational) indicators. Notable recurring patterns include frequent state flapping on Ethernet39 and Ethernet30 interfaces, PTP master/disabled port transitions, and BGP adjacency changes. Additionally, the log contains severity 3 link-down errors at PHI-BOH, severity 4 host flapping at AAA-CHR, repeated agent initializations for `PhyIsland-FixedSystem` at MIN, and ongoing MD5 digest mismatches during BGP authentication on SEA and SFG transit routers.",
+  "record_count": 1498,
+  "generated_at": "2026-01-24T10:01:19.772229+00:00"
+}

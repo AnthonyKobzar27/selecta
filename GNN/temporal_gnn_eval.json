@@ -1,0 +1,64 @@
+{
+  "node_auc": 0.5554769330223375,
+  "node_ap": 0.08294859145796124,
+  "node_f1_opt": 0.08086253369272237,
+  "node_thresh": 0.47500000000000014,
+  "node_prec": 0.04966887417218543,
+  "node_rec": 0.21739130434782608,
+  "edge_auc": 0.5250949166042591,
+  "edge_ap": 0.11610514801300141,
+  "edge_f1_opt": 0.19662827574695377,
+  "edge_thresh": 0.05,
+  "edge_prec": 0.10903369122547205,
+  "edge_rec": 1.0,
+  "n_sequences": 500,
+  "total_nodes": 11328,
+  "removed_nodes": 487,
+  "total_edges": 33894,
+  "removed_edges": 3891,
+  "n_params": 6018,
+  "top_node_features": [
+    [
+      "degree_norm",
+      0.05472101271152496
+    ],
+    [
+      "is_ABR",
+      0.05064423009753227
+    ],
+    [
+      "avg_nbr_degree",
+      0.028448546305298805
+    ],
+    [
+      "is_ASBR",
+      0.021507250145077705
+    ],
+    [
+      "log_degree",
+      0.016497649252414703
+    ]
+  ],
+  "top_edge_features": [
+    [
+      "shared_area_fraction",
+      0.007561566773802042
+    ],
+    [
+      "log_cost",
+      0.006779036484658718
+    ],
+    [
+      "is_bridge",
+      0.0
+    ],
+    [
+      "src_is_AP",
+      0.0
+    ],
+    [
+      "dst_is_AP",
+      0.0
+    ]
+  ]
+}

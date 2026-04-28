@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_149_218_20260123.json",
+  "summary": "Total log volume comprises 382 events captured across a 15-minute window, reflecting high velocity across 32 unique network devices and 15 geographic sites. Interface state transitions (UPDOWN) dominate the telemetry at approximately 78%, followed by spanning tree Root Guard configuration changes at 12% and PTP port state modifications at 4%. The device `lf06.lax1` exhibits the highest impact density, characterized by rapid line protocol cycling on interfaces Ethernet8, Ethernet9, and Ethernet40. Observable patterns include recurring Severity 3 process restart delays for the 'PhyIsland-FixedSystem' on `legacy01.min`, BGP adjacency resets at the `scs1` and `lbarn` transit sites, and repeated invalid MD5 digests on core routers `tr01.sea` and `tr01.sfg`. Significant configuration activity is localized to `lf02.chc`, which accounts for the majority of the recorded root guard and interface state notifications within the core-switch role.",
+  "record_count": 2605,
+  "generated_at": "2026-01-24T10:23:10.650749+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_174_256_20260123.json",
+  "summary": "A total of 312 events were recorded within a six-minute window, reflecting a high-velocity stream dominated by VPN negotiation traces and network interface state transitions. The primary activity source is the VPN router `cltrtr01.nbopry`, which accounts for approximately 68% of the log volume via continuous IKEv2 session state machine traces and informational exchanges. The scale of impact involves 23 unique entities across global sites including `tdc-nbopry`, `lax1`, `nyc1`, `chc`, and `dnvr1`. Observable patterns are characterized by a high density of Severity 5 (Notice) and Severity 6 (Informational) indicators, specifically frequent line protocol state changes and spanning tree root guard activations. Technical recurring elements include hardware temperature sensor failures (`rc=8`) on `swidf-a4.jrtc`, URL-filtering cloud connection failures on `sea-bp-fw02`, and unexpected BGP MD5 digests on core transit routers.",
+  "record_count": 2171,
+  "generated_at": "2026-01-24T10:30:43.144445+00:00"
+}

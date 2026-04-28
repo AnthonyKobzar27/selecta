@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_144_209_20260123.json",
+  "summary": "Network telemetry recorded 250 events between 09:59 and 10:24 EST, reflecting high-velocity activity characterized by rapid interface and protocol state transitions across the infrastructure. The dataset is dominated by line protocol status changes (62%) and Spanning Tree root guard configuration updates (18%), alongside frequent PTP port state transitions (10%). Impact density is highest at the `chc` and `lax1` sites, specifically involving the `lf02.chc` core switch and `lf06.lax1` leaf switch, which reported the majority of interface oscillations. Across 35 unique devices, observable patterns include synchronized line protocol cycling and root guard toggling, alongside recurring process initialization and restart delays on the `legacy01.min` system. Low-severity technical indicators include invalid MD5 authentication digests on core routers at `sfg` and `sea` sites, alongside multiple instances of host flapping between Port-Channels and physical interfaces in VLANs 25, 301, and 950.",
+  "record_count": 2750,
+  "generated_at": "2026-01-24T10:21:01.564027+00:00"
+}

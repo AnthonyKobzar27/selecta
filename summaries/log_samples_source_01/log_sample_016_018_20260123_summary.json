@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_016_018_20260123.json",
+  "summary": "300 network events were recorded between 05:50 and 06:19 GMT, reflecting a high velocity of state transitions across 22 unique devices situated at 16 distinct sites. The activity is heavily dominated by LINEPROTO-5-UPDOWN interface notifications (68%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE alerts (21%), with the highest impact density occurring on core-switch lf02.chc and leaf-router-switch lf06.lax1. Observable patterns include rapid cycling of \"up\" and \"down\" states on specific interfaces—most notably Ethernet39 at the chc site and Ethernet8/9 at the lax1 site—frequently accompanied by automated root guard configuration updates. Supplemental telemetry includes PTP-6 port state and parent clock transitions across the ari and laa sites, recurring PROCMGR-3 process restart delays on legacy01.min involving the 'PhyIsland-FixedSystem' agent, and localized ETH-4-HOST_FLAPPING warnings at site aaa-chr. Security logs further contain consistent SEC-6-IPACCESSLOGP permit entries from VPN routers and intermittent TCP-6-BADAUTH MD5 digest mismatches on core routers in the sea and sfg regions.",
+  "record_count": 2616,
+  "generated_at": "2026-01-24T09:32:52.446959+00:00"
+}

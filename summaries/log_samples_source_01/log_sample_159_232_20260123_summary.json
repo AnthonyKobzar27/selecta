@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_159_232_20260123.json",
+  "summary": "A total of 286 network events were logged between 03:34 and 03:45 GMT, representing a high-velocity period of activity across the infrastructure. The data is dominated by LINEPROTO-5-UPDOWN interface state transitions (64%) and PTP synchronization adjustments including parent and VLAN state changes (21%), impacting 31 unique network entities across 21 geographic sites. The highest activity density is concentrated on leaf-router-switch `lf06.lax1` and core-switch `lf02.chc`, where interfaces Ethernet8, Ethernet9, and Ethernet39 exhibit recurring up/down protocol cycles. Notable patterns include a cascade of PTP parent re-elections and port state transitions across the `laa` site switches, frequent SPANTREE Root Guard enablement events corresponding with interface resets on core switches, and intermittent occurrences of BGP adjacency changes and TCP MD5 authentication failures. While the majority of logs are severity 5 (Notice) and 6 (Informational), the window includes severity 3 error indicators related to process restarts and link failures.",
+  "record_count": 1051,
+  "generated_at": "2026-01-24T10:26:15.930935+00:00"
+}

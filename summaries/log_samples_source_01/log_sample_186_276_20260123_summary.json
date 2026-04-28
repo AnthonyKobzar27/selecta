@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_186_276_20260123.json",
+  "summary": "Total activity comprises 267 syslog events recorded over a 15-minute window, characterized by a high velocity of state transitions across 20 unique sites and more than 35 network devices. Dominant message types include line protocol status changes (78%), Spanning Tree Root Guard configuration changes (12%), and Precision Time Protocol (PTP) port state transitions (6%). The highest impact density is centered on device lf06.lax1, which experienced continuous line protocol cycling on interfaces Ethernet8 and Ethernet9. Observable patterns include recurring up/down interface sequences across core and leaf switches in the chc, lax1, and laa clusters, frequently accompanied by Root Guard enablement logs and PTP master/disabled transitions. Low-severity MD5 authentication failures are present on core routers at the sea and sfg sites, while device-level indicators include hardware flow tracking transitions in nyc1 and a process restart delay on legacy01.min.",
+  "record_count": 1728,
+  "generated_at": "2026-01-24T10:35:18.231538+00:00"
+}

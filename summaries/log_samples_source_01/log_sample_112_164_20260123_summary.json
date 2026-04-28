@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_112_164_20260123.json",
+  "summary": "Network telemetry captured 250 events over an eight-minute window, maintaining a high velocity of approximately 31 events per minute. Interface state transitions (LINEPROTO-5-UPDOWN) comprise 65% of the total volume, while informational PTP port state changes and Spantree root guard activations account for 27% of the dataset. The leaf router-switch lf06.lax1 is the most active source of telemetry, with overall impact distributed across 26 unique network entities spanning multiple sites including NYC1, LAX1, LAA, and CHC. Observable patterns include high-frequency line protocol toggling on specific interfaces at the LAA and CHC sites, severity 3 link alerts at the PHI-BOH location, and repetitive process manager restart delays on the legacy01.min platform. Security-related logs include MD5 authentication mismatches on core routers in the SFG and SEA regions alongside standard IP access list permit notifications.",
+  "record_count": 869,
+  "generated_at": "2026-01-24T10:09:01.145913+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_011_012_20260123.json",
+  "summary": "A total of 226 network events were recorded over a 12-minute window, representing high-velocity activity across 32 unique network entities. The log volume is dominated by line protocol state transitions (84%) and Spanning Tree root guard configuration changes (9%), with the highest impact density occurring at leaf-router-switch lf06.lax1 and core-switch lf02.chc. Observable patterns consist primarily of rapid severity-5 and severity-6 cycles where interfaces, specifically Ethernet39 on lf02.chc and Ethernet8 and 9 on lf06.lax1, transition between up and down states in coordination with root guard activations and PTP port state changes. The data also identifies recurring TCP MD5 authentication failures on core routers in the sea and sfg sites, alongside process management indicators on legacy01.min showing multiple agent initialization sequences and the reaching of a process restart delay threshold.",
+  "record_count": 1007,
+  "generated_at": "2026-01-24T09:31:32.575242+00:00"
+}

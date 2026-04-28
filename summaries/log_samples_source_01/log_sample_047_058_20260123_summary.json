@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_047_058_20260123.json",
+  "summary": "Network operations generated 403 log events during this 25-minute observation window, reflecting a consistent, high-velocity stream of telemetry. Line protocol transitions (UPDOWN) represent the primary activity type, accounting for approximately 82% of the total volume, followed by PTP port state changes (8%) and Spanning Tree root guard configuration updates (6%). Operational impact is most concentrated on core and leaf infrastructure at the lax1 and chc sites, with devices `lf06.lax1` and `lf02.chc` alone accounting for nearly 35% of all activity. The telemetry spans more than 80 unique network entities across a wide geographic distribution, including nyc1, laa, and phi-boh. Notable patterns include frequent interface state cycling, synchronized PTP master/disabled state shifts on core switches, and recurrent MD5 authentication mismatches on core routers. While the majority of data consists of low-severity indicators (Severity 5 and 6), the logs also contain persistent process restart delays on legacy IR hardware and intermittent host flapping warnings on wireless switch interfaces.",
+  "record_count": 3007,
+  "generated_at": "2026-01-24T09:44:44.152157+00:00"
+}

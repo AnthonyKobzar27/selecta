@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_062_084_20260123.json",
+  "summary": "Total event volume reached 255 entries within a 15-minute window, exhibiting high-velocity bursts of interface state transitions and protocol updates across 18 unique sites. The dataset is dominated by LINEPROTO-5-UPDOWN events (approximately 72%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE and PTP-6-PORT_STATE_CHANGE indicators. Activity density is highest on devices lf02.chc and lf06.lax1, primarily involving high-frequency state transitions on specific Ethernet interfaces. Infrastructure impact is distributed across core, leaf, and transit roles, involving unique entities such as lf13.laa and tr01.tex. Observable patterns include repetitive Severity 5 and 6 cycling of link protocols and Root Guard statuses, localized BGP adjacency changes at site scs1, and recurring MD5 authentication discrepancies (BADAUTH) on core routers in the sea and sfg regions.",
+  "record_count": 1679,
+  "generated_at": "2026-01-24T09:50:46.549322+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_023_030_20260123.json",
+  "summary": "180 network events were recorded over a 336-second window, reflecting a steady velocity of approximately 0.5 events per second. Line protocol state transitions (UPDOWN) are the dominant message type, comprising 80% of the total volume, followed by spanning tree root guard configuration changes (12%) and PTP port state updates (5%). The highest concentration of activity is centered on device lf06.lax1, which generated 44 events related to interface toggling. Operational impact is distributed across 32 unique network entities and 12 geographic sites, including nyc1, lax1, and chc. The log set consists almost entirely of low-severity telemetry (98% Severity 5 and 6), characterized by recurring interface state changes often accompanied by immediate root guard enablement and PTP transitions between Master and Disabled states. Isolated higher-severity indicators are present, specifically a link down notification (Severity 3) on device phisw23-9k-c3-01-boh and a host flapping warning (Severity 4) on lf01.chr.aaa.",
+  "record_count": 619,
+  "generated_at": "2026-01-24T09:36:00.459833+00:00"
+}

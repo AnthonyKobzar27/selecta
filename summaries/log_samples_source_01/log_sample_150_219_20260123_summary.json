@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_150_219_20260123.json",
+  "summary": "A total of 268 network events were recorded over a 20-minute window, indicating high operational velocity across 67 unique device entities at 19 sites. Telemetry is dominated by interface line protocol transitions (LINEPROTO-5-UPDOWN at 59%), followed by Spanning Tree updates (ROOTGUARD_CONFIG_CHANGE at 16%) and Precision Time Protocol state shifts (PTP-6-PORT_STATE_CHANGE at 15%). Impact density is highest on the core switch lf02.chc and the leaf router lf06.lax1, which together generate nearly half of the total log volume. Observable patterns include repetitive up/down cycling of line protocols on specific Ethernet interfaces, PTP role transitions between Master and Disabled states, and localized MD5 authentication failures on core routers in the SFG and SEA sectors. While the data primarily consists of low-severity notice (5) and informational (6) indicators, site-specific link state changes at severity level 3 were noted on IDF switches at the BOH location.",
+  "record_count": 2296,
+  "generated_at": "2026-01-24T10:23:37.651346+00:00"
+}

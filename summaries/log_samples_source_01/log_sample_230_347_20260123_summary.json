@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_230_347_20260123.json",
+  "summary": "Telemetry volume totaled 221 events over a 10-minute window, characterized by high-velocity state transitions across 18 unique sites and 36 distinct devices. The dataset is dominated by LINEPROTO-5-UPDOWN interface transitions (61%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE activations (19%) and PTP-6-PORT_STATE_CHANGE events (16%). Impact density is highest at the lax1 and chc sites, specifically involving leaf-router-switch lf06.lax1 and core-switch lf02.chc. Observable patterns include rapid, multi-event sequences where interfaces such as Ethernet39 (lf02.chc), Ethernet36 (lf06.sdp), and Ethernet8/9 (lf06.lax1) cycle through up/down states, triggering immediate Root Guard re-enforcement and PTP state shifts between Master and Disabled. Additional technical indicators include localized TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sfg and tr01.sea, recurring PROCMGR-3-PROCESS_DELAYRESTART alerts for the 'PhyIsland-FixedSystem' agent on device legacy01.min, and a warning-level ETH-4-HOST_FLAPPING event at the aaa-chr site.",
+  "record_count": 997,
+  "generated_at": "2026-01-24T10:49:56.884802+00:00"
+}

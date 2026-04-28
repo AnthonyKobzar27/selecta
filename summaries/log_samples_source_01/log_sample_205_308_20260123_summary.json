@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_205_308_20260123.json",
+  "summary": "A total of 347 network events were recorded over a 327-second interval, representing a high and consistent telemetry velocity. Activity is heavily dominated by IKEv2 session state updates and VPN negotiation traces from `cltrtr01.nbopry`, which accounts for approximately 71% of the total log volume. The scale of impact involves 26 unique network entities across diverse geographic sites, including NYC, LAX, CHC, and LAA. Observable patterns include frequent interface protocol state transitions on core switches `lf02.chc` and `lf13.laa` that occur in conjunction with spanning-tree root guard configuration changes. Additionally, the data contains localized hardware-level temperature sensor failures (rc=8) on `swidf-a4.jrtc`, repeated URL cloud connection failures on firewall `sea-bp-fw02` exceeding 939,000 attempts, and recurring BGP MD5 authentication mismatches on core routers `tr01.sfg` and `tr01.sea`.",
+  "record_count": 2063,
+  "generated_at": "2026-01-24T10:41:56.390816+00:00"
+}

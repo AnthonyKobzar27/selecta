@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_130_188_20260123.json",
+  "summary": "A total of 265 network events were captured between 08:25 and 08:31 GMT, maintaining a high velocity of activity dominated by IKEv2 informational exchanges and state machine traces (approximately 60% of total volume). The vpn-router `cltrtr01.nbopry` at site `tdc-nbopry` is the most active source, responsible for the majority of the session negotiation data. The operational scale involves 18 unique network entities across multiple geographic sites including lax1, chc, ari, and nyc1. Observable patterns include frequent `LINEPROTO-5-UPDOWN` state transitions on `Ethernet39` (chc) and `Ethernet9` (lax1), often occurring alongside `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` logs for the same interfaces. Technical indicators also include recurring `TCP-6-BADAUTH` MD5 digest mismatches on core routers in sfg and sea, persistent url-filtering cloud connection failures on firewall `sea-bp-fw02` exceeding 1.06 million attempts, and temperature sensor failures on `swidf-a4.jrtc`. High-priority indicators include Severity 3 link-down notifications on `phisw23-9k-c3-01-boh` and process restart delays logged by the `legacy01.min` ballpark-legacy-IR.",
+  "record_count": 2150,
+  "generated_at": "2026-01-24T10:16:13.164810+00:00"
+}

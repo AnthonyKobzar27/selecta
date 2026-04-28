@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_298_447_20260123.json",
+  "summary": "A total of 347 network events occurred over a 15-minute window, characterized by high-velocity interface and protocol activity across 28 unique network entities. UPDOWN line protocol transitions represent the dominant event type at approximately 68% of the total volume, followed by ROOTGUARD_CONFIG_CHANGE (13%) and PORT_STATE_CHANGE (11%). Impact density is highest on core and leaf switches, specifically `lf06.lax1` and `lf02.chc`, which exhibit recursive state cycling on specific Ethernet interfaces. Observable patterns show that line protocol changes are frequently sequenced with PTP master/disabled transitions and Spanning Tree root guard activations. While the data consists primarily of low-severity indicators (Severity 5 and 6), the logs also contain Severity 3 events including BGP notifications on `tr02.lad`, process restart delays for 'PhyIsland-FixedSystem' on `legacy01.min`, and persistent TCP MD5 digest authentication failures on core routers `tr01.sea` and `tr01.sfg`.",
+  "record_count": 2027,
+  "generated_at": "2026-01-24T11:12:38.632208+00:00"
+}

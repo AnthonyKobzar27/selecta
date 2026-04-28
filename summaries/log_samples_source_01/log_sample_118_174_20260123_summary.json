@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_118_174_20260123.json",
+  "summary": "Activity within this period comprises 268 events across 23 unique network entities, characterized by high-velocity state transitions. The data is dominated by LINEPROTO-5-UPDOWN notifications (approximately 59%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (17%) and PTP-6-PORT_STATE_CHANGE (11%) informational alerts. Leaf router-switch lf06.lax1 is the most active source, exhibiting continuous interface state toggling, while core-switch lf02.chc shows frequent root guard and line protocol fluctuations. Impact is distributed across core, leaf, and layer-2 wired switches at global sites including lax1, nyc1, chc, and laa. Notable patterns include repeated line protocol cycling on specific Ethernet interfaces, corresponding root guard configuration shifts, and recurring TCP-6-BADAUTH events on core routers tr01.sea and tr01.sfg due to invalid BGP MD5 digests. Additionally, process management logs for legacy01.min show multiple restarts of the 'PhyIsland-FixedSystem' agent, resulting in Severity 3 delay-restart indicators.",
+  "record_count": 2284,
+  "generated_at": "2026-01-24T10:11:05.883972+00:00"
+}

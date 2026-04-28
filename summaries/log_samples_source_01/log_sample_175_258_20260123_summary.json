@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_175_258_20260123.json",
+  "summary": "The network environment logged 250 events over a 25-minute window ending at 19:50 GMT, exhibiting high velocity and frequent state oscillations across 38 unique devices. Interface status transitions (UPDOWN) are the dominant event type, accounting for approximately 72% of the volume, followed by PTP port state changes (14%) and Spanning Tree Root Guard notifications (6%). Activity is densest on the `lf06.lax1` leaf-router and `lf13.laa` core-switch, which both show continuous toggling of line protocol status on interfaces Ethernet9 and Ethernet30. These interface flaps are consistently synchronized with informational PTP re-initializations and Root Guard config triggers. While the data primarily consists of severity 5 and 6 notices, persistent severity 3 process delay restarts are observed on the `legacy01.min` ballpark device, alongside intermittent BGP adjacency changes and TCP MD5 authentication failures across core routing entities in the SFG and SEA sectors.",
+  "record_count": 2854,
+  "generated_at": "2026-01-24T10:31:15.916274+00:00"
+}

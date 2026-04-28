@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_240_20260123_212319.json",
+  "summary": "Three jitter metric events were recorded simultaneously at 16:23:08 GMT, indicating a stable point-in-time snapshot of network performance. The data consists entirely of IPv4-based jitter telemetry (100%), with the branch-based source host sdwan-br1 representing the highest impact density at 66% of the total volume. The scale of impact spans two unique source entities (aws-cld1 and sdwan-br1) and two destination entities (sw-eq-ch3 and az-cld2), facilitating cross-segment monitoring between cloud, branch, and datacenter environments. Observable patterns show that all logged activity originates from sources tagged as active, utilizing both __auto__ and __auto__active pingmesh instances to measure latency variations across specific geographic coordinates.",
+  "record_count": 3,
+  "generated_at": "2026-01-24T02:55:09.229050+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_167_246_20260123.json",
+  "summary": "A total of 176 network events were logged between 05:09 and 05:15 GMT, indicating a period of high-velocity interface and protocol transitions. The activity is primarily composed of `UPDOWN` line protocol state changes (68%) and `ROOTGUARD_CONFIG_CHANGE` events (19%), with additional contributions from PTP `PORT_STATE_CHANGE` logs (8%). `lf06.lax1` and `lf02.chc` represent the highest density of impact, characterized by repetitive state toggling on interfaces Ethernet8, Ethernet9, and Ethernet39. These transitions affect 23 unique devices across multiple geographical sites, including lax1, chc, laa, and tex. Data patterns reveal recurring interface fluctuations where line protocol changes are closely associated with Spanning Tree configuration updates and PTP state adjustments. While logs are predominantly notice-level (Severity 5) and informational (Severity 6), the period includes Severity 3 indicators for link-layer failures and process restart delays on legacy routing components.",
+  "record_count": 576,
+  "generated_at": "2026-01-24T10:28:00.633844+00:00"
+}

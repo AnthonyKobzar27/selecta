@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_249_373_20260123.json",
+  "summary": "231 network events were recorded over a ten-minute window, characterized by a high-velocity stream of interface state transitions. Line protocol UPDOWN notifications represent approximately 76% of the total volume, with Spanning Tree Root Guard configuration changes and PTP port state transitions accounting for an additional 18%. The highest activity density is centered on devices `lf06.lax1`, `lf02.chc`, and `lf13.laa`, which collectively drive the majority of log generation. The scale of impact encompasses 23 unique network entities across several sites, including LAX1, CHC, LAA, NYC1, and ARI. Observable patterns include repetitive, rapid-cycling line protocol transitions on specific interfaces such as Ethernet30, Ethernet39, and Ethernet9, frequently occurring in tandem with Root Guard and PTP state triggers. Technical indicators also include isolated BGP adjacency established events, MD5 authentication mismatches on core routers, and host flapping warnings on Layer 2 switches. The data is primarily composed of severity 5 (Notice) and severity 6 (Informational) logs, with sporadic severity 3 (Error) link-state transitions recorded at the phi-boh site.",
+  "record_count": 1142,
+  "generated_at": "2026-01-24T10:56:18.129053+00:00"
+}

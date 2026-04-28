@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_176_259_20260123.json",
+  "summary": "A total of 231 network events were recorded between 10:14:26 and 10:28:44 EST, reflecting a high-velocity window dominated by interface and protocol transitions. Approximately 68% of the logs are `LINEPROTO-5-UPDOWN` events, followed by significant volumes of `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` and `PTP-6-PORT_STATE_CHANGE` notifications. The most active sources are the `lf06.lax1` leaf-router-switch and the `lf02.chc` core-switch, both exhibiting rapid-fire interface state toggling. The scope of activity encompasses 62 unique network entities across multiple geographic sites, including NYC1, LAX1, CHC, and LAA. Observable patterns consist of high-frequency status changes at severity levels 5 and 6, where interface transitions are consistently coupled with spanning tree root guard enforcement and PTP master/disabled state fluctuations; rare severity 3 events are present, specifically citing process delay restarts on legacy hardware and link-level changes on distribution switches.",
+  "record_count": 1710,
+  "generated_at": "2026-01-24T10:31:40.225606+00:00"
+}

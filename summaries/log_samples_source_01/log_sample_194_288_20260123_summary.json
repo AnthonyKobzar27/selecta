@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_194_288_20260123.json",
+  "summary": "A total of 280 network events were captured over a 16-minute window between 17:35 and 17:51 GMT, representing high-velocity activity across the infrastructure. Interface state transitions (UPDOWN) are the dominant event type, accounting for approximately 78% of the log volume, followed by Spanning Tree root guard configuration changes (12%) and PTP port state transitions (8%). The highest impact density is concentrated on devices `lf06.lax1` and `lf02.chc`, which exhibit rapid interface state cycling. The scale of impact is broad, involving 37 unique network entities across 15 geographical sites including NYC1, LAX1, CHC, and TEX. Key observable patterns include synchronized Severity 5 line protocol changes and Severity 6 root guard updates, recurring Severity 3 process restart delays on legacy equipment at the MIN site, and persistent TCP MD5 authentication failures (BADAUTH) on core routers within the SFG and SEA regions.",
+  "record_count": 2472,
+  "generated_at": "2026-01-24T10:38:23.973340+00:00"
+}

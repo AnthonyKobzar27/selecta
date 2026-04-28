@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_022_027_20260123.json",
+  "summary": "A total of 256 network events were logged between 17:36 and 17:43 GMT, representing a high-velocity period of state transitions across 32 unique entities. Activity is dominated by `LINEPROTO-5-UPDOWN` (58%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (21%) notifications, with the highest impact density concentrated on devices `lf13.laa` and `lf02.chc`. These core switches, along with `lf06.lax1`, exhibit a persistent pattern of rapid interface state cycling between \"up\" and \"down,\" frequently accompanied by PTP master state transitions and spanning-tree root guard configurations. While the majority of data consists of low-severity indicators (Severity 5 and 6), notable patterns include repetitive BGP MD5 authentication failures (`BADAUTH`) on core routers in `sfg` and `sea`, host flapping warnings at `aaa-chr`, and recurring process restart delays for the `PhyIsland-FixedSystem` agent on `legacy01.min`.",
+  "record_count": 844,
+  "generated_at": "2026-01-24T09:35:39.420544+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_021_024_20260123.json",
+  "summary": "High-frequency network activity within a 20-minute window recorded 274 total events, characterized by a sustained velocity of interface state transitions. The dataset is dominated by UPDOWN line protocol notifications, accounting for approximately 82% of all activity. Impact density is highest on device lf06.lax1 and core-switch lf02.chc, which collectively generated nearly 40% of the logs due to rapid state changes on interfaces Ethernet8, Ethernet9, and Ethernet39. The scale of impact extends across 18 unique sites and approximately 45 unique network entities, including core switches, leaf routers, and legacy ballpark systems. Observable patterns include a high volume of Severity 5 and 6 notifications, specifically involving recurring spanning tree Root Guard enablement and PTP port state changes. Isolated low-frequency indicators include Severity 3 process management delay restarts on device legacy01.min, BGP MD5 authentication digest mismatches at the sea and sfg sites, and multiple instances of MAC address flapping within the nyc1 site.",
+  "record_count": 2007,
+  "generated_at": "2026-01-24T09:35:06.092140+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_064_087_20260123.json",
+  "summary": "A high-velocity stream of 341 network events was recorded over a nine-minute window, dominated by IKEv2 tunnel negotiation logs and informational exchanges which account for approximately 68% of the total volume. The most active entity is the vpn-router cltrtr01.nbopry (172.20.1.193), responsible for the bulk of the session signaling, while the broader impact scale involves 22 unique network devices across multiple sites including chc, lax1, nyc1, and tex. Observable patterns include frequent interface state toggling (%LINEPROTO-5-UPDOWN) and corresponding root guard activations (%SPANTREE-6-ROOTGUARD_CONFIG_CHANGE) across core and leaf switches. Technical indicators also highlight persistent medium-severity cloud connection failures on the sea-bp-fw02 firewall, recurring BGP MD5 authentication mismatches (%TCP-6-BADAUTH) on transit routers, and localized HAL device sensor failures on swidf-a4.jrtc.",
+  "record_count": 3585,
+  "generated_at": "2026-01-24T09:51:48.385647+00:00"
+}

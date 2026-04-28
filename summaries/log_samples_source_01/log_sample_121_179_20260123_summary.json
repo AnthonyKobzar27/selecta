@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_121_179_20260123.json",
+  "summary": "342 total events were recorded between 15:30:00 and 15:51:35 GMT, indicating a high-velocity period of network state transitions. The data is dominated by LINEPROTO-5-UPDOWN notifications (72%), supplemented by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (10%) and PTP-6-PORT_STATE_CHANGE (8%). Impact density is concentrated on devices lf06.lax1 and lf02.chc, which are responsible for the highest volume of activity involving interfaces Ethernet8, Ethernet9, and Ethernet39. Across the environment, 32 unique entities at 15 distinct sites are represented in the logs. Observable patterns include synchronized port toggling where line protocol changes trigger immediate Spanning Tree Root Guard updates and PTP master state re-elections. High-severity indicators are present but infrequent, including PROCMGR-3 service restart delays on legacy equipment and ASA-3 environmental monitoring update failures, while core routing facilities report intermittent TCP-6-BADAUTH MD5 digest mismatches.",
+  "record_count": 3430,
+  "generated_at": "2026-01-24T10:12:26.250680+00:00"
+}

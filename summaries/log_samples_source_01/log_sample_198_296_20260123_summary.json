@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_198_296_20260123.json",
+  "summary": "Network operations activity totaled 191 events over a nine-minute interval, exhibiting a high-velocity trend of state transitions. The dataset is dominated by `LINEPROTO-5-UPDOWN` interface status changes (74%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` events (15%), affecting 31 unique network entities across multiple sites. Impact density is highest on devices `lf06.lax1` and `lf02.chc`, which produced the majority of recurring line protocol transitions on interfaces Ethernet8, Ethernet9, and Ethernet39. Observable patterns include high-frequency transitions between up and down states, hardware flow tracker activations at the nyc1 site, and intermittent MD5 digest mismatches on core routers in sfg and sea. While most data reflects low-severity informational and notice-level logs, the stream also contains Severity 3 `LINK-3-UPDOWN` errors on Cisco platforms and repeated process restart delays for the `PhyIsland-FixedSystem` agent at the min site.",
+  "record_count": 795,
+  "generated_at": "2026-01-24T10:39:52.146468+00:00"
+}

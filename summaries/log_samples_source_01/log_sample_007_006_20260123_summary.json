@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_007_006_20260123.json",
+  "summary": "A total of 174 network events were recorded across 31 unique devices and 12 sites, representing steady activity dominated by interface state transitions. The primary event types are `LINEPROTO-5-UPDOWN` status changes, which account for approximately 78% of the volume, and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` messages, comprising 13% of the total. The core switch `lf02.chc` and leaf-router `lf06.lax1` are the most active sources, exhibiting frequent cycling of line protocols on interfaces Ethernet39, Ethernet8, and Ethernet9, often accompanied by corresponding Root Guard configuration updates. Observable patterns include a severity 3 process management alert on `legacy01.min` regarding restart delays for the `PhyIsland-FixedSystem` agent and widespread Precision Time Protocol (PTP) topology shifts within the `laa` site, including frequent parent clock and port-VLAN state changes. Activity also includes low-volume occurrences of hardware flow tracking transitions in the `nyc1` site and MD5 authentication mismatches on core routers in the `sea` and `sfg` sites.",
+  "record_count": 605,
+  "generated_at": "2026-01-24T09:30:23.201870+00:00"
+}

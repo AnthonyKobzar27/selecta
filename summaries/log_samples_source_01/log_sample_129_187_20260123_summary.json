@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_129_187_20260123.json",
+  "summary": "352 system events were recorded between 11:37 and 12:06 GMT, indicating high-velocity operational activity across 27 unique network entities. Interface state transitions (LINEPROTO-5-UPDOWN) constitute approximately 76% of the total volume, followed by spanning tree configuration changes (12%) and PTP port state updates (8%). The highest impact density is observed at device lf06.lax1, which reported continuous cycling of interfaces Ethernet8, 9, and 40, alongside high-frequency activity on core-switch lf02.chc. The scale of impact is broad, with events distributed across major sites including lax1, chc, laa, nyc1, and ari. Key observable patterns include recurrent BGP MD5 authentication errors on core routers tr01.sea and tr01.sfg, a cycle of process restart delays on legacy01.min, and frequent MLAG peering membership transitions between lf05.chc and lf06.chc.",
+  "record_count": 3285,
+  "generated_at": "2026-01-24T10:15:47.368429+00:00"
+}

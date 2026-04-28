@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_275_411_20260123.json",
+  "summary": "This log set contains 254 events captured over a 15-minute window, representing a high-velocity stream dominated by interface and protocol state transitions. The telemetry is primarily composed of `LINEPROTO-5-UPDOWN` state changes (54%), `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` events (19%), and `PTP-6-PORT_STATE_CHANGE` transitions (15%). Activity is distributed across 32 unique network entities across 15 geographic sites, with the highest impact density concentrated on `lf06.lax1`, `lf02.chc`, and `lf13.laa`. Observable technical patterns include rapid state cycling of specific interfaces such as Ethernet30 on `lf13.laa` and Ethernet39 on `lf02.chc`, recurring TCP-6-BADAUTH MD5 digest mismatches on core routers `tr01.sfg` and `tr01.sea`, and repeated initialization sequences for the `PhyIsland-FixedSystem` agent on `legacy01.min`. Higher-severity indicators present in the data include Loop Guard blocking events on `lf01.bal` and host flapping detections within the NYC1 wireless infrastructure.",
+  "record_count": 1869,
+  "generated_at": "2026-01-24T11:04:48.100854+00:00"
+}

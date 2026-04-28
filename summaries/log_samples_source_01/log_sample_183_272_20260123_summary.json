@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_183_272_20260123.json",
+  "summary": "A total of 281 system events occurred within a 30-minute window, characterized by high-velocity interface and protocol state transitions. The data is dominated by LINEPROTO-5-UPDOWN events (57%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE logs (18%), followed by PTP-6-PORT_STATE_CHANGE contributions (12%). The leaf-router-switch lf06.lax1 is the most active entity, primarily recording rapid state changes on interfaces Ethernet8 and Ethernet9. Activity encompasses 42 unique network entities across core, leaf, and IDF roles. Observable patterns include BGP adjacency transitions (BGP-5-ADJCHANGE) at site scs1, persistent host flapping on VLAN 25 at site aaa-chr, and repeated process initialization attempts for 'PhyIsland-FixedSystem' on device legacy01.min, which reached PROCMGR-3-PROCESS_DELAYRESTART thresholds. Technical logs also capture unexpected MD5 digests in TCP-6-BADAUTH messages and intermittent hardware flow tracker activity at site nyc1.",
+  "record_count": 3136,
+  "generated_at": "2026-01-24T10:34:05.321387+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_094_134_20260123.json",
+  "summary": "A total of 275 events were recorded between 05:52:35 and 06:01:07 GMT, reflecting a high-velocity stream dominated by sub-second signaling and state transitions. IKEv2 session management and informational exchanges constitute approximately 72% of the total log volume, followed by interface line protocol transitions (18%) and Spanning Tree root guard updates (5%). The VPN router `cltrtr01.nbopry` (172.20.1.193) is the most active source, generating the majority of traffic through continuous negotiation context deletions and packet transmissions. The data reflects activity across 21 unique network entities across multiple sites, including chc, lax1, nyc1, and ari. Observable patterns include frequent severity level 5 line protocol state changes (up/down) on devices such as `lf02.chc` and `lf06.lax1`, recurring severity level 6 spanning tree root guard activations, and intermittent BGP-3-NOTIFICATION hard resets. Additionally, core routers report several TCP-6-BADAUTH MD5 digest mismatches, while firewall `sea-bp-fw02` consistently logs medium-severity URL cloud connection failures.",
+  "record_count": 3170,
+  "generated_at": "2026-01-24T10:02:49.437730+00:00"
+}

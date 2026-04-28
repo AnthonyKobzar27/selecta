@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_304_455_20260123.json",
+  "summary": "A total of 300 network events were recorded with high velocity, primarily consisting of line protocol interface transitions (50%), Precision Time Protocol (PTP) state changes (17%), and Spanning Tree Root Guard configuration updates (17%). Impact density is concentrated on core-switch lf02.chc at the chc site, which accounts for the highest volume of activity due to recurring line protocol changes on interface Ethernet39 and associated Root Guard activations. The scope of impact extends to approximately 20 unique network entities across 12 distinct sites, including significant activity at lax1, laa, and nyc1. Observable data patterns include persistent interface state oscillations between \"up\" and \"down\" across multiple switch roles, unexpected TCP authentication digests for BGP sessions on core routers, and frequent process initialization and restart delay indicators for the PhyIsland system on legacy devices.",
+  "record_count": 3336,
+  "generated_at": "2026-01-24T11:14:36.463894+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_038_047_20260123.json",
+  "summary": "Approximately 250 telemetry events were recorded within this window, exhibiting a high-velocity trend of interface state transitions across 20 unique devices at 17 sites. The logs are dominated by `LINEPROTO-5-UPDOWN` notifications (68%), followed by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (16%) and `PTP-6-PORT_STATE_CHANGE` (12%) events. The highest impact density is centered on site `chc` (device `lf02.chc`) and site `lax1` (device `lf06.lax1`), where interfaces Ethernet39 and Ethernet9, respectively, exhibit frequent state cycling between up and down. Patterns within the data show synchronized spanning tree root guard activations and PTP port state changes occurring in tandem with these interface transitions. Additional activity includes recurring `PROCMGR-3-PROCESS_DELAYRESTART` events for the `PhyIsland` agent on `legacy01.min`, `TCP-6-BADAUTH` digest mismatches on core routers `tr01.sea` and `tr01.sfg`, and periodic BGP adjacency changes at the `atl` and `sdp` core locations. Low-severity hardware flow tracking activations were also noted across several layer-2 switches at the `nyc1` site.",
+  "record_count": 3279,
+  "generated_at": "2026-01-24T09:41:05.642789+00:00"
+}

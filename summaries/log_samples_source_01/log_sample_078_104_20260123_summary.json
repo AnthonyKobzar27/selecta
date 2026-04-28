@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_078_104_20260123.json",
+  "summary": "Total event volume reached 350 entries over a 25-minute window, characterized by a high velocity of repeating status transitions. Dominant event categories include line protocol status changes (62%) and spanning tree root guard configuration updates (21%), followed by PTP port state changes (10%) and hardware flow tracking notifications. Activity is distributed across 28 unique devices at 18 sites, with the highest impact density observed on device lf02.chc, which recorded near-continuous state toggling on interface Ethernet39. Notable patterns include rapid cyclical \"up/down\" transitions on specific interfaces—primarily Ethernet39 on lf02.chc and Ethernet30 on lf13.laa—which consistently trigger root guard and PTP state modifications. The data also contains severity 3 process manager logs indicating a restart delay for the PhyIsland-FixedSystem agent on legacy01.min and intermittent severity 6 bad authentication alerts for BGP sessions at the sea and sfg sites.",
+  "record_count": 3024,
+  "generated_at": "2026-01-24T09:56:33.052933+00:00"
+}

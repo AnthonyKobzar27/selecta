@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_124_182_20260123.json",
+  "summary": "Network activity across 12 sites totals 362 events over a 24-minute window, characterized by high-velocity interface state transitions. Dominant event types include LINEPROTO status changes, which comprise approximately 65% of the log volume, frequently followed by PTP port state modifications and Spanning Tree root guard configuration updates. The most active source is device lf06.lax1, which exhibits repetitive state toggling between up and down status. Impact is distributed across 31 unique network entities, with significant activity concentrated on core and leaf switches at the lax1, chc, and nyc1 locations. Observable patterns involve high-frequency interface flapping, recurrent process restarts for the PhyIsland agent on legacy devices, and intermittent BGP adjacency resets primarily occurring at the dnvr1 site. The majority of the data consists of severity level 5 and 6 notifications, with occasional severity 3 process manager and BGP notifications indicating restart delays and session hard resets.",
+  "record_count": 2841,
+  "generated_at": "2026-01-24T10:13:34.961325+00:00"
+}

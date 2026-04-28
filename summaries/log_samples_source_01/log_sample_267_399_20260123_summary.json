@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_267_399_20260123.json",
+  "summary": "Network logging captured 212 events between 04:14 and 04:23 GMT, reflecting a high-velocity period of interface transitions across 17 unique sites. Approximately 75% of the volume consists of LINEPROTO UPDOWN notifications (Severity 5), indicating frequent state changes across the infrastructure. The leaf-router-switch `lf06.lax1` is the most active source, specifically involving Ethernet interfaces 8, 9, 39, and 40. Observable patterns include repetitive interface status toggling that triggers concurrent SPANTREE Root Guard enabled notifications and PTP port state transitions, most notably on `lf02.chc` and `lf13.laa`. The data also records Severity 3 process restart delays for the PhyIsland agent at the min site, BGP neighbor status changes at pit and scs1, and MD5 digest authentication failures on core routers at sea and sfg.",
+  "record_count": 927,
+  "generated_at": "2026-01-24T11:02:44.326609+00:00"
+}

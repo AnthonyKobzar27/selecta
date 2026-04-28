@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_169_248_20260123.json",
+  "summary": "Network telemetry over this 12-minute interval captured 250 events, reflecting a high velocity of status changes across 19 unique sites. The dataset is primarily composed of `LINEPROTO-5-UPDOWN` and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` messages, which constitute the majority of the log volume. Impact density is highest at the `lax1` and `chc` sites, specifically involving devices `lf06.lax1` and `lf02.chc`, where multiple interfaces are transitioning between up and down states within sub-minute intervals. These cycles frequently trigger secondary `SPANTREE` root guard engagements and PTP port state shifts from Master to Disabled, notably on `lf13.laa`. The scale of activity extends to more than 30 unique network entities across core, leaf, and distribution roles. Observable patterns include recurring BGP MD5 authentication mismatches (`TCP-6-BADAUTH`) on core routers in the `sea` and `sfg` regions and repetitive process manager restarts on legacy infrastructure at the `min` site.",
+  "record_count": 1394,
+  "generated_at": "2026-01-24T10:28:45.919962+00:00"
+}

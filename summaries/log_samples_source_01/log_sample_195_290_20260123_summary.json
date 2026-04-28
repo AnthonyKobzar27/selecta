@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_195_290_20260123.json",
+  "summary": "Network activity during this 28-minute window generated 351 total events across 25 unique network entities, showing a high velocity of interface state transitions and automated configuration changes. The telemetry is dominated by `LINEPROTO-5-UPDOWN` notifications (78%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` messages (12%), with the highest density of activity originating from `lf06.lax1` and `lf02.chc`. Observable patterns include rapid line protocol state cycling on interfaces Ethernet8, Ethernet9, and Ethernet39, alongside recurring `PTP-6-PORT_STATE_CHANGE` transitions on ARI-site core switches. Technical indicators also highlight persistent BGP MD5 digest mismatches on core routers `tr01.sfg` and `tr01.sea`, recurring `PROCMGR-3-PROCESS_DELAYRESTART` events for the 'PhyIsland-FixedSystem' agent on `legacy01.min`, and intermittent host flapping warnings on `lf01.chr.aaa`. Severity levels are primarily concentrated at level 5 (Notifications) and level 6 (Informational), with periodic level 3 (Errors) specific to process management restarts.",
+  "record_count": 2594,
+  "generated_at": "2026-01-24T10:38:52.438767+00:00"
+}

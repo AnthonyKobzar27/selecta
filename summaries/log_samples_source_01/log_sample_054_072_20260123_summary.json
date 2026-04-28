@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_054_072_20260123.json",
+  "summary": "A total of 214 network events were recorded over a nine-minute window, representing a high-velocity burst of activity across 37 unique network entities. The dataset is dominated by LINEPROTO-5-UPDOWN interface transitions (59%), followed by PTP-6-PORT_STATE_CHANGE (20%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (15%). The highest impact density is localized to the leaf-router-switch lf06.lax1 and core-switch lf02.chc, which together account for nearly 45% of the total volume. Observable patterns include rapid state cycling of interfaces Ethernet30, Ethernet39, and Ethernet8, where \"up\" and \"down\" transitions are frequently accompanied by PTP port state changes and immediate Root Guard re-enforcement. Technical indicators also include recurring MD5 digest mismatches (TCP-6-BADAUTH) on core routers tr01.sea and tr01.sfg, as well as a Severity 3 process restart delay (PROCMGR-3-PROCESS_DELAYRESTART) on legacy ballistic IR infrastructure.",
+  "record_count": 1041,
+  "generated_at": "2026-01-24T09:47:24.652508+00:00"
+}

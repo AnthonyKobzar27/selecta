@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_218_329_20260123.json",
+  "summary": "Approximately 250 log events were recorded within a 15-minute window, characterized by high-velocity activity primarily consisting of interface line protocol transitions, which account for 76% of the total volume. The most active sources are `lf06.lax1` and `lf02.chc`, both demonstrating a pattern of frequent interface state toggling accompanied by spanning tree root guard configuration updates. Impact is distributed across 32 unique devices and 15 geographic sites, encompassing core switches, leaf routers, and distribution layers. Data reveals recurring PTP port state transitions on `lf13.laa`, BGP adjacency shifts on transit routers, and MD5 authentication failures on core routers in the `sfg` and `sea` sectors. While 95% of the entries are categorized as notice or informational level notifications (severities 5 and 6), the dataset explicitly contains severity level 3 alerts for link state changes at `phi-boh` and process restart delays on the `legacy01.min` system.",
+  "record_count": 1496,
+  "generated_at": "2026-01-24T10:46:18.969733+00:00"
+}

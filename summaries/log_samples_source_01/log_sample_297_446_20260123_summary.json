@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_297_446_20260123.json",
+  "summary": "Infrastructure telemetry recorded 250 events between 13:34 and 13:48 EST, reflecting a high velocity of state changes across multiple geographic sites. Interface protocol transitions (LINEPROTO-5-UPDOWN) constitute approximately 68% of the data, followed by Precision Time Protocol (PTP) state changes and Spanning Tree root guard configuration updates. The leaf-router-switch lf06.lax1 and core-switch lf02.chc are the most active entities, primarily generating rapid line protocol toggles on specific ethernet interfaces. The scale of activity involves dozens of unique devices across diverse roles, including core switches, leaf routers, and VPN gateways in locations such as lax1, chc, nyc1, and laa. Observable patterns include sequential PTP parent and VLAN state synchronizations concentrated at the laa site, recurring hardware flow tracker status updates on nyc1 switches, and intermittent BGP adjacency changes and TCP authentication digest notifications on core routing infrastructure.",
+  "record_count": 1504,
+  "generated_at": "2026-01-24T11:12:13.266633+00:00"
+}

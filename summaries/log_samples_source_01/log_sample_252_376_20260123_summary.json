@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_252_376_20260123.json",
+  "summary": "Network log activity totals 417 events recorded within an 8.5-minute window, indicating high velocity dominated by line protocol state changes, which account for approximately 78% of total volume. Transitions involving Precision Time Protocol (PTP) port states and Spanning Tree root guard status represent the secondary event categories. Impact density is concentrated on the `lf06.lax1` leaf router and `lf02.chc` core switch, with the broader scale of impact encompassing 35 unique network entities across several sites, including lax1, chc, laa, and nyc1. Observable patterns include frequent line protocol oscillations on specific interfaces—notably Ethernet 8, 9, 30, and 39—and recurring PTP state shifts from Master to Disabled. While severity levels are primarily informational or notification-based (levels 5 and 6), level 3 indicators are present for repeated process restart delays on `legacy01.min` and link changes on `phisw23-9k-c3-01-boh`, alongside recurring MD5 authentication notifications from core routing entities in the sea and sfg sites.",
+  "record_count": 3107,
+  "generated_at": "2026-01-24T10:57:53.654289+00:00"
+}

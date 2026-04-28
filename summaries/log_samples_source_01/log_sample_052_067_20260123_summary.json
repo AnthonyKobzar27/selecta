@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_052_067_20260123.json",
+  "summary": "A total of 255 events were processed within a seven-minute telemetry window, reflecting high log velocity. The event distribution is dominated by LINEPROTO-5-UPDOWN interface state transitions (61%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (18%), and PTP-6-PORT_STATE_CHANGE (15%). Impact density is highest at source lf06.lax1, which exhibits frequent interface state changes. The operational scale includes 76 unique network devices across multiple geographic sites, including lax1, laa, nyc1, and chc. Observable patterns consist of rapid line protocol toggling on Ethernet interfaces immediately followed by STP root guard enablement and PTP state shifts between Master and Disabled. The data also records recurring process manager delay-restarts on legacy01.min, BGP MD5 digest authentication warnings on core routers, and localized host flapping between access port interfaces.",
+  "record_count": 2109,
+  "generated_at": "2026-01-24T09:46:33.470825+00:00"
+}

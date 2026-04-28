@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_088_124_20260123.json",
+  "summary": "A total of 244 events were recorded across 30 unique devices at 14 geographic sites, indicating high-velocity activity characterized by frequent network state transitions. The data is dominated by LINEPROTO-5-UPDOWN events, which account for approximately 68% of total volume, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (15%) and PTP-related state and parent updates (10%). Impact density is highest at the chc and lax1 sites, specifically involving leaf-router and core-switch roles; devices lf02.chc and lf06.lax1 are the most active sources, exhibiting a consistent pattern of line protocol toggling and Root Guard status changes on interfaces Ethernet39, Ethernet8, and Ethernet9. Other observable patterns include hardware flow tracker transitions on nyc1 wired switches, concentrated PTP parent changes at the laa site, recurring TCP-6-BADAUTH notifications on core routers in sea and sfg, and periodic PROCMGR process restarts and AGENT initializations on legacy infrastructure in the min site.",
+  "record_count": 2438,
+  "generated_at": "2026-01-24T10:00:17.456126+00:00"
+}

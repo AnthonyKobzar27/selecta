@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_226_340_20260123.json",
+  "summary": "The 246 network events captured over a 21-minute window indicate high operational activity, primarily driven by LINEPROTO-5-UPDOWN interface state changes which constitute approximately 78% of the log volume. The most active entity is lf06.lax1, a leaf-router-switch showing frequent line protocol transitions on interfaces Ethernet8 and Ethernet9, while broader impact is distributed across approximately 30 unique network entities including core switches and routers at the laa, nyc1, and tex sites. Observable patterns include widespread PTP port state transitions between Master and Disabled, recurring Spanning Tree root guard activations, and intermittent BGP adjacency resets. Additionally, the data contains localized TCP-6-BADAUTH MD5 digest mismatches at sea and sfg sites, alongside repetitive PROCMGR-3-PROCESS_DELAYRESTART events on legacy systems, with the majority of activity occurring at severity levels 5 (Notice) and 6 (Informational).",
+  "record_count": 2315,
+  "generated_at": "2026-01-24T10:48:48.918429+00:00"
+}

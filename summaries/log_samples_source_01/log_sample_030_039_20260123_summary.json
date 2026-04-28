@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_030_039_20260123.json",
+  "summary": "A total of 336 network events were logged over an 18-minute period, reflecting a high-velocity stream of interface and protocol activity across 19 unique sites. The data is dominated by LINEPROTO state transitions (62%), followed by SPANTREE root guard configuration updates (18%) and PTP port state changes (14%). Impact density is highest on the leaf-router-switch lf06.lax1 and the core-switch lf02.chc, which both exhibit continuous state cycling on primary Ethernet interfaces. The broader scale of impact involves 32 unique devices including core, leaf, and l2-wired switches. Notable patterns include rapid, repeating \"up/down\" line protocol transitions on specific ports—most frequently Ethernet39 on lf02.chc and Ethernet36 on lf06.sdp—often occurring in conjunction with root guard toggling and PTP master/disabled state shifts. Additionally, the log contains recurring TCP BADAUTH notifications regarding MD5 digests on core routers at the sea and sfg sites, alongside intermittent ETH host flapping and PROCMGR process restarts.",
+  "record_count": 2257,
+  "generated_at": "2026-01-24T09:38:54.245745+00:00"
+}

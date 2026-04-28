@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_058_078_20260123.json",
+  "summary": "A total of 316 events were recorded over a 24-minute window, characterized by high-velocity interface and protocol transitions across the network infrastructure. Dominant message types include LINEPROTO-5-UPDOWN line protocol state changes (68%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE notifications (16%), which frequently coincide with interface toggling. Impact density is highest on device lf02.chc, which exhibits a repetitive cycle of line protocol transitions on interface Ethernet39, and lf06.lax1, which shows rapid up/down states across multiple Ethernet ports. The scale of impact involves 38 unique devices across 17 geographic sites, including chc, lax1, nyc1, laa, and ari. Observable patterns include widespread PTP parent and port-channel state shifts at the laa site, recurring PROCMGR-6 process management restarts at the min site, and persistent TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sea and tr01.sfg. Additionally, IDF switches at the phi-boh site recorded Severity 3 LINK transitions and PIM-5-DRCHG neighbor changes affecting Vlan800 and TenGigabitEthernet interfaces.",
+  "record_count": 2305,
+  "generated_at": "2026-01-24T09:49:08.730544+00:00"
+}

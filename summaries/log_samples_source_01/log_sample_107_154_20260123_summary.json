@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_107_154_20260123.json",
+  "summary": "212 network events were recorded over a six-minute window, characterized by high operational velocity and frequent state transitions. The data is dominated by LINEPROTO-5-UPDOWN interface messages, accounting for approximately 54% of total volume, followed by PTP-6-PORT_STATE_CHANGE (17%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (16%) events. Impact density is highest at the lf06.lax1 leaf router, with significant secondary activity observed on lf02.chc and lf13.laa core switches. The scale of impact extends across 33 unique devices distributed over multiple geographical sites including lax1, chc, laa, nyc1, and ari. Observable patterns include a high frequency of Severity 5 and 6 indicators involving synchronized interface flapping, Root Guard enablement, and PTP state toggling between Master and Disabled. The logs also capture discrete Severity 3 and 4 events, including BGP notifications, process restart delays on legacy hardware in min, and host flapping detections at the jrtc and aaa-chr sites.",
+  "record_count": 635,
+  "generated_at": "2026-01-24T10:07:30.198286+00:00"
+}

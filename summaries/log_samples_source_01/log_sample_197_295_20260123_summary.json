@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_197_295_20260123.json",
+  "summary": "Total event volume reached 260 entries over a 17-minute window, characterized by high-velocity interface state transitions. The data is dominated by LINEPROTO-5-UPDOWN transitions (65%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (16%) and PTP-6-PORT_STATE_CHANGE (10%) notifications. Impact is distributed across 20 unique sites and approximately 32 distinct network entities, with the highest activity density observed at the lax1 and chc locations. Specifically, devices lf06.lax1 and lf02.chc exhibit persistent line protocol toggling on interfaces Ethernet8, Ethernet9, and Ethernet39. Observable patterns include recurring cycles of interfaces entering \"up\" and \"down\" states, immediately followed by root guard enablement and PTP master state reassignments. While the majority of logs are severity 5 and 6, the data also contains isolated severity 4 host flapping indicators at nyc1 and aaa-chr, severity 3 link down messages at phi-boh, and persistent TCP-6-BADAUTH MD5 digest errors at the sea and sfg core sites.",
+  "record_count": 2066,
+  "generated_at": "2026-01-24T10:39:31.155666+00:00"
+}

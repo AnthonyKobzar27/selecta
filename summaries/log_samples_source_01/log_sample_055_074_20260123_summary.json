@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_055_074_20260123.json",
+  "summary": "Network logging captured 300 events between 16:08 and 16:26 UTC, demonstrating a steady velocity of interface status and protocol transitions. Activity is primarily dominated by UPDOWN interface events (approximately 65%), supplemented by ROOTGUARD_CONFIG_CHANGE spanning tree updates (14%) and PTP port state transitions (9%). The most active source entity is lf06.lax1, responsible for the highest impact density through repeated line protocol state changes on Ethernet interfaces 8 and 9. Log activity affects 34 unique network entities across multiple geographic sites, including lax1, chc, nyc1, and laa. Observable patterns include recurring sequences where interface state changes are immediately followed by root guard re-enablement and PTP state recalibrations. The data also contains PIM neighbor adjacency updates concentrated on core routers in the cin and chc sectors, along with intermittent severity 3 process restart delays specifically localized to legacy infrastructure at the min site.",
+  "record_count": 2228,
+  "generated_at": "2026-01-24T09:47:50.375410+00:00"
+}

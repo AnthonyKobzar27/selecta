@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_117_173_20260123.json",
+  "summary": "This monitoring window captures approximately 250 log events over a 13-minute period, reflecting a high-velocity stream of interface and protocol state transitions across 35 unique network entities. The data is dominated by `LINEPROTO-5-UPDOWN` events, which comprise over 60% of the total volume, followed by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` and `PTP-6-PORT_STATE_CHANGE` notifications. The leaf-router-switch `lf06.lax1` is the most active source, primarily generating rapid successions of \"up\" and \"down\" states on interfaces Ethernet8 and Ethernet9. A consistent pattern is observed across several core switches, including `lf02.chc`, `lf13.laa`, and `lf06.sdp`, where interface state changes are accompanied by immediate spanning-tree root guard activations and PTP transitions between Master and Disabled states. Other recurring indicators include BGP adjacency changes, TCP MD5 digest mismatches at the core layer, and repeated process restart delays on the `legacy01.min` system.",
+  "record_count": 1718,
+  "generated_at": "2026-01-24T10:10:40.780163+00:00"
+}

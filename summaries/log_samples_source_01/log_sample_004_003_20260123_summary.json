@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_004_003_20260123.json",
+  "summary": "A total of 260 network events were recorded over a 26-minute window, indicating high-frequency state transitions across 18 unique devices at 12 distinct sites. Activity is dominated by interface status changes (LINEPROTO-5-UPDOWN, 46%), Spanning Tree reconfigurations (SPANTREE-6-ROOTGUARD_CONFIG_CHANGE, 21%), and PTP timing port state shifts (PTP-6-PORT_STATE_CHANGE, 15%). The core-switch `lf02.chc` and leaf-router `lf06.lax1` represent the highest impact density, exhibiting continuous, synchronized cycles of line protocol toggling and Root Guard re-enabling. Observable patterns include persistent hardware flow tracker state changes at the `nyc1` site, repeated BGP MD5 digest mismatches (TCP-6-BADAUTH) on core routers at `sea` and `sfg`, and process manager restart sequences for the PhyIsland system at site `min`. Impact is further characterized by host flapping within VLAN 25 at site `aaa-chr` and recurring TCP traffic denials at the `tdc-gmu` VPN router.",
+  "record_count": 2968,
+  "generated_at": "2026-01-24T09:29:08.314184+00:00"
+}

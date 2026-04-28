@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_314_468_20260123.json",
+  "summary": "A high-velocity stream of 285 network events occurred within this 20-minute window, characterized primarily by interface state transitions and synchronization updates. Dominant activity is categorized by line protocol changes (LINEPROTO-5-UPDOWN, ~65%) and Root Guard configuration updates (~18%), with core-switch lf02.chc identified as the most active source due to repetitive cycling on interface Ethernet39. The scale of impact extends to 18 unique network devices across multiple geographical sites, including significant activity at chc, lax1, ari, and laa. Observable data patterns include high-frequency interface flapping paired with automated Root Guard triggers, MD5 digest authorization failures (BADAUTH) on BGP transit routers in sfg and sea, and recurring process failures for the PhyIsland-FixedSystem agent on legacy01.min, which triggered severity 3 threshold alerts for delayed restart intervals.",
+  "record_count": 1841,
+  "generated_at": "2026-01-24T11:17:25.140229+00:00"
+}

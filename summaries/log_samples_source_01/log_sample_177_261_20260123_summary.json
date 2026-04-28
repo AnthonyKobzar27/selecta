@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_177_261_20260123.json",
+  "summary": "Total event volume reached 250 entries over a 14-minute window, reflecting a high-velocity operational state. Dominant event categories include LINEPROTO-5-UPDOWN (44%), SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (26%), and PTP-6-PORT_STATE_CHANGE (16%). Impact density is highest on core-switch lf02.chc and leaf-router-switch lf06.lax1, both exhibiting repetitive interface state transitions. The scale of impact encompasses 26 unique network entities across 13 geographically distributed sites, including lax1, chc, laa, nyc1, and ari. Observable patterns are characterized by rapid cycles of interfaces changing between up and down states, frequently interspersed with Root Guard enablement and PTP port state modifications. High-density activity is also noted for flow tracking sensors transitioning between active and inactive states on nyc1 switches, alongside intermittent TCP-6-BADAUTH messages and process restart delays on legacy infrastructure in the min site.",
+  "record_count": 1624,
+  "generated_at": "2026-01-24T10:32:03.643961+00:00"
+}

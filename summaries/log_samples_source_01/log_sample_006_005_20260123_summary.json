@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_006_005_20260123.json",
+  "summary": "Monitoring detected 273 network events between 18:00 and 18:14 GMT, representing a sustained high-velocity stream across 15 unique sites and approximately 40 distinct devices. Line protocol transitions (LINEPROTO-5-UPDOWN) are the dominant event type, accounting for roughly 65% of the total volume, followed by Precision Time Protocol (PTP) state and parent changes at 20%. Impact density is highest at sites lax1 and chc, with devices lf06.lax1 and lf02.chc generating the most activity through rapid interface state toggling and spanning tree root guard activations. Observable patterns include site-wide PTP transitions between Master, Slave, and Uncalibrated states within the laa facility, recurring security denials (SEC-6-IPACCESSLOGP) for TCP/53 traffic at site tdc-gmu, and intermittent BGP adjacency changes involving transit routers in the scs1 site. Additional low-severity indicators include host flapping notifications on VLANs 950 and 432 in nyc1 and repeated process initialization sequences for the PhyIsland agent on legacy infrastructure.",
+  "record_count": 2032,
+  "generated_at": "2026-01-24T09:30:03.047602+00:00"
+}

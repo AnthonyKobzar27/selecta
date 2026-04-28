@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_203_303_20260123.json",
+  "summary": "Network activity comprises 226 total events recorded between 08:31 and 08:45 GMT, characterized by high-velocity state transitions across 35 unique devices. The volume is dominated by `LINEPROTO-5-UPDOWN` interface events (66%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` notifications (16%), primarily involving core and leaf switch roles. The highest density of activity is centered on `lf06.lax1` and `lf02.chc`, with recurrent state cycling on specific interfaces such as Ethernet8, Ethernet9, and Ethernet39. Observable patterns include synchronized root guard enablement following protocol changes, PTP port state transitions between master and disabled, and localized severity 3 indicators regarding process restart delays on `legacy01.min` and link toggles on `phisw23-9k-c1-01-boh`. Additional data points include intermittent BGP invalid MD5 digests on core routers and hardware flow tracker activations across nyc1 and sfg sites.",
+  "record_count": 1578,
+  "generated_at": "2026-01-24T10:41:03.119266+00:00"
+}

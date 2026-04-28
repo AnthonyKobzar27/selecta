@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_259_386_20260123.json",
+  "summary": "A total of 253 network events were recorded over a 7.5-minute window, representing a high-velocity period of interface and protocol activity. Interface state transitions (UPDOWN) are the dominant event type, accounting for approximately 76% of the volume, followed by Spanning Tree Root Guard configuration changes and Precision Time Protocol (PTP) state updates. Impact is distributed across 38 unique network entities, with the highest activity density localized to the `lf06.lax1` leaf-router-switch, which experienced rapid link state cycling on multiple Ethernet interfaces. While the dataset consists primarily of severity 5 and 6 notifications, a single severity 3 error was logged regarding a process restart delay on the `legacy01.min` device. Observable patterns include synchronized spanning tree reconfigurations immediately following line protocol changes on core switches at the `chc` and `laa` sites, alongside BGP and PIM adjacency updates at the `scs1` and `pit` transit nodes.",
+  "record_count": 781,
+  "generated_at": "2026-01-24T11:00:07.980261+00:00"
+}

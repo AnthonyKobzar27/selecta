@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_090_130_20260123.json",
+  "summary": "250 events were recorded over a 12-minute interval, exhibiting sustained high velocity. Interface protocol notifications (LINEPROTO-5-UPDOWN) represent approximately 65% of the volume, complemented by spanning tree root guard transitions (18%) and PTP state changes (10%). Core-switch lf02.chc is the most active source, generating repetitive status updates for interface Ethernet39. The activity spans 35 unique network entities across 12 geographic sites, with heavy concentration in the chc, lax1, and laa sectors. Observable patterns include persistent BGP MD5 authentication mismatches (BADAUTH) on core routers tr01.sea and tr01.sfg, cyclical hardware flow tracker state changes at nyc1, and a severity level 3 process restart delay on legacy01.min. High-frequency line protocol transitions are evident across multiple core and leaf-router-switch roles, with root guard configuration changes consistently accompanying these interface events.",
+  "record_count": 1279,
+  "generated_at": "2026-01-24T10:00:55.932201+00:00"
+}

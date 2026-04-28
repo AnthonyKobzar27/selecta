@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_056_075_20260123.json",
+  "summary": "220 network events were recorded between 05:41 and 05:52 GMT across 38 unique devices, representing a high-velocity stream dominated by LINEPROTO-5-UPDOWN (57%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (20%) entries. Impact density is highest on devices lf06.lax1 and lf02.chc, which contribute the majority of telemetry through repetitive line protocol state transitions and corresponding spanning-tree updates. Observable patterns include frequent interface toggling between \"up\" and \"down\" states on Ethernet9, Ethernet39, and Ethernet30, often occurring in immediate succession with PTP port state changes and root guard configuration triggers. The data also contains BGP MD5 authentication failures (BADAUTH) on core routers tr01.sea and tr01.sfg, as well as recurring process initialization and restart delay sequences for the 'PhyIsland-FixedSystem' agent on legacy01.min. Severity is concentrated at levels 5 (Notice) and 6 (Informational), with specific hardware flow tracking activity transitions noted in the nyc1 site and link-state changes across the phi-boh infrastructure.",
+  "record_count": 1079,
+  "generated_at": "2026-01-24T09:48:13.109976+00:00"
+}

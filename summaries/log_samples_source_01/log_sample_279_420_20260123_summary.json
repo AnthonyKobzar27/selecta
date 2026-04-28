@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_279_420_20260123.json",
+  "summary": "A total of 250 network events were recorded over a nine-minute window, representing a high-velocity stream dominated by LINEPROTO-5-UPDOWN transitions (68%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE notifications (12%). Activity is concentrated across 32 unique devices, with the most active entity being the core switch lf02.chc, which generated frequent state changes and root guard updates on interface Ethernet39. Additional activity includes recurring FLOWTRACKING status updates from NYC-based L2 switches, PTP-6-PORT_STATE_CHANGE events on core switches at the ari site, and persistent MD5 authentication notifications (BADAUTH) on core routers tr01.sea and tr01.sfg. The data further contains recurring initialization logs for the PhyIsland agent on legacy01.min and several instances of host flapping and IP access permit/deny logs from VPN routers at tdc sites.",
+  "record_count": 849,
+  "generated_at": "2026-01-24T11:05:59.646474+00:00"
+}

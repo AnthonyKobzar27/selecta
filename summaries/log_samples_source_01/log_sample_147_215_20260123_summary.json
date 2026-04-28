@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_147_215_20260123.json",
+  "summary": "Monitoring over a ten-minute window reveals a high-velocity stream of 300 events across 16 unique sites and 28 distinct network entities. The highest impact density originates from vpn-router cltrtr01.nbopry at the tdc-nbopry site, which generated over 50% of the total volume through continuous IKEv2 session management and informational exchange logs. Categorized activity is dominated by interface state transitions (UPDOWN) and Spanning Tree protocol updates (ROOTGUARD_CONFIG_CHANGE), with core and leaf switches at the chc, lax1, and laa sites exhibiting the most frequent status changes. Observable patterns include persistent medium-severity URL filtering cloud connection failures on sea-bp-fw02, process restart delays on legacy01.min, and recurring hardware temperature sensor errors on swidf-a4.jrtc. Additionally, localized bursts of permitted traffic are documented via access control logs at the tdc-scard and tdc-ohio sites, while flow tracking state changes remain active on NYC-based access switches.",
+  "record_count": 3663,
+  "generated_at": "2026-01-24T10:22:29.699607+00:00"
+}

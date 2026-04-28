@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_328_491_20260123.json",
+  "summary": "185 network events logged between 15:04:51 and 15:10:23 GMT reflect a high-velocity trend, with interface line protocol transitions (UPDOWN) representing 76% of the total volume. Spanning-tree root guard activations (14%) and PTP port state changes (8%) are the other dominant message categories. The activity spans 46 unique devices across 19 sites, with the core-switch lf02.chc acting as the primary driver, contributing 25% of the total event count. Recurring patterns feature rapid state cycling of line protocols on specific ports—notably Ethernet39 on lf02.chc and Ethernet30 on lf13.laa—coinciding with spanning-tree configuration shifts and PTP master/disabled transitions. Additional data includes BGP adjacency resets, PIM neighbor changes on transit routers, hardware flow tracker activations in the nyc1 site, and a singular host flapping notification on device lf01.chr.aaa.",
+  "record_count": 567,
+  "generated_at": "2026-01-24T11:22:42.883337+00:00"
+}

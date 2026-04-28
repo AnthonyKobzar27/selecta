@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_293_439_20260123.json",
+  "summary": "A total of 231 network events were captured over a 13-minute window, reflecting high-velocity state cycling across 43 unique network entities. The activity is dominated by line protocol transitions (58%), followed by PTP port state modifications (16%) and spanning-tree root guard configuration triggers (16%). Impact density is highest on leaf-router-switch `lf06.lax1` and core-switch `lf02.chc`, both of which exhibit repetitive interface toggling and synchronized spanning-tree protection logs. While the majority of logs are informational or notice-level (Severity 5 and 6), the data explicitly includes Severity 3 process restart delays on `legacy01.min` and Severity 4 host flapping indicators on `lf01.chr.aaa`. Core routers additionally logged recurring MD5 authentication mismatches and BGP/PIM adjacency changes, particularly at the lax1, chc, and scs1 sites.",
+  "record_count": 1446,
+  "generated_at": "2026-01-24T11:10:52.416411+00:00"
+}

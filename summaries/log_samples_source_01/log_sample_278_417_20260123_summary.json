@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_278_417_20260123.json",
+  "summary": "312 network events were captured across 19 unique sites over a 20-minute period, characterized by high-velocity interface and configuration transitions. The log volume is dominated by `LINEPROTO-5-UPDOWN` (62%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (15%) messages, with `lf02.chc` at the `chc` site identified as the most active entity due to rapid state cycling on interface `Ethernet39`. The scale of impact spans multiple device roles, including core switches, leaf routers, and firewalls across geographical locations such as `lax1`, `nyc1`, `laa`, and `ari`. Notable patterns include recurring interface oscillations at sites `chc` and `lax1`, PTP synchronization adjustments at site `laa`, and repeated `TCP-6-BADAUTH` MD5 digest mismatches at sites `sea` and `sfg`. Severity 3 indicators are present, including `PROCMGR-3-PROCESS_DELAYRESTART` for the `PhyIsland` agent at site `min`, environment monitoring update failures on `cltfw01-nbwta`, and `LINK-3-UPDOWN` transitions at site `phi-boh`. Additionally, the data captures instances of `ETH-4-HOST_FLAPPING` at site `aaa-chr` and intermittent hardware flow tracker status changes at site `nyc1`.",
+  "record_count": 1855,
+  "generated_at": "2026-01-24T11:05:40.638854+00:00"
+}

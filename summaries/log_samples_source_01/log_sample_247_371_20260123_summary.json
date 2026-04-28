@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_247_371_20260123.json",
+  "summary": "A total of 200 events were recorded between 10:37:51 and 10:52:22 GMT, characterized by a high velocity of network state transitions. Approximately 75% of the logs are categorized as line protocol transitions (LINEPROTO-5-UPDOWN) and spanning tree updates (SPANTREE-6-ROOTGUARD_CONFIG_CHANGE), with lf06.lax1 and lf02.chc identified as the most active entities. The scope of activity involves 26 unique devices across 15 sites, including lax1, chc, laa, and nyc1. Observable patterns include recurring cycles of interface state toggling paired with root guard enablement, as well as PTP port state changes between master and disabled states on core switches lf13.laa and lf13.ari. Furthermore, core routers tr01.sea and tr01.sfg recorded repeated unexpected MD5 digest notifications, while legacy01.min reported multiple restarts and subsequent delay intervals for the 'PhyIsland-FixedSystem' process.",
+  "record_count": 1569,
+  "generated_at": "2026-01-24T10:55:27.634934+00:00"
+}

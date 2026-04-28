@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_256_380_20260123.json",
+  "summary": "Network telemetry indicates a volume of 300 events over a seven-minute window, characterized by high-velocity state transitions across 31 unique network entities. LINEPROTO-5-UPDOWN notices represent the dominant event category at approximately 78% of total volume, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (12%) and FLOWTRACKING notifications (6%). The highest impact density is localized to devices lf06.lax1 and lf02.chc, which collectively account for nearly 40% of all log activity. Observable patterns include high-frequency interface flapping on LAX1 and CHC Ethernet ports, a recurring PROCESS_DELAYRESTART loop for the 'PhyIsland-FixedSystem' on legacy01.min, and persistent TCP-6-BADAUTH MD5 digest mismatches affecting core routers in the SFG and SEA sites. Additional telemetry includes host flapping alerts within the AAA-CHR site and recurring PTP port state transitions across the ARI and NYC1 locations.",
+  "record_count": 2881,
+  "generated_at": "2026-01-24T10:59:11.153969+00:00"
+}

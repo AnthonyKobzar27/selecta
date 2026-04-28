@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_082_114_20260123.json",
+  "summary": "Total network activity consists of 224 log entries captured over a 13-minute interval, indicating a high-velocity environment dominated by LINEPROTO-5-UPDOWN state changes (61%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events (19%). Impact is concentrated across 25 unique network entities, with the highest density of activity originating from core and leaf switches `lf06.lax1`, `lf02.chc`, and `lf13.laa`. These devices exhibit recurring patterns of rapid interface state transitions on ports Ethernet8, Ethernet9, Ethernet39, and Ethernet30. The log set is primarily composed of severity 5 and 6 indicators, though it includes specific severity 3 alerts involving BGP connection collision resolutions on transit routers and process restart delays on legacy infrastructure. Additional technical patterns include consistent PTP port state cycles, hardware flow tracker transitions at the NYC1 site, and recurring invalid MD5 digests during TCP authentication attempts on core routers.",
+  "record_count": 1545,
+  "generated_at": "2026-01-24T09:57:52.065142+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_254_378_20260123.json",
+  "summary": "Total event volume reached 225 entries within a 16-minute window, characterized by a high velocity of interface transitions and state changes. Network activity is dominated by `LINEPROTO-5-UPDOWN` notifications (60%), which frequently occur in sequence with `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (21%) and `PTP-6-PORT_STATE_CHANGE` (11%). The most active source is `lf06.lax1`, with significant activity also originating from `lf02.chc` and `lf13.laa`, affecting a total of 28 unique network entities across multiple geographic sites. Observable patterns include persistent interface flapping on specific ports, notably Ethernet39 on `lf02.chc` and Ethernet30 on `lf13.laa`, accompanied by automated spanning-tree configurations. Technical markers include recurring 'PhyIsland-FixedSystem' process restarts on `legacy01.min` triggering delay-restart suppression, Severity 2 AAA server status transitions on `cltfw01-chc`, and recurring MD5 digest mismatches on core routers in the SFG and SEA sectors.",
+  "record_count": 1798,
+  "generated_at": "2026-01-24T10:58:29.069089+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_172_253_20260123.json",
+  "summary": "250 network events recorded over a 14-minute window indicate high-velocity activity, primarily dominated by LINEPROTO interface state transitions (62%) and SPANTREE root guard configuration updates (18%). Impact density is highest at the lax1 and chc sites, with leaf-router-switch lf06.lax1 identified as the most active entity due to rapid state cycling on interfaces Ethernet8 and Ethernet9. The scale of impact extends to 42 unique devices across the core, leaf, and distribution layers. Observable patterns include persistent interface flapping on Ethernet30 and Ethernet39 across multiple switches, recurrent process initialization failures for the 'PhyIsland' agent on legacy01.min resulting in a delay-restart threshold, and intermittent Severity 6 TCP authentication alerts regarding unexpected MD5 digests on core routers tr01.sfg and tr01.sea. Severity distribution is concentrated at level 5 (Notice) and level 6 (Informational), with localized Severity 3 link errors reported at the phi-boh site.",
+  "record_count": 1783,
+  "generated_at": "2026-01-24T10:30:05.950820+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_248_372_20260123.json",
+  "summary": "Total event volume reached 272 entries over a 29-minute window, characterized by a high-velocity trend of state changes primarily within the LINEPROTO (68%) and SPANTREE (14%) facilities. Activity is most densely concentrated at the chc site, specifically on core-switch lf02.chc, which recorded near-constant line protocol transitions on interface Ethernet39 accompanied by synchronized ROOTGUARD_CONFIG_CHANGE events. The operational scale involved 40 unique entities across 20 geographic locations, affecting various device roles including core routers, leaf-router-switches, and layer-2 switches. Observable data patterns include repetitive interface flapping and PTP state transitions between Master and Disabled states, most frequently on device lf13.laa. Technical indicators also highlight Severity 3 process restart delays on legacy equipment at the min site, BGP authentication failures (BADAUTH) on core routers in the sea and sfg regions, and recurring hardware flow tracker triggers across nyc1 switches.",
+  "record_count": 3078,
+  "generated_at": "2026-01-24T10:55:57.064995+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_123_181_20260123.json",
+  "summary": "304 network events were recorded between 13:28 and 13:44 GMT, reflecting high-frequency operational activity. The data is dominated by interface line protocol transitions (UPDOWN) and spanning tree state updates (ROOTGUARD_CONFIG_CHANGE), which together constitute approximately 80% of total log volume. Activity is densest among core and leaf switches at the LAX1, CHC, and LAA sites, specifically involving devices `lf06.lax1`, `lf02.chc`, and `lf13.laa`. The scale of impact extends to 25 unique network entities across regional hubs including NYC1, SCS1, and PHI-BOH. Observable patterns include a recurring sequence of rapid \"up/down\" interface flapping immediately followed by Root Guard re-enabling and Precision Time Protocol (PTP) state changes. While the majority of logs are low-severity informational (6) or notice (5) indicators, the data explicitly contains warnings for host flapping on `lf01.chr.aaa` and a Severity 3 process restart delay on `legacy01.min` due to a frequent restart threshold being met. BGP adjacency changes and MD5 authentication failures on core transit routers were also recorded.",
+  "record_count": 1808,
+  "generated_at": "2026-01-24T10:13:06.411931+00:00"
+}

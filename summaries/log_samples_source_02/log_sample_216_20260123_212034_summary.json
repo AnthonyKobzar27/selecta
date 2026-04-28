@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_216_20260123_212034.json",
+  "summary": "Six jitter metric events were captured in a synchronized snapshot at 09:38:07 GMT, demonstrating stable reporting velocity. This telemetry focuses exclusively on IPv4 jitter measurements (100%), involving six unique network hostnames across cloud and branch infrastructures. Activity is distributed equally across three primary communication paths: az-cld2 to az-cld1, sdwan-br2 to aws-cld1, and oci-cld1 to sdwan-br1, with cloud-sourced traffic accounting for 67% of the total volume. A consistent data pattern is present where each network path provides dual telemetry via both `__auto__` and `__auto__active` pingmesh instances, and all metadata tags for these sources and destinations are consistently set to active.",
+  "record_count": 6,
+  "generated_at": "2026-01-24T02:51:02.156888+00:00"
+}

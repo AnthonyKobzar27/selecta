@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_073_098_20260123.json",
+  "summary": "A total of 250 log events captured over a 17-minute window indicate a high-velocity sequence of network state transitions across 52 unique entities. Line protocol state changes (UPDOWN) are the dominant event type, comprising 74% of the dataset, while Spanning Tree Root Guard changes and PTP port state transitions represent 13% and 9% respectively. Activity density is highest for devices `lf06.lax1` and `lf02.chc`, which exhibit repetitive cycling of line protocol and configuration states on interfaces Ethernet 8, 9, 39, and 40. The scale of impact involves diverse device roles—including core switches, leaf routers, and l2-switches—across sites such as lax1, nyc1, chc, and ari. Observed patterns consist primarily of Severity 5 and 6 indicators characterized by synchronized interface state toggling, accompanying spanning tree reconfigurations, and recurring process initialization events on legacy hardware, alongside occasional BGP adjacency resets and TCP MD5 authentication errors.",
+  "record_count": 1879,
+  "generated_at": "2026-01-24T09:54:28.889659+00:00"
+}

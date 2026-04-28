@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_010_010_20260123.json",
+  "summary": "Monitoring systems recorded 258 events over an 11-minute window, characterized by high-velocity activity primarily involving interface and protocol state transitions. The data is dominated by LINEPROTO-5-UPDOWN events, accounting for approximately 64% of the total volume, while SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (16%) and PTP-6-PORT_STATE_CHANGE (11%) constitute the remaining primary traffic. Impact density is concentrated on leaf-router-switches and core switches, with the highest activity levels observed from devices lf06.lax1 and lf02.chc. The scale of impact extends to 40 unique network entities across multiple geographic sites, including nyc1, lax1, chc, and laa. Observable patterns include recurring sequences where interface state toggling is immediately followed by spanning tree root guard re-enforcement and PTP port state resets. Additionally, the logs contain repeated process management indicators on legacy01.min where the 'PhyIsland-FixedSystem' agent reached restart thresholds, alongside persistent MD5 digest mismatches for BGP sessions on core routers in the sea and sfg regions.",
+  "record_count": 1340,
+  "generated_at": "2026-01-24T09:31:12.002002+00:00"
+}

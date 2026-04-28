@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_326_488_20260123.json",
+  "summary": "Over 420 events were recorded during this 6.5-minute window, maintaining a high velocity of telemetry dominated by IKEv2 session negotiations and Dead Peer Detection (DPD) queries, which account for approximately 75% of the total volume. The most active source is the vpn-router `cltrtr01.nbopry` (172.20.1.193), which is primarily generating state machine traces and negotiation context deletions. The scale of activity involves approximately 30 unique network entities across multiple geographic sites, including nyc1, lax1, chc, and sdp. Observable patterns include frequent interface state transitions (LINEPROTO-5-UPDOWN) on core and leaf switches, recurring Spanning Tree root guard configuration logs, and persistent cloud connection failure indicators on firewall devices. Technical logs also show localized thermal sensor read failures on specific end-user switches and BGP MD5 authentication mismatches on core routing infrastructure.",
+  "record_count": 2579,
+  "generated_at": "2026-01-24T11:21:59.427935+00:00"
+}

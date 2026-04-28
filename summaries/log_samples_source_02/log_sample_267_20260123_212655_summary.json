@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_267_20260123_212655.json",
+  "summary": "The metrics log contains eight jitter events recorded at a synchronized timestamp of 04:08:07 GMT, representing a stable point-in-time snapshot of network performance. Jitter metrics comprise 100% of the event types, all categorized under the ipv4 pingmesh type with 62.5% of records utilizing the __auto__active instance. Impact density is highest at the destination host az-cld1, which accounts for 50% of the total event activity. The data reflects a scale of impact involving five unique source entities—aws-cld1, oci-cld1, az-cld2, sw-eq-dc11, and sdwan-br2—communicating with four unique destination hostnames across cloud, datacenter, and branch captions. Observable patterns indicate that cloud-to-cloud traffic is the primary communication path (50%), followed by branch-to-branch connectivity (25%), with all source and destination labels maintaining an active tag status.",
+  "record_count": 8,
+  "generated_at": "2026-01-24T02:59:45.223854+00:00"
+}

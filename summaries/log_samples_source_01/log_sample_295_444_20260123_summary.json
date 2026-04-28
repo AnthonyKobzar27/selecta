@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_295_444_20260123.json",
+  "summary": "Network event volume totaled 190 logs between 00:50:42 and 00:55:43 GMT, reflecting a high-velocity period of interface and protocol state transitions. Activity is heavily dominated by `LINEPROTO-5-UPDOWN` transitions, which account for approximately 68% of total events, frequently occurring alongside `SPANTREE-6-ROOTGUARD` and `PTP-6-PORT_STATE_CHANGE` notifications. The leaf router `lf06.lax1` represents the highest impact density, exhibiting continuous state cycling across interfaces Ethernet8 and Ethernet9. The scope of activity encompasses 26 unique devices across 16 geographic sites, affecting core switches, leaf routers, and transit infrastructure. Recorded patterns include rapid interface flapping across multiple sites (LAX1, CHC, LAA, TEX), synchronized BGP and PIM adjacency changes at the scs1 site, and recurring `PhyIsland` process initialization cycles on `legacy01.min` resulting in a severity 3 restart delay. Additionally, the data contains severity 6 `BADAUTH` MD5 digest notifications at the sea and sfg sites and hardware flow tracking transitions at nyc1.",
+  "record_count": 531,
+  "generated_at": "2026-01-24T11:11:37.684636+00:00"
+}

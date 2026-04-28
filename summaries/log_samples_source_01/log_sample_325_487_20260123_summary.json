@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_325_487_20260123.json",
+  "summary": "Total event volume reached 300 messages within a 30-minute window, exhibiting a high-velocity trend characterized by frequent sub-second event clusters. Activity is dominated by `LINEPROTO-5-UPDOWN` interface transitions (68%), `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` events (18%), and `PTP-6-PORT_STATE_CHANGE` status updates (9%). Impact density is highest at the `chc` and `lax1` sites, specifically involving devices `lf02.chc` and `lf06.lax1`, which together account for the majority of status logging. The operational scale encompasses 18 unique network entities across 15 geographic locations including core, leaf, and transit router roles. Observable data patterns include rapid interface state cycling on specific ports such as Ethernet39 and Ethernet30, recurring BGP MD5 authentication mismatches on core routers, and recurring spanning tree root guard activations, with the majority of logs categorized at notice (Severity 5) and informational (Severity 6) levels.",
+  "record_count": 3357,
+  "generated_at": "2026-01-24T11:21:21.039237+00:00"
+}

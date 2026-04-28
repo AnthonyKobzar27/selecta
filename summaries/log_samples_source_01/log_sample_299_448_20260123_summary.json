@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_299_448_20260123.json",
+  "summary": "A total of 268 network events were recorded between 08:48 and 09:05 GMT, representing a high-velocity stream of operational state transitions. Activity is dominated by line protocol UPDOWN events (68%), followed by PTP port state transitions (14%) and Spanning Tree root guard configuration changes (11%). Impact density is highest on devices `lf06.lax1` and `lf02.chc`, which account for the majority of interface fluctuations. The scope of impact involves 22 unique network entities across multiple sites, including lax1, chc, laa, tex, and nyc1. Observable patterns include frequent state toggling on specific interfaces, notably Ethernet30 at site laa and Ethernet39 at site chc. The data is characterized by Notice (5) and Informational (6) severity levels, with localized instances of Warning (4) indicators for host flapping on `lf01.chr.aaa` and Error (3) logs regarding process restart delays on `legacy01.min`. Supplemental telemetry includes periodic BGP adjacency changes and unexpected MD5 digests on core routing segments.",
+  "record_count": 1912,
+  "generated_at": "2026-01-24T11:13:02.763688+00:00"
+}

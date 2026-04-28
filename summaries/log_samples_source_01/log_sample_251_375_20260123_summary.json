@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_251_375_20260123.json",
+  "summary": "Total event volume reached 347 entries during the 24-minute window, exhibiting a high-velocity trend characterized by rapid-fire interface state transitions. Line protocol status changes (UPDOWN) are the dominant event type, representing approximately 78% of the total log volume, while Spanning Tree Root Guard configuration changes and PTP port state transitions account for 10% and 7% respectively. Impact density is highest on device `lf06.lax1`, which serves as the most active entity, though the activity is distributed across 61 unique network sources spanning multiple geographic sites. Observable patterns consist primarily of severity level 5 (Notice) and 6 (Informational) events, specifically the repetitive cycling of Ethernet interfaces between \"up\" and \"down\" states, often immediately followed by Root Guard enablement and PTP state shifts. Occasional severity 3 entries are present, involving BGP reset notifications and process restart delays on legacy ballpark infrastructure.",
+  "record_count": 3042,
+  "generated_at": "2026-01-24T10:57:18.379823+00:00"
+}

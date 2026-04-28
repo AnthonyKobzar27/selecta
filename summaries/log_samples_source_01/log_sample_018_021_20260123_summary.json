@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_018_021_20260123.json",
+  "summary": "Network activity consists of 200 events logged over a 13-minute window, characterized by high-velocity cycling of interface and protocol states. The data is dominated by LINEPROTO-5-UPDOWN notifications (68%), supplemented by frequent SPANTREE-6-ROOTGUARD_CONFIG_CHANGE and PTP-6-PORT_STATE_CHANGE messages. Activity density is highest among core and leaf switches, specifically lf06.lax1, lf02.chc, and lf13.laa, which exhibit rapid, repetitive \"up\" and \"down\" transitions on interfaces Ethernet8, Ethernet39, and Ethernet30, respectively. This operational pattern affects approximately 25 unique network entities across multiple sites, including lax1, chc, laa, and nyc1. Observable patterns include synchronized Root Guard configuration updates and Master-to-Disabled PTP state changes corresponding with line protocol transitions, alongside recurring Severity 3 process restart delays on legacy01.min and intermittent Severity 6 BGP authentication digest failures on core routing assets.",
+  "record_count": 1285,
+  "generated_at": "2026-01-24T09:33:42.636644+00:00"
+}

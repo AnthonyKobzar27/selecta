@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_095_135_20260123.json",
+  "summary": "Monitoring systems recorded 375 network events between 12:13:36 and 12:20:20 GMT, characterized by a high-velocity stream of IKEv2 signaling and interface state transitions. Activity is heavily concentrated on the `cltrtr01.nbopry` vpn-router (172.20.1.193), which accounts for approximately 72% of the total log volume through continuous IKEv2 INFORMATIONAL exchanges, packet encryption sequences, and state machine transitions. The impact scale extends to 34 unique network entities across global sites including NYC1, LAX1, CHC, and LAA. Observable data patterns include frequent `LINEPROTO-5-UPDOWN` toggling on multiple access and core switches, often immediately followed by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` indicators. Additional technical data points include repeated MD5 digest mismatches (`TCP-6-BADAUTH`) on core routers, URL filtering cloud connection failures on `sea-bp-fw02`, and recurring process restarts and agent initializations on legacy IR systems in the MIN site.",
+  "record_count": 2589,
+  "generated_at": "2026-01-24T10:03:16.740743+00:00"
+}

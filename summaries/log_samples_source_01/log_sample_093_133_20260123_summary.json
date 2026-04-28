@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_093_133_20260123.json",
+  "summary": "Total log volume reached 200 events within a 17-minute window, driven primarily by high-frequency interface state transitions and spanning-tree updates. `LINEPROTO-5-UPDOWN` messages constitute approximately 72% of the data, followed by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` at 16%. Impact density is highest on `lf06.lax1` and `lf02.chc`, which exhibit continuous cycling of line protocol states and root guard activations on Ethernet9 and Ethernet39, respectively. The scale of activity involves 22 unique network entities across sites including NYC1, LAX1, CHC, and ARI. Observable patterns include recurring PTP port state changes between master and disabled on core switches, periodic BGP MD5 digest mismatches on core routers `tr01.sea` and `tr01.sfg`, and persistent restart delay cycles for the `PhyIsland-FixedSystem` process on `legacy01.min`. Localized host flapping was also identified at the `aaa-chr` site involving VLAN 25.",
+  "record_count": 1572,
+  "generated_at": "2026-01-24T10:02:14.126165+00:00"
+}

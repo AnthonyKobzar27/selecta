@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_193_286_20260123.json",
+  "summary": "A total of 325 events were captured within a 10-minute window, indicating high log velocity characterized by sustained bursts of repetitive state signaling. Dominant activity consists of IKEv2 session negotiation traces and security exchange requests from vpn-router cltrtr01.nbopry, accounting for approximately 74% of the total volume. Impact is distributed across 21 unique network entities across multiple sites including chc, lax1, nyc1, min, and sea-bpwifi. Frequent line protocol transitions are observed on core-switch lf02.chc and leaf-switch lf06.lax1, with Ethernet39 on the former showing consistent state changes and concurrent root guard configuration events. Additional patterns include severity 3 process management logs regarding repeated restart delays on legacy01.min, persistent cloud connection failure alerts on firewalls at sea-bpwifi, and recurrent BGP MD5 digest authentication mismatches on core transit routers.",
+  "record_count": 3466,
+  "generated_at": "2026-01-24T10:37:55.631963+00:00"
+}

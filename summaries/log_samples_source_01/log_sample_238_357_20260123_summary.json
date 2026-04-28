@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_238_357_20260123.json",
+  "summary": "This eight-minute observation window recorded 238 network events, maintaining a high velocity of approximately 30 logs per minute. Activity is dominated by interface state transitions, with LINEPROTO-5-UPDOWN messages accounting for 58% of the total volume, followed by PTP port state changes (24%) and Spanning Tree root guard configuration adjustments (12%). The scale of impact is broad, involving 29 unique sites and 40 distinct devices, though impact density is highest on leaf-router-switch lf06.lax1, which was responsible for nearly 20% of the total activity. Observable data patterns include rapid, recurring state cycles on specific interfaces—most notably Ethernet39 on core-switch lf02.chc and Ethernet30 on core-switch lf13.laa—where line protocol toggles frequently coincide with PTP Master/Disabled transitions and root guard re-enabling. While the log profile is primarily composed of severity 5 (Notice) and 6 (Informational) events, the data includes isolated instances of severity 3 BGP notifications at site scs1, severity 4 host flapping at site aaa-chr, and severity 6 MD5 authentication mismatches across several core transit routers.",
+  "record_count": 1073,
+  "generated_at": "2026-01-24T10:52:54.720240+00:00"
+}

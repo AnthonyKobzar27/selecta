@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_108_156_20260123.json",
+  "summary": "A total of 219 network events were recorded across 18 geographic sites over a 12.5-minute window, reflecting a sustained high-velocity trend concentrated on switching infrastructure. Activity is primarily driven by line protocol state transitions (UPDOWN), which represent approximately 55% of the total log volume, followed by Root Guard configuration changes (14%) and PTP port state transitions (14%). Impact density is highest on leaf-router and core switches, specifically devices `lf06.lax1` and `lf02.chc`, within a broader scale involving 43 unique network entities. Observable data patterns are characterized by rapid interface cycling, BGP adjacency changes, and Severity 3 process restart delays on the `legacy01.min` ballpark legacy system. Additionally, the data contains recurrent Severity 6 TCP authentication failures related to invalid MD5 digests on core transit routers and Severity 4 host flapping indicators on localized Layer 2 switches.",
+  "record_count": 1328,
+  "generated_at": "2026-01-24T10:07:56.021296+00:00"
+}

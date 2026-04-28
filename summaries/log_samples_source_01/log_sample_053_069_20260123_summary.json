@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_053_069_20260123.json",
+  "summary": "A total of 250 system events were logged across 37 unique network entities within a 21-minute window, reflecting a high-velocity stream dominated by interface state transitions. The primary event type is `UPDOWN` line protocol changes (Severity 5), accounting for approximately 82% of the total volume, while `ROOTGUARD_CONFIG_CHANGE` (Severity 6) comprises 12% of the log data. Impact density is highest on the devices `lf06.lax1` and `lf02.chc`, which exhibit rapid state cycles on interfaces Ethernet8, Ethernet9, and Ethernet39 respectively. Observable patterns include recurring `PORT_STATE_CHANGE` logs relating to Precision Time Protocol (PTP) master transitions, BGP adjacency changes on core transit routers, and repeated process initialization and delay-restart sequences for the 'PhyIsland-FixedSystem' agent on `legacy01.min`. The majority of activity is localized within the core-switch and leaf-router-switch roles across the lax1, chc, ari, and nyc1 sites.",
+  "record_count": 1680,
+  "generated_at": "2026-01-24T09:47:02.404683+00:00"
+}

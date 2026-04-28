@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_349_20260123_213809.json",
+  "summary": "Total activity comprises five jitter metric events, exhibiting a volume peak at 10:38:07 GMT where 80% of the data is concentrated. Jitter measurements represent 100% of the event types, focusing on IPv4 network performance between cloud and datacenter endpoints. Impact density is highest at destination host `aws-cld1` (10.167.0.50), which is the target for 80% of the observed metrics. The scale of impact encompasses four unique hostnames and four distinct IP addresses across geographically dispersed locations. Observable patterns include the concurrent reporting of metrics from both `__auto__` and `__auto__active` pingmesh instances for cloud-to-cloud paths involving sources `az-cld2` and `aws-cld2`, while a single datacenter-to-cloud metric was recorded in the preceding 15-minute interval. All monitored entities are classified with \"active\" status tags.",
+  "record_count": 5,
+  "generated_at": "2026-01-24T03:13:41.794714+00:00"
+}

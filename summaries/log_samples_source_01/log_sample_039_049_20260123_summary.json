@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_039_049_20260123.json",
+  "summary": "Network logging captured 300 events over an 18-minute window, reflecting a high-velocity stream dominated by interface state transitions. Approximately 68% of the data consists of `LINEPROTO-5-UPDOWN` notifications, frequently synchronized with `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (15%) and `PTP-6-PORT_STATE_CHANGE` (10%) events. Activity is densely concentrated on three primary devices—`lf06.lax1`, `lf02.chc`, and `lf13.laa`—impacting 18 unique entities across global sites including lax1, chc, laa, nyc1, and tex. Observable patterns reveal recurring up/down cycles on specific interfaces such as Ethernet39 and Ethernet30, interspersed with severity 6 security logs (IPACCESSLOGP), BGP authentication digests (BADAUTH), and localized process management events including agent initializations and delayed restarts. The data is characterized primarily by severity 5 and 6 notifications, with isolated severity 3 and 4 indicators related to process manager transitions and host mac-address movement.",
+  "record_count": 2038,
+  "generated_at": "2026-01-24T09:41:31.399281+00:00"
+}

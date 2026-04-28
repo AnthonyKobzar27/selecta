@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_061_083_20260123.json",
+  "summary": "Network activity recorded 250 events over a ten-minute window, characterized by high-velocity transitions primarily consisting of LINEPROTO-5-UPDOWN (68%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (12%) message types. Impact density is highest at the chc and lax1 sites, specifically involving devices lf02.chc and lf06.lax1, while the total scale of impact encompasses 27 unique network entities across 16 geographic locations. Data patterns show frequent cycling of interface line protocols between up and down states, often occurring in immediate succession with corresponding PTP-6-PORT_STATE_CHANGE and spanning-tree configuration events. While activity is mostly localized to severity 5 and 6 notifications, the data explicitly includes severity 4 host flapping indicators at the aaa-chr site, severity 3 process delay restarts on legacy equipment in min, and recurring TCP-6-BADAUTH MD5 digest mismatches reported by core routers in sea and sfg.",
+  "record_count": 1106,
+  "generated_at": "2026-01-24T09:50:18.078529+00:00"
+}

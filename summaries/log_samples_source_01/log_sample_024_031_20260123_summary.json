@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_024_031_20260123.json",
+  "summary": "260 total events were recorded over an 18-minute window, reflecting high-velocity activity across the network fabric. Approximately 78% of the log volume consists of interface state transitions and line protocol updates, primarily at severity level 5 (Notice). The remaining activity is dominated by spanning-tree root guard configuration changes and Precision Time Protocol (PTP) port state shifts, accounting for 15% of the entries. Activity is most dense at source `lf06.lax1`, which exhibits frequent status cycles, followed by significant reporting from `lf02.chc` and `lf13.laa`. The scope of impact involves 21 unique network entities across multiple sites, including lax1, chc, nyc1, and laa. Observable patterns include persistent MD5 authentication mismatches on core routers in sea and sfg, host flapping indicators at nyc1 and aaa-chr, and recurring agent initialization sequences on legacy infrastructure in min.",
+  "record_count": 1949,
+  "generated_at": "2026-01-24T09:36:25.159585+00:00"
+}

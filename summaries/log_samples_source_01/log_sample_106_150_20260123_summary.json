@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_106_150_20260123.json",
+  "summary": "Total event volume reached 311 entries over a seven-minute window, characterized by a continuous stream of network state and session logs. Messaging is dominated by IKEv2 VPN session traces originating from the vpn-router `cltrtr01.nbopry`, which accounts for approximately 59% of the total activity. The scale of impact involves 24 unique network entities across multiple regional sites, including lax1, chc, tex, and nyc1. Interface line protocol transitions (`LINEPROTO-5-UPDOWN`) constitute the second most prevalent category at 22%, with recurring state changes observed on specific ports such as Ethernet39 and Ethernet30. Observable patterns include high-frequency IKEv2 informational exchanges, frequent spanning tree root guard configuration updates, and hardware flow tracker status changes. Technical logs also capture specific indicators such as unexpected MD5 digests on core routers, URL-filtering cloud connection failures on firewall devices, and temperature sensor read errors on end-user switches.",
+  "record_count": 2712,
+  "generated_at": "2026-01-24T10:07:10.976487+00:00"
+}

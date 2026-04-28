@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_135_194_20260123.json",
+  "summary": "A total of 234 events were recorded over a 26-minute window, reflecting a high-velocity operational environment with frequent bursts of activity across 60 unique network entities spanning 26 distinct sites. Core-switch lf02.chc is the most active source, accounting for the highest density of event logs. The primary event types are LINEPROTO-5-UPDOWN (62%), SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (18%), and PTP-6-PORT_STATE_CHANGE (11%). Observable patterns include rapid, cyclical toggling of line protocol states and recurrent root guard re-configurations, primarily concentrated within the lax1, chc, and laa site clusters. While informational logs (Severity 5 and 6) constitute the majority of the volume, the data explicitly captures Severity 3 process restart delays on legacy01.min, MD5 digest validation failures on core transit routers, and host flapping warnings on access switches.",
+  "record_count": 2948,
+  "generated_at": "2026-01-24T10:18:29.885993+00:00"
+}

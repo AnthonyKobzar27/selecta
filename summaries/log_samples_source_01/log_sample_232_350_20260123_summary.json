@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_232_350_20260123.json",
+  "summary": "Activity during this 16-minute window comprises 315 total events, characterized by a high velocity of interface state transitions and configuration notifications. Approximately 80% of the log volume is dominated by LINEPROTO-5-UPDOWN (60%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (20%) messages, reflecting frequent port status toggling. The highest impact density is centered on devices lf02.chc and lf06.lax1, which are responsible for the majority of interface transitions on ports Ethernet39, Ethernet8, and Ethernet9. A total of 44 unique network entities across 26 geographic sites are represented in the dataset. Observable patterns include recurring rapid-cycle state changes between \"up\" and \"down\" across multiple core and leaf switches, often accompanied by PTP port state shifts and hardware flow tracker activity. Additionally, the data contains isolated occurrences of host flapping in VLAN 25, low-severity TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sea and tr01.sfg, and a process delay-restart cycle for the PhyIsland-FixedSystem agent at the min site.",
+  "record_count": 1552,
+  "generated_at": "2026-01-24T10:50:52.868685+00:00"
+}

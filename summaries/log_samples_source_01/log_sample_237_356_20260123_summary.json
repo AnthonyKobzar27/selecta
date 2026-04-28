@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_237_356_20260123.json",
+  "summary": "Total event volume reached 226 records over a 12-minute window, indicating a high-velocity period of interface and protocol state transitions. Activity is primarily driven by LINEPROTO-5-UPDOWN (approximately 62%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (approximately 18%) events, representing a high-density cycle of link state changes and STP guard activations. Impact is distributed across 28 unique network entities, with the highest activity density concentrated on the core switch lf13.laa, the core switch lf02.chc, and the leaf router-switch lf06.lax1. Observable patterns include repetitive state toggling on specific interfaces—notably Ethernet30, Ethernet36, and Ethernet39—often occurring in sub-minute intervals. While notice and informational severities (5 and 6) constitute the vast majority of the data, the logs also capture occasional mid-severity indicators (Severity 3 and 4), including BGP neighbor resets on transit routers, host flapping notifications on L2-switch-wifi roles, and process manager restart delays on legacy infrastructure.",
+  "record_count": 1570,
+  "generated_at": "2026-01-24T10:52:31.223632+00:00"
+}

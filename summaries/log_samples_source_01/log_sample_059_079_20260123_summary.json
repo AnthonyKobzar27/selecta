@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_059_079_20260123.json",
+  "summary": "Total event volume reached 255 entries over a seven-minute window, characterized by high-velocity bursts of VPN negotiation traffic. Approximately 78% of the log data consists of IKEv2 informational exchange requests, packet encryption traces, and state machine transitions, while interface status changes (LINEPROTO-5-UPDOWN) and spanning tree updates (ROOTGUARD_CONFIG_CHANGE) account for nearly 15% of remaining activity. The impact density is centered on the vpn-router `cltrtr01.nbopry` (172.20.1.193), which generated the vast majority of events. The scale of impact extends across 22 unique network entities and sites, including lax1, chc, nyc1, and was. Observable patterns include repetitive line protocol state cycles on leaf and core switches, frequent hardware flow tracker transitions between active and inactive states, and persistent URL filtering cloud connection failure attempts originating from the `sea-bp-fw02` firewall. Additionally, low-severity security indicators such as permitted TCP packets and invalid MD5 digests on BGP sessions are present in the data stream.",
+  "record_count": 2583,
+  "generated_at": "2026-01-24T09:49:44.479573+00:00"
+}

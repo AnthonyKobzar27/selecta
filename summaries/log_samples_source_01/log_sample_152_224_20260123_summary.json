@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_152_224_20260123.json",
+  "summary": "Dataset volume totals 250 events recorded over an 11-minute period, indicating a high velocity of state transitions across 18 unique network devices. Line protocol interface updates (LINEPROTO-5-UPDOWN) are the dominant event type at 68%, followed by spanning tree Root Guard changes at 14% and PTP port state modifications at 10%. The highest impact density is localized to devices lf06.lax1 and lf02.chc, which exhibit the most frequent telemetry updates. Recurring patterns in the logs include high-frequency cycles of interfaces toggling between \"up\" and \"down\" states—specifically on Ethernet8, 9, 30, and 39—which are consistently paired with PTP state transitions and automated Root Guard activations. Additional logged activity includes Severity 6 BGP MD5 authentication failures on core routers at the sfg and sea sites, as well as a recurring Severity 3 error involving process restart delays for the 'PhyIsland-FixedSystem' agent on the legacy01.min device.",
+  "record_count": 1201,
+  "generated_at": "2026-01-24T10:24:16.426596+00:00"
+}

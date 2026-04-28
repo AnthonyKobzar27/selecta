@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_233_351_20260123.json",
+  "summary": "A total of 250 network events were recorded over an eight-minute window, characterized by high-velocity state transitions where line protocol (UPDOWN) events constitute approximately 74% of the total volume. Activity is most densely concentrated on the leaf-router-switch lf06.lax1, which exhibits frequent status changes across Ethernet interfaces 6, 8, 9, 39, and 40. The impact scales across 36 unique entities across multiple sites including lax1, chc, nyc1, and ari. Observable patterns include repetitive interface flapping, particularly on Ethernet39 at lf02.chc, which is consistently followed by Root Guard configuration updates. Additionally, the data captures a cluster of PTP parent changes and port-vlan state shifts at the laa site, persistent TCP-6-BADAUTH MD5 digest errors on core routers tr01.sea and tr01.sfg, and recurring Level 3 process delay restarts for the PhyIsland system on legacy01.min.",
+  "record_count": 2568,
+  "generated_at": "2026-01-24T10:51:19.406956+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_178_262_20260123.json",
+  "summary": "A total of 264 network events were recorded over a 24-minute window, exhibiting high velocity characterized by frequent interface state transitions. Activity is dominated by LINEPROTO-5-UPDOWN (58%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (22%) messages, reflecting a high frequency of port status cycling and spanning tree root guard toggling. The leaf-router-switch lf06.lax1 and core-switch lf02.chc are the primary sources of activity, contributing the highest volume of logs across multiple Ethernet interfaces. The scale of impact involves 26 unique devices across 20 distinct geographic sites. Observable patterns include rapid PTP port state transitions, BGP and PIM adjacency changes at core transit nodes, and recurring TCP-6-BADAUTH MD5 digest errors at sea and sfg locations. Additionally, the data captures multiple PROCMGR process initialization and delay-restart cycles for the legacy01.min system.",
+  "record_count": 2425,
+  "generated_at": "2026-01-24T10:32:32.475781+00:00"
+}

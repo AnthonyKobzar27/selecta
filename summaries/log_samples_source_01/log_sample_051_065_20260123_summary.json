@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_051_065_20260123.json",
+  "summary": "Network monitoring for the current window reflects a high volume of activity totaling approximately 320 events across 33 unique devices and 17 distinct sites, characterized by a stable but high-velocity flow of IKEv2 security association traces. The most active entity is the vpn-router cltrtr01.nbopry (172.20.1.193), which accounts for over 65% of the total volume through continuous state machine traces and INFORMATIONAL exchange logging. Significant secondary activity includes frequent interface state transitions (LINEPROTO-5-UPDOWN) and corresponding Spanning Tree Root Guard configuration changes on core and leaf switches across lax1, chc, and nyc1. Additional observable patterns include PIM neighbor and designated router changes in chc and phi-boh, recurring TCP MD5 digest mismatches on core routers tr01.sea and tr01.sfg, and persistent cloud connection failure attempts reported by firewall sea-bp-fw02. Technical hardware alerts are also present, specifically involving recurring temperature sensor failures on switch swidf-a4.jrtc.",
+  "record_count": 2351,
+  "generated_at": "2026-01-24T09:46:03.442250+00:00"
+}

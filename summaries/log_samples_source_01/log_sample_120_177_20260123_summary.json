@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_120_177_20260123.json",
+  "summary": "A total of 271 network events were recorded between 21:10 and 21:38 GMT, characterized by high-velocity interface state transitions across 20 unique entities at multiple regional sites. The log volume is dominated by LINEPROTO-5-UPDOWN notifications (66%), followed by SPANTREE root guard configuration changes (15%) and PTP port state transitions (11%). Leaf-router lf06.lax1 and core-switch lf02.chc represent the highest impact density, both recording frequent cycling of line protocols and spanning tree states. Explicitly observable patterns include persistent TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sea and tr01.sfg, localized host flapping in VLAN 25 on lf01.chr.aaa, and recurring process manager restart delays for the PhyIsland-FixedSystem agent on legacy01.min. Impacted hardware roles are concentrated among core-switches and leaf-router-switches.",
+  "record_count": 3670,
+  "generated_at": "2026-01-24T10:11:55.260490+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_260_387_20260123.json",
+  "summary": "400 total network events were recorded between 10:50:01 and 11:14:32 GMT, reflecting a high-velocity telemetry stream dominated by `LINEPROTO-5-UPDOWN` state transitions, which account for approximately 78% of the total volume. Activity is distributed across 34 unique entities, with the highest impact density concentrated on `lf06.lax1` (leaf-router-switch) and `lf02.chc` (core-switch). Recurrent patterns include rapid toggling between \"up\" and \"down\" states on specific interfaces—most notably Ethernet39 on `lf02.chc` and Ethernet30 on `lf13.laa`—frequently followed by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` notices and `PTP-6-PORT_STATE_CHANGE` transitions between Master and Disabled states. Security logs from `cltrtr01.gmu` consistently document denied TCP traffic from `10.160.87.22` to external IP `209.67.185.119`. Furthermore, the `PhyIsland-FixedSystem` agent on `legacy01.min` exhibits a pattern of frequent initializations followed by `PROCMGR-3-PROCESS_DELAYRESTART` events, while `lw6e02.nyc1` and `lf01.chr.aaa` report low-severity host flapping between virtual and physical interfaces.",
+  "record_count": 2917,
+  "generated_at": "2026-01-24T11:00:38.921200+00:00"
+}

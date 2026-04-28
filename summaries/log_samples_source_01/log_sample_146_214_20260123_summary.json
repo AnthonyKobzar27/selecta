@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_146_214_20260123.json",
+  "summary": "Network log activity totals 198 events recorded over a seven-minute window, reflecting high velocity and sustained messaging across the infrastructure. Dominant event types consist primarily of line protocol state transitions (72%) and spanning tree configuration updates (16%), specifically recurring Root Guard enablement. The highest density of activity is attributed to device lf06.lax1, which accounts for frequent status toggling across Ethernet interfaces 8, 9, and 40, followed by core-switch lf02.chc. Impact is distributed across 24 unique network entities across sites including lax1, chc, nyc1, and ari. Observable patterns include rapid interface cycling on core and leaf routers, MD5 authentication failures (BADAUTH) on core routers tr01.sea and tr01.sfg, and repeated process initialization sequences for the PhyIsland-FixedSystem on legacy01.min. Secondary patterns include PTP port state changes between Master and Disabled and environmental monitoring updates on firewall cltfw01-nbwta. While most logs remain at severity levels 5 (Notice) and 6 (Informational), level 3 (Error) indicators are present regarding process restart delays and hardware environment updates.",
+  "record_count": 711,
+  "generated_at": "2026-01-24T10:21:56.771063+00:00"
+}

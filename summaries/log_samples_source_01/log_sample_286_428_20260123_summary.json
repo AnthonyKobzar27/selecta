@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_286_428_20260123.json",
+  "summary": "181 network events were recorded over a six-minute interval, exhibiting high-velocity activity characterized by rapid interface state transitions and configuration updates. The dataset is dominated by line protocol status changes (LINEPROTO-5-UPDOWN at 58%) and spanning tree root guard activations (SPANTREE-6-ROOTGUARD_CONFIG_CHANGE at 20%), with PTP port state modifications accounting for 12% of the volume. Impact density is concentrated on the core-switch `lf02.chc` and leaf-router `lf06.lax1`, which together account for a significant portion of the telemetry, while the total scale of impact reaches 22 unique entities across various sites including nyc1, lax1, and laa. Observable patterns include recurring `PhyIsland-FixedSystem` process restart delays on `legacy01.min`, periodic `TCP-6-BADAUTH` MD5 digest alerts on core routers, and localized host flapping and hardware flow tracking transitions. High-frequency state cycles are most visible on interfaces Ethernet39 on `lf02.chc` and Ethernet30 on `lf13.laa`.",
+  "record_count": 680,
+  "generated_at": "2026-01-24T11:08:27.031748+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_198_20260123_211826.json",
+  "summary": "Fourteen total metric events were recorded simultaneously at 01:53:07 GMT, reflecting a stable polling interval across the monitoring infrastructure. Network performance data is the dominant event type, with jitter metrics comprising 78.6% of the volume and HTTP probe load times accounting for the remaining 21.4%. The highest impact density is centered on the destination host sdwan-br2, which is targeted in 42.8% of the total activity. The scale of impact involves seven unique source entities—including GCP, OCI, AWS, and Azure cloud instances—and five unique destination hostnames across datacenter and branch categories. Observable patterns include the consistent use of the http_page_load UDF profile for web insights and the execution of automated pingmesh diagnostics across hybrid-cloud environments.",
+  "record_count": 14,
+  "generated_at": "2026-01-24T02:47:55.734041+00:00"
+}

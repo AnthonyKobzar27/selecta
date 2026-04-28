@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_231_349_20260123.json",
+  "summary": "281 network events were logged during this interval, reflecting a high-velocity period of interface and protocol state transitions across 23 unique entities and 21 regional sites. Line protocol transitions (UPDOWN) represent the dominant event type at 68% of total volume, followed by PTP port state changes and Spanning Tree root guard modifications, which each account for approximately 12%. Impact density is most pronounced at the LAX1, CHC, and LAA sites, specifically involving devices lf06.lax1, lf02.chc, and lf13.laa, which exhibit repetitive state oscillations on primary Ethernet interfaces. Observable patterns include high-frequency cycling of line protocol on Ethernet interfaces 8, 9, 30, and 39, typically followed by severity-6 PTP state transitions and automated Spantree root guard updates. This activity is further characterized by BGP adjacency changes on transit routers, environmental monitoring failures on firewall cltfw01-nbwta, and recurring MD5 digest mismatches (BADAUTH) on core transit nodes in the SFG and SEA sectors.",
+  "record_count": 2899,
+  "generated_at": "2026-01-24T10:50:27.458539+00:00"
+}

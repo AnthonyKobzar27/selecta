@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_116_170_20260123.json",
+  "summary": "A total of 260 events were recorded over a ten-minute window, characterized by high-velocity bursts of interface state transitions across 31 unique network entities. Activity is dominated by `LINEPROTO-5-UPDOWN` messages (54%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` notifications (24%), reflecting a consistent pattern of link status oscillations immediately followed by the activation of spanning tree security measures. The most active source is `lf02.chc`, which accounted for 24% of the total volume. While the majority of logs reside at severity levels 5 (Notice) and 6 (Informational), the data includes recurring severity 3 (Error) entries involving `PROCMGR` process restarts on `legacy01.min` and BGP notifications on transit routers. Additional observable patterns include Precision Time Protocol (PTP) port transitions between master and disabled states on core switches and repeated TCP authentication digest mismatches on edge devices in the sea and sfg sectors.",
+  "record_count": 1088,
+  "generated_at": "2026-01-24T10:10:15.007442+00:00"
+}

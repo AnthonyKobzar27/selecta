@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_134_193_20260123.json",
+  "summary": "Two hundred network events were captured between 06:23 and 06:35 GMT, representing a high-velocity stream of sustained telemetry. Activity is dominated by line protocol state transitions (68%), followed by PTP port state changes (14%) and spanning tree root guard configuration updates (12%). The impact scale involves 38 unique devices across multiple sites, with the highest impact density centered on leaf-router-switch `lf06.lax1` and core-switches `lf02.chc` and `lf13.laa`. Observable patterns include frequent interface state toggling with corresponding PTP role transitions and spanning tree notifications. While the majority of logs are at severity 5 and 6, the data also includes severity 3 process management events involving restart delays for system agents on legacy infrastructure, BGP peer notifications on transit routers, and infrequent indicators of host MAC flapping and BGP MD5 authentication mismatches.",
+  "record_count": 1284,
+  "generated_at": "2026-01-24T10:17:43.510378+00:00"
+}

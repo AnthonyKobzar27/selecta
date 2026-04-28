@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_288_432_20260123.json",
+  "summary": "A total of 187 system logs were generated over a seven-minute window, reflecting a high-velocity event stream dominated by LINEPROTO-5-UPDOWN transitions (76%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE notifications (14%). Activity is heavily concentrated at site chc, with the core switch lf02.chc exhibiting the highest impact density through repeated line protocol state changes and root guard activations on interface Ethernet39. The data encompasses 22 unique network entities across 11 geographic sites, including core, leaf, and l2-wired switches. Observable patterns include recurring ETH-4-HOST_FLAPPING alerts at site aaa-chr, repeated TCP-6-BADAUTH MD5 digest errors on core routers in sea and sfg, and intermittent FLOWTRACKING status shifts in site nyc1. While the majority of events are severity 5 and 6, isolated LINK-3-UPDOWN transitions were recorded at the phi-boh site.",
+  "record_count": 565,
+  "generated_at": "2026-01-24T11:09:18.940509+00:00"
+}

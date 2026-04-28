@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_145_20260123_211109.json",
+  "summary": "The metrics table recorded 20 jitter events in a high-velocity burst at 11:23:07 GMT, involving 16 unique network entities across branch, cloud, and datacenter environments. Jitter metrics comprise 100% of the data, with the cloud-to-cloud traffic category representing the dominant pattern at 65% of total volume. The most active source entity is az-cld2, which is responsible for 30% of the activity. The scale of impact encompasses seven unique source hosts—including Azure, AWS, and SD-WAN branch identifiers—communicating with nine unique destination endpoints. Observable patterns include a consistent reliance on the IPv4 pingmesh type and \"active\" status tagging across all records, reflecting connectivity testing between multi-cloud providers (Azure, AWS, OCI) and specific datacenter sites such as dc11 and ch3.",
+  "record_count": 20,
+  "generated_at": "2026-01-24T02:39:05.343595+00:00"
+}

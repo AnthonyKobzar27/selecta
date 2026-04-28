@@ -1,0 +1,26 @@
+Loading pairs from: /Users/anthonykobzar/Downloads/Selector/data 2/synthetic_training_pairs/synthetic_pairs
+  processing 50/500  processing 100/500  processing 150/500  processing 200/500  processing 250/500  processing 300/500  processing 350/500  processing 400/500  processing 450/500  processing 500/500
+Dataset: 500 sequences (0 skipped)
+  Nodes — total: 11,328  removed: 487 (4.3%)
+  Edges — total: 33,894  removed: 3,891 (11.5%)
+Split: train=350 val=75 test=75
+
+Class weights — node pos_weight: 21.6  edge pos_weight: 7.6
+
+  Ep   TrLoss   TrNAUC   TrEAUC   VaLoss   VaNAUC   VaEAUC   VaNF1   VaEF1
+--------------------------------------------------------------------------
+   1   3.0434   0.4923   0.4932   3.0204   0.5679   0.5123  0.0000  0.0000
+   5   2.9703   0.5051   0.4969   2.9561   0.5759   0.4994  0.0000  0.0000
+  10   2.9444   0.5328   0.4961   2.9293   0.5797   0.5053  0.0000  0.0000
+  15   3.0023   0.5120   0.4893   2.9977   0.5296   0.5038  0.0638  0.0000
+  20   3.1405   0.5039   0.5008   3.1084   0.5170   0.5055  0.0606  0.0000
+
+Early stopping at epoch 24 (best avg AUC=0.5457)
+
+Best val avg AUC: 0.5457
+
+Evaluating on test set...
+  Node — AUC=0.5561  F1=0.0282  Prec=0.5000  Rec=0.0145
+  Edge — AUC=0.5251  F1=0.0000  Prec=0.0000  Rec=0.0000
+Plot saved → /Users/anthonykobzar/Downloads/Selector/GNN/temporal_gnn_results.png
+Model saved → /Users/anthonykobzar/Downloads/Selector/GNN/temporal_gnn.pt

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_003_003_20260123.json",
+  "summary": "Total event volume reached 320 records during this 20-minute window, characterized by high-velocity interface state transitions and spanning 28 unique network entities. LINEPROTO-5-UPDOWN events comprise approximately 72% of the log volume, frequently occurring in temporal alignment with SPANTREE-6-ROOTGUARD_CONFIG_CHANGE and FLOWTRACKING-6-TRACKER activity. The highest impact density is centered on the core switch lf02.chc at the chc site, primarily involving interface Ethernet39, followed by the leaf-router lf06.lax1. Observable patterns include cyclic line protocol toggling across multiple sites, recurrent invalid MD5 digests on transit routers tr01.sfg and tr01.sea, and repeated agent initialization cycles on legacy01.min resulting in PROCESS_DELAYRESTART triggers. Additionally, PTP port state changes are present across the laa and ari sites, while host flapping warnings were registered on l2-switch-wifi roles in the nyc1 sector.",
+  "record_count": 2041,
+  "generated_at": "2026-01-24T09:28:41.439157+00:00"
+}

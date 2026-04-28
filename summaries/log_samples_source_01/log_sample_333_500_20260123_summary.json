@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_333_500_20260123.json",
+  "summary": "260 events were recorded between 18:05 and 18:20 GMT, representing a high-velocity stream of network state telemetry. Activity is dominated by line protocol transitions (UPDOWN) at 69%, followed by Spanning Tree configuration changes (ROOTGUARD_CONFIG_CHANGE) at 15%, and Precision Time Protocol (PTP) port state shifts at 11%. The most active source of telemetry is lf06.lax1, which exhibits frequent interface oscillations, part of a broader scale of impact affecting 68 unique network entities across sites including lax1, chc, laa, and nyc1. Observable patterns include repetitive interface flapping, cyclical Root Guard enablement on core switches, and synchronized PTP transitions between Master and Disabled states. Lower-volume indicators include BGP adjacency changes, TCP MD5 authentication failures on core routers (tr01.sea, tr01.sfg), and persistent agent initialization cycles on legacy systems. The data contains isolated mid-severity events, including a BPDU Guard interface disablement on lf13.bal and process restart delays on legacy01.min.",
+  "record_count": 1689,
+  "generated_at": "2026-01-24T11:24:36.791198+00:00"
+}

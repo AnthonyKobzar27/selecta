@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_285_427_20260123.json",
+  "summary": "A total of 260 log events were recorded between 17:21 and 17:47 GMT, reflecting a high-velocity stream of network telemetry. Line protocol state transitions (LINEPROTO-5-UPDOWN) are the dominant category, representing approximately 76% of total volume, followed by spanning tree root guard notifications (SPANTREE-6-ROOTGUARD_CONFIG_CHANGE) at 14%. Impact density is concentrated at the `chc` and `lax1` sites, with devices `lf02.chc` and `lf06.lax1` generating the highest activity via frequent up/down transitions on interfaces Ethernet39, Ethernet8, and Ethernet9. The scale of impact involves 19 unique sites and 44 distinct network entities. Observable patterns include recurring BGP MD5 authentication failures (TCP-6-BADAUTH) on core routers in `sea` and `sfg`, process manager restart delays (PROCMGR-3-PROCESS_DELAYRESTART) on `legacy01.min`, and persistent hardware flow tracker updates across multiple NYC-based L2 switches. Severity 3 indicators are present on IDF switches at the `phi-boh` site, specifically regarding TenGigabitEthernet link state transitions.",
+  "record_count": 2350,
+  "generated_at": "2026-01-24T11:08:06.571016+00:00"
+}

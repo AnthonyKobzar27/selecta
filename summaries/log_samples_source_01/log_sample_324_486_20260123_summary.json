@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_324_486_20260123.json",
+  "summary": "A total of 250 network events were recorded between 01:09 and 01:34 GMT, representing a high-velocity stream of interface and protocol state transitions across 32 unique entities. The data is dominated by LINEPROTO-5-UPDOWN messages, accounting for approximately 70% of the total volume, followed by PTP-6 state changes (15%) and SPANTREE-6 root guard configuration logs (10%). The most active source is the leaf router lf06.lax1, which exhibits persistent state toggling on Ethernet8 and Ethernet9. Observable patterns include repetitive \"up/down\" cycles across multiple interfaces at the lax1, chc, and laa sites, alongside frequent PTP parent changes and localized Severity 3 indicators involving process restart delays on legacy components and physical link transitions. Most activity remains within the Severity 5 and 6 notification range, primarily documenting automated protocol responses and hardware sensor status updates.",
+  "record_count": 2870,
+  "generated_at": "2026-01-24T11:20:47.148657+00:00"
+}

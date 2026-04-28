@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_049_060_20260123.json",
+  "summary": "Sustained high-velocity activity totaling 260 events was recorded across a 24-minute window, characterized by persistent interface state transitions. The dataset is dominated by line protocol status changes (UPDOWN), which account for approximately 72% of all logged activity, followed by frequent Root Guard configuration changes and PTP port state updates. The core-switch entity `lf02.chc` represents the highest impact density, specifically regarding repetitive transitions on interface Ethernet39. In total, 28 unique network entities across multiple geographic sites are affected. Observable patterns include rapid state flapping on specific Ethernet interfaces in the lax1 and chc sectors, recurring process management restarts for the 'PhyIsland-FixedSystem' on ballpark-legacy infrastructure, and localized BGP adjacency changes accompanied by MD5 authentication exceptions in the core routing layer.",
+  "record_count": 2652,
+  "generated_at": "2026-01-24T09:45:24.528800+00:00"
+}

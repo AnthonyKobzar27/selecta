@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_015_20260123_205405.json",
+  "summary": "The metrics table contains 14 jitter events recorded concurrently at 09:23:07 GMT, reflecting a stable snapshot of network performance across eight unique hostnames. Jitter measurements comprise 100% of the data, with activity distributed across four unique source entities (oci-cld2, aws-cld2, aws-cld1, and sdwan-br1) and four unique destination entities (oci-cld1, az-cld2, aws-cld2, and sdwan-br2). The entity aws-cld2 represents the highest impact density, appearing in 43% of all recorded paths as either a source or destination. Data patterns show a consistent bifurcated reporting structure where each network path is measured through both \"__auto__\" and \"__auto__active\" pingmesh instances. All involved sources and destinations are categorized under \"cloud\" or \"branch\" captions and maintain an \"active\" status tag across IPv4 mesh types.",
+  "record_count": 14,
+  "generated_at": "2026-01-24T02:17:31.975218+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_029_038_20260123.json",
+  "summary": "Network activity across the reporting window comprises 387 events, characterized by high velocity and rapid state transitions. Dominant event categories are led by `LINEPROTO-5-UPDOWN` (62%), followed by `PTP-6` port and VLAN state changes (22%), and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (9%). The highest impact density is centered on device `lf06.lax1`, which recorded the most frequent line protocol transitions, primarily on interfaces Ethernet8 and Ethernet9. Total activity encompasses 34 unique network entities across multiple sites including lax1, chc, laa, nyc1, and min. Observable patterns include high-frequency toggling of line protocols on specific interfaces like Ethernet39 in chc and Ethernet30 in laa, alongside Severity 3 `PROCESS_DELAYRESTART` events for the 'PhyIsland-FixedSystem' agent on `legacy01.min`. The logs also reflect recurrent BGP `TCP-6-BADAUTH` MD5 digest notifications on core routers in the sea and sfg sites, clustered PTP parent changes within the laa site, and hardware flow tracker transitions within the nyc1 environment.",
+  "record_count": 2807,
+  "generated_at": "2026-01-24T09:38:26.322966+00:00"
+}

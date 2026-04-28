@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_318_477_20260123.json",
+  "summary": "260 network events were recorded over a 16-minute window, reflecting high-frequency activity across 64 unique devices and 18 geographic sites. The log volume is dominated by LINEPROTO-5-UPDOWN notifications (68%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (14%) and PTP-6-PORT_STATE_CHANGE (8%) events. The most active source is the core-switch lf02.chc, primarily reporting state transitions on its Ethernet39 interface. Observable patterns consist of frequent, rapid state cycling between \"up\" and \"down\" on specific interfaces—most notably Ethernet30 on tr01.tex and lf13.laa, and Ethernet8/9 on lf06.lax1—often occurring in immediate succession with Root Guard enablement and PTP status shifts between \"Master\" and \"Disabled.\" The data also contains periodic TCP-6-BADAUTH MD5 digest errors on core routers at the SFG and SEA sites, hardware flow tracker activity shifts on wired L2 switches in NYC1, and recurring PhyIsland process restarts at the MIN site.",
+  "record_count": 2159,
+  "generated_at": "2026-01-24T11:18:31.049605+00:00"
+}

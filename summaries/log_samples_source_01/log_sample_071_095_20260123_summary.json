@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_071_095_20260123.json",
+  "summary": "A total of 300 network events were recorded over a 21-minute window, characterized by high-velocity interface state transitions across multiple geographic sectors. Line protocol UPDOWN notifications constitute approximately 68% of the log volume, followed by Precision Time Protocol (PTP) state changes (14%) and Spanning Tree root guard configuration logs (13%). The highest activity density is centered on leaf-router-switch `lf06.lax1` and core-switch `lf02.chc`, with the total scale of impact encompassing more than 25 unique network entities across sites including lax1, chc, laa, ari, and nyc1. Observable patterns include rapid state cycling on Ethernet8, Ethernet9, and Ethernet39 interfaces, frequently occurring in tandem with PTP transitions between Master and Disabled states. The dataset also reflects localized low-severity indicators such as host flapping at site `aaa-chr`, BPDU guard triggers on `lf13.cin`, and repeated process restarts for the `PhyIsland-FixedSystem` agent on `legacy01.min`.",
+  "record_count": 2862,
+  "generated_at": "2026-01-24T09:53:48.085699+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_139_199_20260123.json",
+  "summary": "252 network events were recorded between 07:06 and 07:23 GMT, indicating high operational velocity across the infrastructure. Interface state transitions (`UPDOWN`) are the dominant message type, comprising approximately 74% of total volume, followed by spanning-tree configuration changes (11%) and PTP port state shifts (9%). The highest impact density is centered on `lf06.lax1` and `lf02.chc`, which together account for the most frequent activity. The scale of impact involves 34 unique device identifiers across 12 distinct sites, including nyc1, lax1, chc, and laa. Observable patterns include high-frequency toggling of interface protocol states on core and leaf switches, often synchronized with root guard deployments and PTP master/disabled state transitions. While the majority of data consists of severity 5 and 6 notifications, the logs also contain severity 3 process restart delays on `legacy01.min`, BGP notifications at transit locations, and severity 2 critical markers for TACACS+ server activations on firewall entities.",
+  "record_count": 1989,
+  "generated_at": "2026-01-24T10:19:30.950382+00:00"
+}

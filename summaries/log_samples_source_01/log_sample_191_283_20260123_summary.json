@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_191_283_20260123.json",
+  "summary": "285 total events recorded over an 18-minute window reflect a high-velocity environment dominated by LINEPROTO-5-UPDOWN interface state changes (63%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE notifications (17%). This activity impacts approximately 47 unique entities across 17 geographic sites, with the most concentrated event volume originating from the leaf-router-switch lf06.lax1 and the core-switch lf02.chc. Observable patterns include frequent cycling of interface protocol states between up and down, often triggering near-simultaneous root guard configuration updates and PTP port state transitions. While the majority of logs are mid-to-low severity, specific recurring technical signatures are present, including PROCMGR-3-PROCESS_DELAYRESTART indicators for the 'PhyIsland-FixedSystem' on legacy01.min, periodic TCP-6-BADAUTH MD5 digest mismatches on transit routers in the sea and sfg sites, and explicit host flapping detections between Ethernet interfaces on the lf01.chr.aaa switch.",
+  "record_count": 1926,
+  "generated_at": "2026-01-24T10:36:51.107869+00:00"
+}

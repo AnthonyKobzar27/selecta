@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_086_122_20260123.json",
+  "summary": "Network activity across the infrastructure generated 350 events involving 35 unique devices between 12:25 and 12:35 GMT, characterized by high-velocity chatter from the VPN router cltrtr01.nbopry, which accounted for approximately 70% of the total volume through repetitive IKEv2 informational exchanges and session state machine traces. Interface state transitions (LINEPROTO-5-UPDOWN) and spanning tree root guard adjustments represent 18% of the data, with notable toggling patterns observed on core and leaf switches across the CHC and LAX1 sites. While the majority of the data consists of informational-level messaging, several persistent patterns are evident: sea-bp-fw02 reports continuous cloud connection failures exceeding 1.1 million attempts, swidf-a4.jrtc indicates recurring hardware temperature sensor failures, and legacy01.min shows process restart delays due to high-frequency flapping. Additional activity includes periodic BGP MD5 authentication failures on core routers and intermittent hardware flow tracker transitions on NYC-based access switches.",
+  "record_count": 3416,
+  "generated_at": "2026-01-24T09:59:29.092936+00:00"
+}

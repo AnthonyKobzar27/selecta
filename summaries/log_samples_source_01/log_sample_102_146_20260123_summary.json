@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_102_146_20260123.json",
+  "summary": "365 network events were recorded between 14:37 and 14:45 GMT, maintaining a high and steady velocity across 32 unique device identifiers. Activity is overwhelmingly dominated by IKEv2 session management traces and state machine INFORMATIONAL exchanges originating from vpn-router cltrtr01.nbopry, which account for approximately 75% of total log volume. Significant secondary activity includes frequent interface line protocol state transitions (up/down) affecting core and leaf switches across the lax1, chc, nyc1, and laa sites. Observable patterns within the telemetry include persistent BGP MD5 authentication mismatches on core routers tr01.sea and tr01.sfg, recurring URL filtering cloud connection failures on firewall sea-bp-fw02, and localized hardware monitoring failures involving temperature sensors on access switch swidf-a4.jrtc. Consistent configuration changes regarding spanning-tree root guard were also noted on core-switch lf02.chc during this interval.",
+  "record_count": 3169,
+  "generated_at": "2026-01-24T10:05:46.835193+00:00"
+}

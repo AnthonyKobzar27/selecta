@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_110_158_20260123.json",
+  "summary": "255 total network events were recorded between 11:06 and 11:15 GMT, representing a high-velocity stream of system state changes across 38 unique devices. The data is primarily composed of UPDOWN line protocol transitions (approximately 72%) and SPANTREE Root Guard configuration updates (approximately 16%), frequently interspersed with PTP port state modifications. Impact density is highest at the lax1 and chc sites, specifically involving devices lf06.lax1 and lf02.chc, which exhibit repeated interface state toggling across Ethernet8, Ethernet9, and Ethernet39. While severity 5 (Notice) and 6 (Informational) indicators represent the majority of the volume, the window includes severity 3 errors concerning link states on phisw23-9k-c1-01-boh and process restart delays on legacy01.min. Additional observable patterns include host flapping events at the aaa-chr site and recurring MD5 authentication failures on core routers tr01.sea and tr01.sfg.",
+  "record_count": 936,
+  "generated_at": "2026-01-24T10:08:29.102673+00:00"
+}

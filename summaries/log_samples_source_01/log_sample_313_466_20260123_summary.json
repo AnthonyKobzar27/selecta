@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_313_466_20260123.json",
+  "summary": "This log window records 250 total events over an 11-minute period, characterized by high-velocity state changes across 44 unique network entities. The activity is dominated by `LINEPROTO-5-UPDOWN` notifications (approximately 68%), frequently accompanied by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` and `PTP-6-PORT_STATE_CHANGE` informational messages. Impact density is highest on core-switch `lf13.laa` and leaf-switch `lf06.lax1`, which both exhibit repetitive transitions between \"up\" and \"down\" or \"Master\" and \"Disabled\" states on Ethernet30, Ethernet8, and Ethernet9 interfaces. Observable technical patterns include recurring unexpected MD5 digests during BGP authentication on core routers `tr01.sea` and `tr01.sfg`, as well as severity 3 process management logs on `legacy01.min` indicating that the `PhyIsland-FixedSystem` process underwent repeated restarts resulting in a triggered delay-restart threshold. Additional data points include multiple `SEC-6-IPACCESSLOGP` permitted traffic entries from VPN routers and several link-layer membership changes within Port-Channel1999 at the `chc` site.",
+  "record_count": 1295,
+  "generated_at": "2026-01-24T11:16:59.976908+00:00"
+}

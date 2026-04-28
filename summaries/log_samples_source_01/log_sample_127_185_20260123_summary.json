@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_127_185_20260123.json",
+  "summary": "A total of 270 network events were recorded between 15:02 and 15:27 GMT, indicating a high-velocity period of state transitions across 65 unique network entities. Line protocol transitions (LINEPROTO-5-UPDOWN) are the dominant event type, accounting for approximately 70% of the log volume, followed by root guard configuration updates (15%) and PTP port state changes (5%). Impact density is concentrated at the chc and lax1 sites, with core-switch lf02.chc and leaf-router-switch lf06.lax1 identified as the most active sources. Observable patterns include recurring rapid cycles of up/down transitions on specific interfaces, particularly Ethernet39 on lf02.chc and Ethernet30 on lf13.laa. Additional technical indicators include hardware flow tracker toggling on nyc1 switches, recurring MD5 digest mismatches (TCP-6-BADAUTH) on core routers at sea and sfg, and repetitive agent initialization sequences on legacy systems in the min site.",
+  "record_count": 2717,
+  "generated_at": "2026-01-24T10:14:51.690838+00:00"
+}

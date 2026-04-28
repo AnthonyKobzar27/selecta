@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_330_494_20260123.json",
+  "summary": "295 network events were logged over an 18-minute interval, representing a high-velocity period of interface state transitions. LINEPROTO-5-UPDOWN messages are the dominant event type, followed by SPANTREE-6-ROOTGUARD configuration changes and PTP-6-PORT_STATE_CHANGE notifications. This activity affects 35 unique network entities across multiple sites, with the leaf-router-switch lf06.lax1 and core-switch lf02.chc generating the highest impact density. Data patterns reveal persistent line protocol flapping on specific core and leaf interfaces—most notably Ethernet39 on lf02.chc and Ethernet30 on tr01.tex—frequently coinciding with spanning tree root guard activations. Telemetry also captures recurring MD5 authentication errors (TCP-6-BADAUTH) on core routers tr01.sfg and tr01.sea, alongside BGP and PIM adjacency changes at site scs1 and PROCMGR-3 indicators documenting repeated process restart delays on legacy01.min.",
+  "record_count": 1937,
+  "generated_at": "2026-01-24T11:23:30.450937+00:00"
+}

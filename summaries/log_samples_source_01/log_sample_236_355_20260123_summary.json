@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_236_355_20260123.json",
+  "summary": "200 network events were captured over a nine-minute interval, indicating a period of high-frequency status transitions across the infrastructure. LINEPROTO-5-UPDOWN state changes represent the dominant activity at 65%, with SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (18%) and PTP-6-PORT_STATE_CHANGE (10%) comprising the remainder of primary logs. Leaf-router `lf06.lax1` emerged as the most active source, generating a continuous stream of line protocol toggles across multiple Ethernet interfaces. The scale of activity spans 22 unique network entities across 14 sites, including high volumes at LAX1, CHC, and LAA. Observable patterns include rapid \"up/down\" line protocol cycles on core and leaf switches followed by immediate Root Guard re-enforcement, co-occurring PTP state shifts between Master and Disabled, and recurrent 'PhyIsland-FixedSystem' process restarts on the `legacy01.min` ballpark-legacy-IR device. Additionally, core routers in the SFG and SEA sites recorded intermittent TCP-6-BADAUTH events due to invalid or unexpected MD5 digests.",
+  "record_count": 991,
+  "generated_at": "2026-01-24T10:52:07.299993+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_114_167_20260123.json",
+  "summary": "300 network events were recorded over a six-minute window, indicating a high-velocity stream of status and session telemetry. The data is dominated by IKEv2 session traces (68%) and interface state transitions (22%) categorized under line protocol and link facilities. The most active source is cltrtr01.nbopry, which generated the majority of the session-level signaling, while the total scale of impact extends to 18 unique devices across multiple sites, including lax1, chc, nyc1, and ari. Observable patterns include frequent line protocol state transitions on leaf and core switches—specifically affecting Ethernet8, Ethernet9, and Ethernet39—coinciding with repetitive Spanning Tree root guard enablement logs. Additional technical indicators include recurring TCP MD5 digest authentication failures (BADAUTH) on core routers in the sea and sfg sites, hardware process initializations on legacy01.min, and persistent temperature sensor failures reported by swidf-a4.jrtc.",
+  "record_count": 2305,
+  "generated_at": "2026-01-24T10:09:40.811034+00:00"
+}

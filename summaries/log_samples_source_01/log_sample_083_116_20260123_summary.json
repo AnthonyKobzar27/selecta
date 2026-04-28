@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_083_116_20260123.json",
+  "summary": "A total of 263 events were logged over a 29-minute window, reflecting a high velocity of network state transitions across 24 unique devices. The data is dominated by interface protocol changes (LINEPROTO-5-UPDOWN, 54%) and spanning tree configuration updates (SPANTREE-6-ROOTGUARD_CONFIG_CHANGE, 21%), with the most active entities being the lf06.lax1 leaf-router-switch and the lf02.chc core-switch. Activity spans multiple geographic sites, including lax1, chc, laa, and nyc1. Observable patterns include frequent interface status oscillations between \"up\" and \"down\" states, corresponding Precision Time Protocol (PTP) state changes, and recurring MD5 authentication failures on core transit routers. While the majority of the telemetry consists of mid-to-low severity indicators (levels 5 and 6), the set includes recurring Severity 3 (Error) process management logs on the legacy01.min device indicating frequent agent restarts and subsequent delay timers.",
+  "record_count": 3266,
+  "generated_at": "2026-01-24T09:58:33.074820+00:00"
+}

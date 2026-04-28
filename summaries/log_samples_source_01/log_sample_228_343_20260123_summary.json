@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_228_343_20260123.json",
+  "summary": "A total of 234 network events were recorded over an 11-minute window, showing sustained high-velocity activity primarily related to interface state transitions. LINEPROTO-5-UPDOWN is the dominant event type, accounting for approximately 68% of the log, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE and PTP-6-PORT_STATE_CHANGE. The highest impact density originates from core-switch lf02.chc and leaf-switch lf06.lax1, with activity distributed across 22 unique network entities at sites including chc, lax1, laa, and nyc1. Explicit patterns include rapid interface toggling between \"up\" and \"down\" states, frequent Root Guard enablement logs, and severity 6 TCP-BADAUTH MD5 digest errors on core routers. Additionally, severity 3 PROCESS_DELAYRESTART and LINK-UPDOWN messages are present for specific hardware roles in the min and phi-boh sectors.",
+  "record_count": 1261,
+  "generated_at": "2026-01-24T10:49:23.005212+00:00"
+}

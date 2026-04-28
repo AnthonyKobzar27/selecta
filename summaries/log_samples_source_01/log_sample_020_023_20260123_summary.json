@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_020_023_20260123.json",
+  "summary": "A total of 250 network events were recorded over a 16-minute window, indicating high-frequency telemetry primarily driven by Arista EOS interface state transitions. The data is dominated by LINEPROTO-5-UPDOWN and LINK-3-UPDOWN events (~72%), followed by SPANTREE-6 root guard configuration changes (~15%) and PTP-6 port state transitions (~8%). Activity is most dense on core and leaf-router entities, specifically `lf06.lax1` and `lf02.chc`, which exhibit repeated rapid cycling between \"up\" and \"down\" states on interfaces Ethernet8, 9, and 39. The scale of impact encompasses 19 unique sites, including significant activity across NYC1, LAX1, and CHC, involving approximately 42 distinct network identifiers. Observable patterns include consistent sequences where interface transitions trigger corresponding spanning tree and flow-tracking updates. Additionally, recurring Severity 3 PROCMGR-3-PROCESS_DELAYRESTART indicators are present for the 'PhyIsland-FixedSystem' agent on legacy hardware in the MIN site, alongside intermittent TCP-6 authentication digest mismatches on core routers in SFG and SEA.",
+  "record_count": 1846,
+  "generated_at": "2026-01-24T09:34:42.598958+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_044_054_20260123.json",
+  "summary": "Total event volume reached 250 records over a seven-minute interval, indicating a peaking trend in telemetry generation across 34 unique network devices. The activity is dominated by interface line protocol transitions (60%), spanning tree configuration updates (24%), and PTP port state changes (14%). Leaf switch lf06.lax1 represents the most active source, generating the highest density of state changes across multiple Ethernet interfaces. Observable patterns include high-frequency toggling of Ethernet39 on lf02.chc and Ethernet36 on lf06.sdp, where line protocol events are consistently succeeded by root guard enablement and PTP master state resets. Additional telemetry data includes recurring BGP MD5 digest errors on core routers tr01.sea and tr01.sfg, localized host flapping on switch lf01.chr.aaa, and repeated process initialization cycles on legacy systems in the MIN site.",
+  "record_count": 749,
+  "generated_at": "2026-01-24T09:43:13.696827+00:00"
+}

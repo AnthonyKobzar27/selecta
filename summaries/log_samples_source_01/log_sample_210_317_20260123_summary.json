@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_210_317_20260123.json",
+  "summary": "Network activity monitoring recorded 226 events within a ten-minute window on January 21, 2026, indicating a high-velocity period across 32 unique network entities and 15 geographical sites. The data is dominated by LINEPROTO-5-UPDOWN notifications, which comprise the majority of the log volume, frequently accompanied by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE and PTP-6-PORT_STATE_CHANGE alerts. The highest impact density is centered on devices lf06.lax1 and lf02.chc, which report frequent state transitions on interfaces Ethernet8, Ethernet9, and Ethernet39. Observable patterns include severity 3 process management indicators on legacy01.min regarding delayed restarts for the 'PhyIsland-FixedSystem' agent, repetitive BGP MD5 authentication failures on core routers in the sea and sfg sectors, and severity 4 host flapping and AAA accounting message drops at the aaa-chr and phi sites. Additional data points include flow tracking sensor activations across NYC1 switches and standardized access list permit logs from VPN routers at the ohio and scard locations.",
+  "record_count": 1451,
+  "generated_at": "2026-01-24T10:43:45.163683+00:00"
+}

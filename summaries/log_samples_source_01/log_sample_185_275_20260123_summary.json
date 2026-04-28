@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_185_275_20260123.json",
+  "summary": "A total of 268 network events were recorded over a 14-minute window, indicating a high-velocity period involving 32 unique devices across multiple geographic sites. The telemetry is dominated by interface state transitions, with `LINEPROTO-5-UPDOWN` and `LINK-3-UPDOWN` messages accounting for approximately 65% of all activity, while `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` events represent 19%. The most active sources are `lf06.lax1` and `lf02.chc`, which exhibit repetitive interface cycling on ports `Ethernet8`, `Ethernet9`, and `Ethernet39`. Observable patterns include frequent PTP port state transitions between \"Master\" and \"Disabled\" on `lf13.laa`, alongside recurring `TCP-6-BADAUTH` MD5 digest mismatches on core routers at the `sea` and `sfg` sites. Additionally, the data captures a sequence of process management events on `legacy01.min`, including repeated `PROCESS_STARTED`, `INITIALIZED`, and `PROCESS_DELAYRESTART` indicators for the 'PhyIsland-FixedSystem' agent.",
+  "record_count": 1568,
+  "generated_at": "2026-01-24T10:34:54.524388+00:00"
+}

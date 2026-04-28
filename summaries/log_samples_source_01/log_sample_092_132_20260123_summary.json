@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_092_132_20260123.json",
+  "summary": "295 network events were recorded over a 24-minute period, characterized by high-frequency line protocol transitions and configuration reinforcements. The data is dominated by LINEPROTO-5-UPDOWN (notice-level) and SPANTREE-6-ROOTGUARD (informational-level) messages, which collectively represent approximately 80% of the total event volume. Impact density is highest on the core-switch lf02.chc, which exhibits recurring state changes on interface Ethernet39, alongside significant protocol cycling on device lf13.laa (interface Ethernet30) and lf06.lax1. A total of 35 unique network entities are represented across multiple geographic sites, including chc, lax1, nyc1, and laa. Observable patterns include synchronized Root Guard enforcement and PTP port state transitions occurring in immediate succession to interface protocol changes, host flapping on VLAN 25 at site aaa-chr, and repeated process initialization sequences on legacy systems at the min site. Localized higher-severity indicators are present as LINK-3-UPDOWN events on IDF switches at the phi-boh site and environmental monitoring failures on firewall cltfw01-nbwta.",
+  "record_count": 2541,
+  "generated_at": "2026-01-24T10:01:49.788193+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_026_034_20260123.json",
+  "summary": "A total of 330 events were recorded over an 18-minute window, reflecting a high-velocity stream of network status modifications. Interface line protocol transitions (LINEPROTO-5-UPDOWN) are the dominant event category, accounting for approximately 66% of the total volume, followed by Spanning Tree root guard configuration changes (15%) and PTP port state modifications (10%). The most active source is device lf06.lax1, which exhibits high impact density through rapid, repetitive state changes on its Ethernet 8 and 9 interfaces. The data involves 42 unique devices across more than 15 geographic sites, including significant activity at the chc, lax1, and nyc1 locations. Observable patterns include the consistent synchronization of interface status changes with Spanning Tree and PTP state updates, alongside recurring process restarts on legacy entities, BGP authentication failures in the core, and environment monitoring errors on firewall hardware.",
+  "record_count": 2077,
+  "generated_at": "2026-01-24T09:37:12.742009+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_292_438_20260123.json",
+  "summary": "Network telemetry recorded 327 events over a 21-minute window, reflecting a high-velocity stream dominated by LINEPROTO-5-UPDOWN messages (72%) and associated SPANTREE-6-ROOTGUARD_CONFIG_CHANGE and PTP-6-PORT_STATE_CHANGE notifications. Activity is densest at the lf02.chc core switch (10.113.205.22), which exhibits frequent state toggling on interface Ethernet39, followed by significant activity from lf13.laa and lf06.lax1. The scale of impact encompasses 37 unique network entities across more than 20 sites, affecting core, leaf, and distribution layers. Observable patterns include oscillating line protocol states on specific hardware interfaces, repeated initialization cycles and PROCMGR-3 restart delays for the PhyIsland agent on legacy01.min, and recurring TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sea and tr01.sfg. Regional VPN routers are also contributing a steady volume of SEC-6-IPACCESSLOGP permit entries for localized UDP and TCP traffic.",
+  "record_count": 2477,
+  "generated_at": "2026-01-24T11:10:27.743290+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_170_250_20260123.json",
+  "summary": "312 log events were recorded across a 29-minute observation window, reflecting a period of high signal velocity and sustained activity. Interface state transitions (if_updown) comprise approximately 82% of the total volume, followed by PTP port state changes and Spanning Tree root guard notifications which together account for 15% of the data. This activity affected 25 unique network entities across 15 geographic sites, with the highest impact density originating from device lf06.lax1. Observable patterns include high-frequency interface state toggling on specific ports—notably Ethernet8, 9, 30, and 39—which consistently triggers severity-5 line protocol changes and corresponding severity-6 PTP and Spantree state adjustments. Additional recurring indicators include hardware flow tracker transitions in the nyc1 site, sequential process initialization logs on legacy01.min, and persistent MD5 digest notifications on core routers tr01.sea and tr01.sfg.",
+  "record_count": 3044,
+  "generated_at": "2026-01-24T10:29:16.120260+00:00"
+}

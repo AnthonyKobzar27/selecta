@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_282_423_20260123.json",
+  "summary": "A total of 360 network events were recorded across a 16-minute window, reflecting a high-velocity operational state. Line protocol status updates (UPDOWN) are the dominant message type, comprising approximately 65% of the log volume, with spanning tree root guard notifications and PTP port state transitions constituting the remaining activity. Device lf06.lax1 is identified as the most active source, followed by core switch lf02.chc, which together generate a high density of interface-related telemetry. The impact scale involves 21 unique sites and over 70 distinct network entities. Data patterns show frequent toggling of interface states between 'up' and 'down' and corresponding process management events on legacy ballpark infrastructure. While most events are categorized as Notice (Severity 5) or Informational (Severity 6), the logs also contain Severity 3 error indicators regarding process restart delays and BGP authentication digests across core and idf-switch roles.",
+  "record_count": 3231,
+  "generated_at": "2026-01-24T11:07:16.726385+00:00"
+}

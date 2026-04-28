@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_087_123_20260123.json",
+  "summary": "200 network events were captured over an eight-minute window, indicating high-velocity telemetry activity across 28 unique infrastructure entities. The log volume is dominated by LINEPROTO-5-UPDOWN interface state transitions (72%) and SPANTREE-6-ROOTGUARD configuration changes (12%), with leaf-router lf06.lax1 and core-switch lf02.chc identified as the most active sources. Observable patterns include rapid state flapping on Ethernet interfaces 8, 9, 30, and 39, frequently occurring in synchronization with PTP port state transitions and spanning tree root guard toggles. The data also contains BGP adjacency resets for AS 65466 and AS 65469 at the scs1 site, recurring MD5 authentication mismatches on core routers tr01.sfg and tr01.sea, and a process manager delay-restart cycle for the 'PhyIsland-FixedSystem' agent on device legacy01.min. High-severity indicators are limited to BGP cessation notifications and process restart thresholds, while secondary activity includes permitted UDP traffic logs from VPN routers at the Ohio and Scard sites.",
+  "record_count": 887,
+  "generated_at": "2026-01-24T09:59:51.748178+00:00"
+}

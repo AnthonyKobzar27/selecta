@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_294_442_20260123.json",
+  "summary": "224 network events were recorded over a six-minute window, exhibiting a stable velocity of approximately 37 events per minute. Activity is heavily dominated by interface state transitions, with LINEPROTO-5-UPDOWN messages comprising 72% of the total volume, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (13%) and PTP-6-PORT_STATE_CHANGE (9%). The highest impact density is concentrated on device lf06.lax1 (leaf-router-switch) and lf02.chc (core-switch), which together account for a majority of the recorded state changes across interfaces Ethernet8, Ethernet9, and Ethernet39. The scale of activity involves 22 unique network entities distributed across 18 distinct sites, including lax1, chc, and laa. Data patterns reveal a recurring cycle of line protocol transitions immediately accompanied by spanning tree root guard re-activations and PTP state modifications. Additionally, core routers in the sea and sfg sectors generated recurring TCP-6-BADAUTH messages regarding unexpected MD5 digests. The logging profile consists primarily of severity level 5 (Notice) and 6 (Informational) events, with sparse level 3 (Error) entries for physical link transitions.",
+  "record_count": 745,
+  "generated_at": "2026-01-24T11:11:15.525969+00:00"
+}

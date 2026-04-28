@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_154_226_20260123.json",
+  "summary": "Network logging captured 200 total events over an 8-minute window between 06:54 and 07:02 GMT, reflecting a sustained high-velocity trend across 41 unique devices at 19 geographical sites. Line protocol status transitions (UPDOWN) are the dominant message type at approximately 58%, followed by spanning-tree root guard configuration changes (18%) and PTP port state transitions (14%). The highest impact density is centered at the lax1 site, with leaf-router-switch lf06.lax1 exhibiting the most frequent activity. Observable patterns include high-frequency interface state cycling between up and down across core and leaf switches, often accompanied by synchronized root guard activations and PTP state toggling between master and disabled. The dataset also contains lower-frequency indicators including severity 3 process restart delays on legacy hardware in min, BGP adjacency transitions in scs1, and recurring MD5 authentication digest warnings for core routers in sfg and sea.",
+  "record_count": 891,
+  "generated_at": "2026-01-24T10:25:03.244812+00:00"
+}

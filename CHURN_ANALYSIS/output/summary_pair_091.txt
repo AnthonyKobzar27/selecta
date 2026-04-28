@@ -1,0 +1,29 @@
+
+════════════════════════════════════════════════════════════════════
+  CHURN SUMMARY — pair_091.json  [2024-06-30 07:33]
+════════════════════════════════════════════════════════════════════
+
+**1. HEADLINE**
+
+Three nodes were simultaneously removed with certain isolation, collapsing edge density by 50% and triggering a confirmed OSPF area partition in a window that is among the most structurally disruptive possible without outright fragmentation.
+
+---
+
+**2. DIGEST**
+
+This snapshot exhibits extreme churn: composite similarity of 0.3092, edge Jaccard of 0.1111, and near-zero spectral similarity (0.0935) — indicating the post-snapshot topology is structurally almost unrecognizable from the prior one. Three nodes were lost against two gained, and 13 edges were removed versus only 3 added, driving graph density from a fully-meshed 1.0 down to 0.5. The network avoided hard fragmentation (single component maintained throughout), but gained one new articulation point, meaning the surviving topology is now more brittle to further failures. All three node removals are flagged with "certain" confidence as isolation events, and a separate "certain" area_partition anomaly confirms the OSPF control plane was affected — not just data-plane adjacencies. The ABR demotion and NODE4's expansion into area 0.0.0.3 are likely reactive reconfigurations tied to the same event, not independent changes.
+
+---
+
+**3. NOTABLE CHANGES**
+
+- **[HIGH]** `node_removed` — 3 unnamed nodes — all scored 0.88; each confirmed isolated with "certain" confidence, indicating clean disappearance rather than graceful withdrawal
+- **[HIGH]** `edge_removed` (×7, score 0.88) — high-significance adjacency losses — primary connectivity collapse accounting for most of the density drop
+- **[HIGH]** `area_partition` — OSPF control plane — "certain" confidence; area topology is split, meaning routing may be inconsistent across the surviving nodes
+- **[HIGH]** `abrupt_density_drop` — topology-wide — density halved (1.0 → 0.5), confirmed anomaly; surviving mesh is sparse
+- **[MEDIUM]** `edge_removed` (×6, score 0.38) — secondary adjacency losses — lower individual significance but compounding; total of 13 edges gone
+- **[MEDIUM]** `node_modified` (areas) — NODE4 — added to area 0.0.0.3 in addition to 0.0.0.1/0.0.0.2; likely absorbing routing responsibility for the partitioned area
+- **[LOW]** `node_modified` (abr) — unnamed node — demoted from ABR to non-ABR; consistent with loss of inter-area adjacencies due to node removals
+- **[LOW]** `edge_modified` (area) — unnamed edge — reassigned from backbone (0.0.0.0) to area 0.0.0.2; may reflect topology reconvergence or misconfiguration artifact
+
+════════════════════════════════════════════════════════════════════

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_244_366_20260123.json",
+  "summary": "200 network events were recorded over an approximately 12-minute window, reflecting a high-velocity stream of infrastructure status updates. Interface line protocol transitions (LINEPROTO-5-UPDOWN) are the dominant event type, accounting for approximately 70% of total volume, frequently interleaved with Spanning Tree root guard re-configurations (15%) and Precision Time Protocol (PTP) port state changes (10%). The highest impact density is centered on device `lf06.lax1` at the `lax1` site, which exhibits frequent interface state cycles alongside device `lf02.chc`. The data involves 24 unique entities across diverse geographical sites including `nyc1`, `phi-boh`, `ari`, and `laa`. Log patterns are characterized by low-severity informational and notification indicators (Severities 5 and 6), though isolated Severity 3 events are present concerning process management restarts and physical link transitions. Recurring informational patterns include BGP authentication digest notices from core routers and security facility access permits on VPN infrastructure.",
+  "record_count": 1314,
+  "generated_at": "2026-01-24T10:54:22.562049+00:00"
+}

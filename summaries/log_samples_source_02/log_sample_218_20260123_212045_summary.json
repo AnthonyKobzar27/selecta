@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_218_20260123_212045.json",
+  "summary": "Two jitter metric events were recorded simultaneously at 14:08:07 GMT, indicating a stable but concentrated data burst. These events consist entirely of network performance metrics (100% jitter) tracking the connection from a single source host, sdwan-br1 (10.167.0.52), to a single cloud destination, oci-cld2 (10.167.0.57). The scale of impact is limited to these two primary entities, categorized as \"branch\" and \"cloud\" respectively. Observable patterns show the use of IPv4 pingmesh types across two distinct instances—__auto__ and __auto__active—with both endpoints maintaining an \"active\" tag. Geographic data indicates routing between coordinates 27.99/-82.02 and 40.66/-111.50, with no high-severity indicators or threshold breaches present in the log descriptions.",
+  "record_count": 2,
+  "generated_at": "2026-01-24T02:51:22.840505+00:00"
+}

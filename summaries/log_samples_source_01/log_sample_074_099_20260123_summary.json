@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_074_099_20260123.json",
+  "summary": "A high-velocity stream of 260 network events reflects peaking activity across 21 geographically distributed sites, dominated by line protocol state transitions (70%) and spanning-tree root guard configurations (15%). Impact density is highest at the lax1 and chc sites, with leaf-router-switch lf06.lax1 and core-switch lf02.chc exhibiting frequent interface resets on Ethernet9 and Ethernet39 respectively. The scale of impact involves 47 unique entities, including core switches, leaf routers, and IDF switches. Observable patterns include high-frequency interface cycling on Ethernet30 at the laa site, concurrent BGP and PIM adjacency shifts on scs1 transit routers, and recurring TCP authentication digest resets on core infrastructure. Log severity is primarily concentrated at level 5 (Notice) and level 6 (Informational), with localized level 3 (Error) state changes recorded on IDF hardware at the phi-boh site.",
+  "record_count": 1587,
+  "generated_at": "2026-01-24T09:54:54.737943+00:00"
+}

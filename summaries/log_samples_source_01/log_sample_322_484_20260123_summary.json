@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_322_484_20260123.json",
+  "summary": "Network operations generated 189 events over a 400-second window, maintaining a high-velocity telemetry stream dominated by `LINEPROTO-5-UPDOWN` interface transitions (66%) and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` notifications (15%). This activity impacts 39 unique network entities across 18 geographic sites, with the leaf-router-switch `lf06.lax1` identified as the most active source of log generation. While the dataset consists primarily of notice (Severity 5) and informational (Severity 6) logs, it explicitly includes a critical Severity 3 process restart delay for 'PhyIsland-FixedSystem' on `legacy01.min` and a Severity 4 host flapping event on `lf01.chr.aaa`. Observable patterns include repetitive interface state cycling frequently synchronized with SpanTree root guard toggling and PTP master/disabled state transitions, supplemented by BGP and PIM neighbor adjacency changes and recurring MD5 authentication failures on core routers in the sea and sfg sites.",
+  "record_count": 787,
+  "generated_at": "2026-01-24T11:20:06.877202+00:00"
+}

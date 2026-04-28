@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_153_225_20260123.json",
+  "summary": "253 total network events were recorded between 11:37 and 11:52 EST, reflecting a high-velocity burst of state transitions across the infrastructure. Interface line protocol changes (UPDOWN) are the dominant event type, representing approximately 72% of the total volume, followed by spanning tree root guard notifications (16%) and PTP port state transitions (7%). The highest impact density is concentrated on leaf-router lf06.lax1 and core-switch lf02.chc, which both exhibit rapid, recurring cycles of interface state changes on primary uplinks and management interfaces. The scale of activity encompasses 31 unique network entities across 14 geographical sites, including significant logging from NYC1, SDP, and LAA. Observable patterns consist primarily of Severity 5 (Notice) and Severity 6 (Informational) indicators, where link protocol transitions are frequently synchronized with Spanning Tree Root Guard toggles and hardware flow-tracker activations. Secondary patterns include repeated MD5 authentication failures on core routers in SFG and SEA, LACP membership fluctuations in CHC, and persistent agent re-initialization logs on legacy01.min.",
+  "record_count": 1681,
+  "generated_at": "2026-01-24T10:24:39.153336+00:00"
+}

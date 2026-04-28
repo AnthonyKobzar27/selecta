@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_019_022_20260123.json",
+  "summary": "Network activity consists of 291 total events documented between 14:49 and 15:12 EST, reflecting high-velocity telemetry across 38 unique network entities. The data is dominated by LINEPROTO-5-UPDOWN notifications (64%), followed by PTP-6-PORT_STATE_CHANGE (14%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (9%). Impact density is highest on leaf-router lf06.lax1 and core-switch lf13.laa, which together account for a significant portion of the logged transitions. Observable patterns include high-frequency interface toggling across core and leaf layers, persistent TCP-6-BADAUTH MD5 digest indicators on core routers in SFG and SEA, and recurring ETH-4-HOST_FLAPPING warnings within VLAN 301 at NYC1 and AAA-CHR. Logged severity is primarily Level 5 (Notice) and Level 6 (Informational), with Level 3 (Error) alerts appearing for process delay-restarts at the MIN site and specific link state changes at PHI-BOH.",
+  "record_count": 2345,
+  "generated_at": "2026-01-24T09:34:08.747805+00:00"
+}

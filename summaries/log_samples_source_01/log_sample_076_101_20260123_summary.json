@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_076_101_20260123.json",
+  "summary": "Network log activity remains high with over 300 discrete events recorded between 19:36 and 19:56 GMT, dominated by LINEPROTO-5-UPDOWN line protocol transitions which account for approximately 78% of the total volume. Impact density is highest on leaf-router-switch lf06.lax1 and core-switch lf02.chc, both exhibiting rapid state toggling across multiple interfaces, including Ethernet8, Ethernet9, and Ethernet39. The scale of impact involves approximately 22 unique network entities across 15 geographic sites, including LAX1, CHC, NYC1, LAA, and ARI. Observable patterns include frequent PTP-6-PORT_STATE_CHANGE and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events often synchronized with line protocol shifts, as well as recurring BGP-6-BADAUTH MD5 digest mismatches on core routers at the SEA and SFG sites. Additionally, legacy hardware at the MIN site shows a pattern of process management alerts, specifically involving repeated initialization and restart delays for the PhyIsland system.",
+  "record_count": 2386,
+  "generated_at": "2026-01-24T09:55:50.279503+00:00"
+}

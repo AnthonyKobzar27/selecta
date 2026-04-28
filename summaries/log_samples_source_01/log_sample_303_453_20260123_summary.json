@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_303_453_20260123.json",
+  "summary": "A total of 250 events were logged over a 16-minute interval, reflecting a high-velocity stream of network status updates. Line protocol state transitions (UPDOWN) dominate the dataset at 64%, followed by Spanning Tree root guard configuration changes (16%) and Precision Time Protocol (PTP) port state transitions (12%). Activity is distributed across 37 unique network entities, with device lf06.lax1 identified as the most active source due to consistent interface state cycling. Observable patterns include high-frequency alternating protocol states on specific interfaces—most notably Ethernet39 on lf02.chc and Ethernet36 on lf06.sdp—frequently accompanied by immediate root guard re-enabling and PTP state shifts. While the majority of logs are categorized as level 5 or 6 severity, the data contains severity level 3 alerts concerning process restart delays on legacy01.min and link failures on phisw23-9k-c1-01-boh, alongside intermittent TCP authentication warnings and hardware flow tracking sensor transitions.",
+  "record_count": 1749,
+  "generated_at": "2026-01-24T11:14:05.926836+00:00"
+}

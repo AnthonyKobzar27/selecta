@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_264_395_20260123.json",
+  "summary": "Network activity over this 11-minute window comprises 245 total events, reflecting high log velocity characterized by rapid interface state transitions. The log profile is dominated by `LINEPROTO-5-UPDOWN` messages, accounting for approximately 65% of the total volume, supplemented by `SPANTREE` root guard modifications (15%) and `PTP` port state transitions (12%). The leaf-router-switch `lf06.lax1` represents the most active source, contributing the highest log density through repetitive toggling of Ethernet interfaces 8, 9, and 40. Impact is broadly distributed across 17 unique sites and multiple device roles, including core, leaf, and idf-switches. Observable patterns include persistent interface state cycling on specific ports—notably Ethernet39 on `lf02.chc` and Ethernet30 on `lf13.laa`—frequently accompanied by synchronized root guard and PTP state changes. Additionally, core routers `tr01.sfg` and `tr01.sea` report recurring `TCP-6-BADAUTH` invalid/unexpected MD5 digests, while the legacy device `legacy01.min` records severity 3 `PROCESS_DELAYRESTART` events following repeated initializations of the `PhyIsland-FixedSystem` agent.",
+  "record_count": 1208,
+  "generated_at": "2026-01-24T11:01:40.615825+00:00"
+}

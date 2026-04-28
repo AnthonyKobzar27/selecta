@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_035_044_20260123.json",
+  "summary": "Two hundred and fifty events were recorded over a ten-minute period, maintaining a high velocity of activity across the network infrastructure. Approximately 64% of the logs are line protocol transitions (LINEPROTO-5-UPDOWN), followed by spanning tree configuration updates (18%) and precision time protocol (PTP) port state changes (9%). The most active entity is the leaf-router-switch lf06.lax1, which exhibits continuous interface state toggling on Ethernet8 and Ethernet9. In total, 24 unique network devices across multiple sites—including lax1, chc, laa, and nyc1—are affected. Observable patterns include frequent cycles of interfaces changing to up and down states, often immediately accompanied by Root Guard enablement messages and PTP transitions from master to disabled. Additional low-frequency indicators include severity-3 process restart delays for the 'PhyIsland-FixedSystem' agent on legacy01.min, BGP adjacency establishments, and recurring MD5 authentication errors from core routers in sfg and sea.",
+  "record_count": 1228,
+  "generated_at": "2026-01-24T09:40:06.448835+00:00"
+}

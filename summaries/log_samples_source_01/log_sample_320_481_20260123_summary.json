@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_320_481_20260123.json",
+  "summary": "A total of 285 network events were logged between 16:40 and 16:58, reflecting high-velocity interface state transitions across 17 unique sites and 34 distinct network devices. Telemetry is dominated by LINEPROTO-5-UPDOWN line protocol status changes (72%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events (18%). The highest impact density is concentrated at site chc, specifically on core-switch lf02.chc, which recorded near-continuous toggling of interface Ethernet39 alongside corresponding spanning tree root guard activations. Broad scale impact is further evidenced by persistent state changes on leaf-router-switch lf06.lax1 across interfaces Ethernet8, 9, and 40. Observable patterns include recurring TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sea and tr01.sfg, frequent PTP-6-PORT_STATE_CHANGE transitions on core switches at site ari, and cyclic process management restarts for the 'PhyIsland-FixedSystem' agent on legacy01.min. Secondary activity includes host flapping at site aaa-chr and member state changes within MLAG peering interfaces on core switches lf05.chc and lf06.chc.",
+  "record_count": 1650,
+  "generated_at": "2026-01-24T11:19:12.874220+00:00"
+}

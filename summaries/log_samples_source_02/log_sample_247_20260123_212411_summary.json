@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_02/log_sample_247_20260123_212411.json",
+  "summary": "Four log events were recorded across a 15-minute window, indicating a low-volume, stable data stream dominated by jitter metrics (75%) and supported by iteration health data (25%). The primary source of activity is the host sdwan-br1 (10.167.0.52), which accounts for 75% of the total entries. The scale of impact involves four unique network entities distributed across branch, cloud, and datacenter captions, specifically involving hostnames az-cld2, sw-eq-dc11, and sw-eq-ch3. Observable patterns include the concurrent reporting of health status and jitter measurements from the branch source at 02:38:08, the exclusive use of IPv4 addressing via Pingmesh instances, and consistent \"active\" tagging across all telemetry points.",
+  "record_count": 4,
+  "generated_at": "2026-01-24T02:56:19.598519+00:00"
+}

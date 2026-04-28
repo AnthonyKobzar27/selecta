@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_101_145_20260123.json",
+  "summary": "400 network events observed across a 13-minute window indicate a high-velocity log stream characterized by repetitive interface and protocol transitions. Dominant event categories include line protocol state transitions (approximately 62%), spanning tree root guard updates (18%), and Precision Time Protocol (PTP) state changes (15%). Impact density is most concentrated on core-switch `lf02.chc` and leaf-router `lf06.lax1`, driven by rapid cycling of interfaces Ethernet39 and Ethernet8, respectively. The scale of impact encompasses 28 unique network entities across 14 distinct sites, involving core switches, vpn routers, and access switches. Observable patterns include high-frequency interface flapping across several sites (lax1, chc, laa, mil), recurring MD5 authentication failures on transit routers (sea, sfg), and automated process restart delays for the 'PhyIsland-FixedSystem' agent on legacy infrastructure. Data is primarily composed of severity levels 5 (Notice) and 6 (Informational), with specific warning-level indicators for host flapping and error-level process management alerts.",
+  "record_count": 3655,
+  "generated_at": "2026-01-24T10:05:10.277724+00:00"
+}

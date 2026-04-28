@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_126_184_20260123.json",
+  "summary": "423 network events were processed during this 27-minute window, representing a high-velocity stream of infrastructure logs. Interface state transitions (`LINEPROTO-5-UPDOWN`) constitute the dominant activity at approximately 78% of the total volume, followed by Precision Time Protocol (PTP) telemetry and spanning tree configuration updates. Impact density is highest on device `lf06.lax1`, which generated a significant portion of the logs through recurring line protocol transitions across interfaces Ethernet6, 8, 9, and 40. Overall, the activity involves 21 unique network entities across 12 sites, with primary clusters in `lax1`, `chc`, `nyc1`, and `laa`. Technical patterns are characterized by rapid interface status toggling, persistent spanning tree root guard activations on `lf02.chc`, and site-wide PTP parent re-elections in the `laa` environment. Additionally, severity 3 indicators are present for process manager restart delays on `legacy01.min` and BGP notifications on core transit routers.",
+  "record_count": 3474,
+  "generated_at": "2026-01-24T10:14:19.027221+00:00"
+}

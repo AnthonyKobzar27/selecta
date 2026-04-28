@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_025_033_20260123.json",
+  "summary": "The monitoring window captured 248 network events, reflecting a high-velocity sequence of interface and protocol state transitions across 28 unique devices. Activity is primarily characterized by LINEPROTO-5-UPDOWN notifications (65%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events (18%), with impact density concentrated on the lf06.lax1 leaf-router-switch and the lf02.chc core-switch. These devices exhibit frequent state toggling on interfaces Ethernet9, Ethernet8, and Ethernet39. Scale of impact extends across multiple sites, with significant PTP parent and VLAN state transitions (Severity 6) observed in the laa sector. Observable data patterns include repetitive Severity 3 PROCMGR process delay-restarts on legacy01.min, occasional BGP Cease notifications (Severity 3) on transit routers, and recurring TCP-6-BADAUTH MD5 digest mismatches targeting core routers in the sea and sfg regions.",
+  "record_count": 1597,
+  "generated_at": "2026-01-24T09:36:47.923909+00:00"
+}

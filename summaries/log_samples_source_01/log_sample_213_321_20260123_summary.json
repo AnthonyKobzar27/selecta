@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_213_321_20260123.json",
+  "summary": "Total event volume reached 250 entries between 05:35 and 06:03 GMT, reflecting active state transitions across 24 unique network entities spanning 15 geographical sites. LINEPROTO-5-UPDOWN interface state transitions are the dominant event type, comprising approximately 70% of the data, followed by SPANTREE-6-ROOTGUARD configurations and PTP-6-PORT_STATE revisions. The highest impact density is centered on device lf06.lax1, which exhibits frequent up/down cycles on Ethernet interfaces 8 and 9. Log analysis reveals recurring patterns of low-severity (5 and 6) indicators, specifically repetitive root guard enabling events on core-switch lf02.chc and MD5 digest mismatches categorized as TCP-6-BADAUTH on core routers tr01.sfg and tr01.sea. Additional activity includes ETH-4-HOST_FLAPPING at site aaa-chr and PROCMGR-3-PROCESS_DELAYRESTART on legacy01.min, alongside routine hardware flow tracking and agent initialization messages across the core and distribution layers.",
+  "record_count": 3287,
+  "generated_at": "2026-01-24T10:44:48.971462+00:00"
+}

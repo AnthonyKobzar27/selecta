@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_281_422_20260123.json",
+  "summary": "A total of 250 network events were recorded over a 20-minute window, characterized by high-velocity state transitions across more than 60 unique devices. Activity is dominated by LINEPROTO-5-UPDOWN interface toggles and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events, which account for approximately 50% and 20% of the total volume, respectively. Impact density is highest at the lax1, chc, and laa sites, with devices lf06.lax1, lf02.chc, and lf13.laa exhibiting frequent line protocol cycling on interfaces Ethernet9, Ethernet39, and Ethernet30. Observable patterns include recurring Precision Time Protocol (PTP) state shifts between Master and Disabled, periodic hardware flow tracker status changes on NYC1 switches, and repeated process initialization and restart delays on legacy01.min. Additionally, the data logs intermittent TCP-6-BADAUTH MD5 digest mismatches on core routers in the sea and sfg sectors, alongside isolated instances of host flapping on VLAN 25 in the aaa-chr location.",
+  "record_count": 2630,
+  "generated_at": "2026-01-24T11:06:43.523652+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_133_191_20260123.json",
+  "summary": "A total of 318 log events were recorded over a 28-minute window, exhibiting high velocity with frequent bursts of state-change telemetry. LINEPROTO-5-UPDOWN is the dominant message type, comprising approximately 68% of the total volume, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (14%) and PTP-6-PORT_STATE_CHANGE (11%). The highest impact density is centered on the lf06.lax1 leaf-router-switch and the lf02.chc core-switch, which account for a substantial portion of the recurring entries. The scale of impact involves 42 unique device identifiers across 25 distinct sites, including major activity hubs in lax1, chc, laa, and nyc1. Observable patterns include rapid interface state oscillations between up and down, frequent spanning-tree root guard re-activations, and recurring PROCMGR-3-PROCESS_DELAYRESTART entries for the 'PhyIsland-FixedSystem' process on the legacy01.min device. While Severity 5 (Notice) and Severity 6 (Informational) indicators predominate, Severity 3 (Error) and Severity 4 (Warning) events are explicitly present, specifically involving process restart thresholds, BGP notifications, and host MAC address flapping between port channels.",
+  "record_count": 3360,
+  "generated_at": "2026-01-24T10:17:20.746740+00:00"
+}

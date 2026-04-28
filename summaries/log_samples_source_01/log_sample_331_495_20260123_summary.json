@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_331_495_20260123.json",
+  "summary": "A total of 264 network events were recorded over a 21-minute window, reflecting a high-velocity stream with frequent sub-second activity bursts. The dataset is dominated by interface state transitions, with LINEPROTO-5-UPDOWN messages accounting for approximately 66% of the total volume, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (13%) and PTP-6-PORT_STATE_CHANGE (10%). The highest impact density is concentrated on device lf06.lax1, which accounts for nearly 25% of all log entries, primarily due to persistent line protocol transitions on Ethernet interfaces 8 and 9. This activity involves 38 unique devices across multiple geographic sites, including lax1, chc, laa, nyc1, and ari. Observable patterns include recurring cycles of interface up/down states followed by immediate root guard and PTP state adjustments, frequent process initializations on legacy01.min that trigger restart delay warnings, and periodic BGP adjacency changes alongside security alerts regarding MD5 digest mismatches and MAC address flapping.",
+  "record_count": 2534,
+  "generated_at": "2026-01-24T11:23:55.879581+00:00"
+}

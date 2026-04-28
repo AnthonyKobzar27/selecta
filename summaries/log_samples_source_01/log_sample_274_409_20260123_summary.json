@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_274_409_20260123.json",
+  "summary": "Capturing 263 network events over a nine-minute window, the log stream indicates a high-velocity sequence of operational state changes primarily consisting of line protocol transitions (72%) and spanning tree root guard configuration updates (14%). Activity is densest at the lax1 and chc sites, with leaf router lf06.lax1 and core switch lf02.chc serving as the most active sources. The scale of impact encompasses over 30 unique network entities across multiple layers, including core switches and leaf routers in Los Angeles, Chicago, New York, and Arizona. Observable data patterns include high-frequency line protocol cycling on specific interfaces—most notably Ethernet39 on lf02.chc and Ethernet8/9 on lf06.lax1—often coinciding with PTP port state transitions and hardware flow tracking sensor status changes. Technical indicators present in the data include low-severity host flapping warnings on VLAN 301 in the nyc1 site, BGP and PIM adjacency fluctuations at the scs1 site, and recurring process manager restarts for the 'PhyIsland-FixedSystem' agent on device legacy01.min.",
+  "record_count": 1130,
+  "generated_at": "2026-01-24T11:04:24.408829+00:00"
+}

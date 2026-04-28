@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_217_328_20260123.json",
+  "summary": "Network event volume totals 272 logs over a 20-minute window, demonstrating high velocity with a sustained peak in interface state transitions. Dominant event types are line protocol transitions (64%), spanning tree configuration changes (20%), and PTP port state updates (11%). The most active source is leaf-router-switch lf06.lax1, followed closely by core-switches lf02.chc and lf13.laa, which together account for the highest impact density. The scale of activity extends to 32 unique network entities across 15 geographic sites, including LAX1, CHC, LAA, and NYC1. Observable patterns include frequent \"up/down\" line protocol toggling and repeated root guard activations, primarily recorded at severity levels 5 (Notice) and 6 (Informational). Technical indicators also show localized Severity 3 alerts involving BGP notifications on transit routers and process restart delays on legacy ballpark infrastructure.",
+  "record_count": 2290,
+  "generated_at": "2026-01-24T10:45:54.006030+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_305_457_20260123.json",
+  "summary": "A total of 250 network events were recorded over a 20-minute window, characterized by high-velocity state transitions across 58 unique entities. Activity is dominated by LINEPROTO-5-UPDOWN events (68%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (18%) and PTP-6-PORT_STATE_CHANGE (8%). The leaf-router-switch lf06.lax1 is the most active source, followed by core switches lf02.chc and lf13.laa, with impact concentrated in the lax1, chc, and nyc1 sites. Observable patterns include rapid interface toggling on specific Ethernet ports, immediate root guard activations following state changes on core infrastructure, and persistent service restart delays logged by the ProcMgr on legacy01.min. Technical indicators also include recurring MD5 authentication mismatches on core routers tr01.sea and tr01.sfg, alongside localized host flapping warnings in the aaa-chr and kcr sectors. The data consists primarily of severity level 5 and 6 notifications, with infrequent level 3 link-down and process management errors.",
+  "record_count": 2252,
+  "generated_at": "2026-01-24T11:15:05.506564+00:00"
+}

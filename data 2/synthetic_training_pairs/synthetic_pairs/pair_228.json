@@ -1,0 +1,6355 @@
+{
+  "t1": [
+    {
+      "labels": {
+        "ip_address": "192.168.0.15",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE0",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "9febc484453297843b2a0cc0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.104",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE1",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "0097ee5b4f0209cdc3b86d06"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.34",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE2",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "09cc95eb79b7f12a1f457adc"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.116",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE3",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "9d1a140efc934db3221c9f59"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.169",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE4",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "0b4c6f308199a11b8e51538b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.186",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE5",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "01c5b1687f0fbdea62d02baa"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.84",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE6",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "56e7c7def9a41ffe69b18765"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.187",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE7",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "f0bf5ec647c77020a6519f47"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.179",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE8",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "921afb7a206681f4c212383a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.221",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE9",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "1b2b57dfdca5429339142588"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.245",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE10",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "ca9101731375e0c22f8392bb"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.48",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE11",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "d64e89a8826a8c9f0fab242e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.72",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE12",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "123984aad4e87ee707bddf47"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.214",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE13",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "6898b985c85fee8e69e4c018"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.202",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE14",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "c3b4876bcebf6b9e47b6e130"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.65",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE15",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "dac84b82a4543423806d0e3f"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.189",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE16",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "d3f06db1683352f5924bf2ba"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.232",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE17",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "0b7c2afb9532c9465acbb3ef"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.243",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE18",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "124fce123a08641dcc03ddb9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.8",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE19",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "b50dd902d7ab9a1f5c9346bf"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.203",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE20",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "2302bc0d5a1289832beb0eac"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.1",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE21",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "73c5057399e8e1fda6bf4d48"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.125",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE22",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "21329eef2e86d73fbdb47cad"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.176",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE23",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "33df12a70de145f3faf3953c"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.146",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE24",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "34aabb4a82bbf5f9e8e73801"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.126",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE25",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "002ffd488e2297b3872525ef"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.227",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE26",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "39d5741a630d2824456a01a8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.183",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE27",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "419ffa84b5b16dda09d592f8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.160",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE28",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "822c06f8a7d57f13b2784ef9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.244",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE29",
+      "timestamp": 1769867638,
+      "type": "node",
+      "_id": {
+        "$oid": "bf77b2f6e828b678ecc90620"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.34",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "cddbc5f3f4d557f48b6fada9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.84",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "9d8cd1a5ad6414ed2173ef32"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.179",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "cee264d7d2a12a19e16a6f91"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.221",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "f9be94e987f66de1ffcb99e7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.214",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "daec7f35b57364e980be5f06"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.125",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "6be218d31fc978ea4695e86a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "8c56ae68acd02a5c9ab2f5d1"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.116",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "1d5e5fdbd3d16a17de1301e7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.245",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "0762b651e70ec790136beaf7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.189",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "0741221872f173a85a9eba71"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "d2ea294e3b7503205dd425c0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.126",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "2c39858b8667572d168c5081"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.34",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "01f31305f0d297731c650f0e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.34",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "7a442d3a1a2937b713680cc8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.186",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "eea1ec716a964577da21eb23"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.72",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "1fe725dbc555b7cf77eb110e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.214",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "8309d6bf8046b1cf28cf84f4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "b469a5c1455fd951f2ac457d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "278e33bc196d1983bd50a1e3"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.186",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "6c15a25087a0cd18d45328b9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.179",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "bf2fe6a5f7fd78ca9372877b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.214",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "cb0ea3d652972993c846b7fb"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "08f40c0c9685e011958e9656"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.126",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "82ce84c9351a45d88b1b2617"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.179",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "c8ad74d014c3ee71fa3fe245"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.221",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "93e082611db2fc026008d04b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.232",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "4221ab00de73e5d372b03917"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "103a4476c7f247e7ba889251"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.221",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "1529f1a640d2afa173ef6d7e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.72",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "2df68ba577ef7d2196810153"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.203",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "956a3a59e6f6a6e7afc558d8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "69c7f9d8b7d4013ae869840a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "edd373f5da81738e68921d0b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.187",
+      "target": "192.168.0.179",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "5d7a90228022d61ffd6ebef7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.187",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "f92b0783f39fe2d25915dfb7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.187",
+      "target": "192.168.0.244",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "8f521194c4d5e1b23b976c15"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.214",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "a34a3eb9e485344995a0fb89"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.65",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "74ea81db796df482c255d0c4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "e54e7c65c31605072fe0ce1d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.125",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "0d66cf1d6c8ed712b38f08b2"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.126",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "4009c2ed9de7ec302820643a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "c69f673cf5a354b9331e043e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.72",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "d9c3f3716a4f1f4afec97573"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.232",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "551ba7e12bde59bef3cd4f07"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "750930b84d95fb2ed6fb177a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.160",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "8c9a193cbe2799c815fec5d2"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.48",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "207f7e42844b154e96e18436"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.202",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "d3139cb0987339b121b35758"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "aad8636d808510928e51f24b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "a8c016f53e8a311b2aa5f7b8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "a2ab9d9cab1100ccc266938e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "e14e7a1c4bdbbf6ad2b17c24"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.72",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "fc70b64fad1391283bbaced0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.202",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "140df14b7500b0f80cf6cdb4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.65",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "ad62f987d667acd024c58d18"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.189",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "93eae6bf46ac4519aaf334fc"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "15e8f2836bf54f324e2d7bce"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "66cd684b6cf599a2c9f95324"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "99a65550fb932d2ec113d088"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "3aad1fa8f04b38db498e4c48"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "aa20896a31b5f83cf91ca7c4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.160",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "fb047191ff15a1bfcda1d45e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.214",
+      "target": "192.168.0.232",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "c3b9ed634646994adf014e1a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.214",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "558ba4cf128767685bc06c8d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.214",
+      "target": "192.168.0.203",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "ab64b08e7ee5f026eb4bad11"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.202",
+      "target": "192.168.0.232",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "86acb8b98505badf5c45a655"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.202",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "3b989b4199e784f2706cb783"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.202",
+      "target": "192.168.0.160",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "3b68606c829dafd1a0076574"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.65",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "5967fd5be3c1788278ae21d0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.65",
+      "target": "192.168.0.8",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "74ffa0866e8cc2899246ae82"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.65",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "5aeda74aa802ed93a4427d5d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.232",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "d37475eef7bfd49a81d698ef"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "2a94b97a8bcc4e83c0e27f38"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.125",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "6f5a5c87c9acfd485fa08fca"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.126",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "8e117018cd7d65e1167ab30d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.243",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "bccde31cdf448aed87032516"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.8",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "4da5b3f8870cd18f964cd817"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.1",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "13ad3110aa5a20f266a5d56c"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.125",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "4bc0629443279027359d6411"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "9bb768b552587c5713c09303"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "6e3a1c7542fe3ff00f8662a7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.243",
+      "target": "192.168.0.203",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "c85e7520a0ea35a8c288b2d8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.243",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "c77d41cd3e306eee87668ec9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.243",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "7c2325f85c47260009027ba6"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.8",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "0d26dc0294f6e28ce00d8188"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.8",
+      "target": "192.168.0.160",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "457757663d34134955f6a03e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.203",
+      "target": "192.168.0.125",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "d41fdd5af3692a998217adba"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.203",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "f3ae189d510d4e8243436bec"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.203",
+      "target": "192.168.0.244",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "59ca69a502e1315958d17b37"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.1",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "f61e107f9073fd19d682dfc1"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.1",
+      "target": "192.168.0.126",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "b576b27ea589d579af71938d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.1",
+      "target": "192.168.0.244",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "ec35545f670dec3a8e23bbdd"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.125",
+      "target": "192.168.0.176",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "beefd578f5787dad9a263360"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.125",
+      "target": "192.168.0.126",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "4e782c076550d749ca8d226e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.176",
+      "target": "192.168.0.146",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "bca7f9ae9b92315b550876d6"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.176",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "bfb13129d6d54ae3cde14ec6"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.176",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "fbf014137576545859207ebd"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.146",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "9a9130c3edd7677e9e107ce7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.146",
+      "target": "192.168.0.244",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "a4e23575baf0278770627218"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.126",
+      "target": "192.168.0.227",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "92467ff189854cf4d6758e3f"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.227",
+      "target": "192.168.0.183",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "3150a9a30acf5a1f28929105"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.05.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.160",
+      "target": "192.168.0.244",
+      "timestamp": 1769867638,
+      "type": "edge",
+      "_id": {
+        "$oid": "862fe030195277be675a6636"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    }
+  ],
+  "t2": [
+    {
+      "labels": {
+        "ip_address": "192.168.0.15",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE0",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "9febc484453297843b2a0cc0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.104",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE1",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "0097ee5b4f0209cdc3b86d06"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.34",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE2",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "09cc95eb79b7f12a1f457adc"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.116",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE3",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "9d1a140efc934db3221c9f59"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.169",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE4",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "0b4c6f308199a11b8e51538b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.186",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE5",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "01c5b1687f0fbdea62d02baa"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.84",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE6",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "56e7c7def9a41ffe69b18765"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.187",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE7",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "f0bf5ec647c77020a6519f47"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.179",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE8",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "921afb7a206681f4c212383a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.221",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE9",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "1b2b57dfdca5429339142588"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.245",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE10",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "ca9101731375e0c22f8392bb"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.48",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE11",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "d64e89a8826a8c9f0fab242e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.72",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE12",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "123984aad4e87ee707bddf47"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.214",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE13",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "6898b985c85fee8e69e4c018"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.202",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE14",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "c3b4876bcebf6b9e47b6e130"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.65",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE15",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "dac84b82a4543423806d0e3f"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.189",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE16",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "d3f06db1683352f5924bf2ba"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.232",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE17",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "0b7c2afb9532c9465acbb3ef"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.243",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE18",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "124fce123a08641dcc03ddb9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.8",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE19",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "b50dd902d7ab9a1f5c9346bf"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "10.0.0.91",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE20",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "2302bc0d5a1289832beb0eac"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.1",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE21",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "73c5057399e8e1fda6bf4d48"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "10.0.0.191",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE22",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "21329eef2e86d73fbdb47cad"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "172.16.0.97",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE23",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "33df12a70de145f3faf3953c"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.146",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2",
+          "0.0.0.3"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE24",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "34aabb4a82bbf5f9e8e73801"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.126",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE25",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "002ffd488e2297b3872525ef"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.227",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "1",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE26",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "39d5741a630d2824456a01a8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.183",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE27",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "419ffa84b5b16dda09d592f8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.160",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.0"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE28",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "822c06f8a7d57f13b2784ef9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "192.168.0.244",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE29",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "bf77b2f6e828b678ecc90620"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "10.0.0.250",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1",
+          "0.0.0.2"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE30",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "522c12d50d8f24bd21defad0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "10.0.0.211",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "1.1.2.39",
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "1",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE31",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "71337add2f0ee06c078af779"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "labels": {
+        "ip_address": "172.16.0.160",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "areas": [
+          "0.0.0.1"
+        ],
+        "regions": [],
+        "services": [],
+        "abr": "0",
+        "asbr": "0",
+        "protocol": [
+          "ospf"
+        ]
+      },
+      "name": "NODE32",
+      "timestamp": 1769871238,
+      "type": "node",
+      "_id": {
+        "$oid": "781fa25e70fe2c2beffbdd51"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.34",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "cddbc5f3f4d557f48b6fada9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.84",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "9d8cd1a5ad6414ed2173ef32"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.179",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "cee264d7d2a12a19e16a6f91"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.221",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "f9be94e987f66de1ffcb99e7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "192.168.0.214",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "daec7f35b57364e980be5f06"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "10.0.0.191",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "6be218d31fc978ea4695e86a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.15",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "8c56ae68acd02a5c9ab2f5d1"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.116",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "1d5e5fdbd3d16a17de1301e7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.245",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "0762b651e70ec790136beaf7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "192.168.0.189",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "0741221872f173a85a9eba71"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.104",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "d2ea294e3b7503205dd425c0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.34",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "01f31305f0d297731c650f0e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.34",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "7a442d3a1a2937b713680cc8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.186",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "eea1ec716a964577da21eb23"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.72",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "1fe725dbc555b7cf77eb110e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.214",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "8309d6bf8046b1cf28cf84f4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "b469a5c1455fd951f2ac457d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.116",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "278e33bc196d1983bd50a1e3"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.186",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "6c15a25087a0cd18d45328b9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.179",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "bf2fe6a5f7fd78ca9372877b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.214",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "cb0ea3d652972993c846b7fb"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "08f40c0c9685e011958e9656"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.169",
+      "target": "192.168.0.126",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "82ce84c9351a45d88b1b2617"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.179",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "c8ad74d014c3ee71fa3fe245"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.221",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "93e082611db2fc026008d04b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.232",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "4221ab00de73e5d372b03917"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.186",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "103a4476c7f247e7ba889251"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.221",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "1529f1a640d2afa173ef6d7e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.72",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "2df68ba577ef7d2196810153"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "10.0.0.91",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "956a3a59e6f6a6e7afc558d8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "69c7f9d8b7d4013ae869840a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.84",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "edd373f5da81738e68921d0b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.187",
+      "target": "192.168.0.179",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "5d7a90228022d61ffd6ebef7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.187",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "f92b0783f39fe2d25915dfb7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.187",
+      "target": "192.168.0.244",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "8f521194c4d5e1b23b976c15"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.214",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "a34a3eb9e485344995a0fb89"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.65",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "74ea81db796df482c255d0c4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "e54e7c65c31605072fe0ce1d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "10.0.0.191",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "0d66cf1d6c8ed712b38f08b2"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.179",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "c69f673cf5a354b9331e043e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.72",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "d9c3f3716a4f1f4afec97573"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.232",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "551ba7e12bde59bef3cd4f07"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "750930b84d95fb2ed6fb177a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.221",
+      "target": "192.168.0.160",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "8c9a193cbe2799c815fec5d2"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.48",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "207f7e42844b154e96e18436"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.202",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "d3139cb0987339b121b35758"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "aad8636d808510928e51f24b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "a8c016f53e8a311b2aa5f7b8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "a2ab9d9cab1100ccc266938e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.245",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "e14e7a1c4bdbbf6ad2b17c24"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.72",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "fc70b64fad1391283bbaced0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.202",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "140df14b7500b0f80cf6cdb4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.65",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "ad62f987d667acd024c58d18"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.189",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "93eae6bf46ac4519aaf334fc"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "15e8f2836bf54f324e2d7bce"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.48",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "66cd684b6cf599a2c9f95324"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "99a65550fb932d2ec113d088"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "3aad1fa8f04b38db498e4c48"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "aa20896a31b5f83cf91ca7c4"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.72",
+      "target": "192.168.0.160",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "fb047191ff15a1bfcda1d45e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.214",
+      "target": "192.168.0.232",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "c3b9ed634646994adf014e1a"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.214",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "558ba4cf128767685bc06c8d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.214",
+      "target": "10.0.0.91",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "ab64b08e7ee5f026eb4bad11"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.202",
+      "target": "192.168.0.232",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "86acb8b98505badf5c45a655"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.202",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "3b989b4199e784f2706cb783"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.202",
+      "target": "192.168.0.160",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "3b68606c829dafd1a0076574"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.65",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "5967fd5be3c1788278ae21d0"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.65",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "5aeda74aa802ed93a4427d5d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "200",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.232",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "d37475eef7bfd49a81d698ef"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "2a94b97a8bcc4e83c0e27f38"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "10.0.0.191",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "6f5a5c87c9acfd485fa08fca"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.189",
+      "target": "192.168.0.126",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "8e117018cd7d65e1167ab30d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.243",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "bccde31cdf448aed87032516"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.8",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "4da5b3f8870cd18f964cd817"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "55",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.1",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "13ad3110aa5a20f266a5d56c"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "10.0.0.191",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "4bc0629443279027359d6411"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "9bb768b552587c5713c09303"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.232",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "6e3a1c7542fe3ff00f8662a7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.243",
+      "target": "10.0.0.91",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "c85e7520a0ea35a8c288b2d8"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.243",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "c77d41cd3e306eee87668ec9"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "1000",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.243",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "7c2325f85c47260009027ba6"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.8",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "0d26dc0294f6e28ce00d8188"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.8",
+      "target": "192.168.0.160",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "457757663d34134955f6a03e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "10.0.0.91",
+      "target": "10.0.0.191",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "d41fdd5af3692a998217adba"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "10.0.0.91",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "f3ae189d510d4e8243436bec"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.1",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "f61e107f9073fd19d682dfc1"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.1",
+      "target": "192.168.0.126",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "b576b27ea589d579af71938d"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.1",
+      "target": "192.168.0.244",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "ec35545f670dec3a8e23bbdd"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "10.0.0.191",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "beefd578f5787dad9a263360"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "10.0.0.191",
+      "target": "192.168.0.126",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "4e782c076550d749ca8d226e"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "172.16.0.97",
+      "target": "192.168.0.146",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "bca7f9ae9b92315b550876d6"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "172.16.0.97",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "bfb13129d6d54ae3cde14ec6"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "172.16.0.97",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "fbf014137576545859207ebd"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.146",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "9a9130c3edd7677e9e107ce7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.146",
+      "target": "192.168.0.244",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "a4e23575baf0278770627218"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.2"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.126",
+      "target": "192.168.0.227",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "92467ff189854cf4d6758e3f"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "50",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.227",
+      "target": "192.168.0.183",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "3150a9a30acf5a1f28929105"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "51",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "192.168.0.160",
+      "target": "192.168.0.244",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "862fe030195277be675a6636"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "100",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.1"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "10.0.0.250",
+      "target": "172.16.0.97",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "d94be8c9f69d25236f7faea7"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "52",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "10.0.0.211",
+      "target": "192.168.0.189",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "26c795ad3c9cb0df37744a0b"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    },
+    {
+      "cost": "12050",
+      "labels": {
+        "protocol": "ospf",
+        "topology_name": "ospf_domain.2026.01.31.06.53",
+        "area": "0.0.0.0"
+      },
+      "snapshot_ts": {
+        "$numberLong": "1769867638"
+      },
+      "source": "172.16.0.160",
+      "target": "10.0.0.191",
+      "timestamp": 1769871238,
+      "type": "edge",
+      "_id": {
+        "$oid": "6fa8bd1156cbe37be6cd6901"
+      },
+      "__s2_expiry": {
+        "$date": "2026-02-01T05:53:58.000Z"
+      }
+    }
+  ],
+  "_diff_summary": {
+    "nodes_added": 3,
+    "nodes_deleted": 0,
+    "nodes_updated": 4,
+    "edges_added": 3,
+    "edges_deleted": 4,
+    "edges_updated": 3,
+    "t1_nodes": 30,
+    "t1_edges": 102,
+    "t2_nodes": 33,
+    "t2_edges": 101
+  },
+  "_diff": {
+    "nodes_added": [
+      {
+        "name": "NODE30",
+        "labels": {
+          "areas": [
+            "0.0.0.1",
+            "0.0.0.2"
+          ],
+          "services": [],
+          "asbr": "0",
+          "protocol": [
+            "ospf"
+          ],
+          "ip_address": "10.0.0.250",
+          "regions": [],
+          "abr": "1"
+        }
+      },
+      {
+        "name": "NODE31",
+        "labels": {
+          "areas": [
+            "1.1.2.39",
+            "0.0.0.1"
+          ],
+          "services": [],
+          "asbr": "0",
+          "protocol": [
+            "ospf"
+          ],
+          "ip_address": "10.0.0.211",
+          "regions": [],
+          "abr": "1"
+        }
+      },
+      {
+        "name": "NODE32",
+        "labels": {
+          "areas": [
+            "0.0.0.1"
+          ],
+          "services": [],
+          "asbr": "0",
+          "protocol": [
+            "ospf"
+          ],
+          "ip_address": "172.16.0.160",
+          "regions": [],
+          "abr": "0"
+        }
+      }
+    ],
+    "nodes_deleted": [],
+    "nodes_updated": [
+      {
+        "name": "NODE19",
+        "changes": {
+          "areas": {
+            "old": [
+              "0.0.0.0"
+            ],
+            "new": [
+              "0.0.0.1",
+              "0.0.0.2"
+            ]
+          },
+          "asbr": {
+            "old": "0",
+            "new": "1"
+          }
+        }
+      },
+      {
+        "name": "NODE20",
+        "changes": {
+          "areas": {
+            "old": [
+              "1.1.2.39",
+              "0.0.0.1"
+            ],
+            "new": [
+              "0.0.0.1"
+            ]
+          },
+          "ip_address": {
+            "old": "192.168.0.203",
+            "new": "10.0.0.91"
+          },
+          "abr": {
+            "old": "1",
+            "new": "0"
+          },
+          "asbr": {
+            "old": "1",
+            "new": "0"
+          }
+        }
+      },
+      {
+        "name": "NODE22",
+        "changes": {
+          "areas": {
+            "old": [
+              "1.1.2.39",
+              "0.0.0.1"
+            ],
+            "new": [
+              "0.0.0.1",
+              "0.0.0.2",
+              "0.0.0.3"
+            ]
+          },
+          "ip_address": {
+            "old": "192.168.0.125",
+            "new": "10.0.0.191"
+          }
+        }
+      },
+      {
+        "name": "NODE23",
+        "changes": {
+          "ip_address": {
+            "old": "192.168.0.176",
+            "new": "172.16.0.97"
+          }
+        }
+      }
+    ],
+    "edges_added": [
+      {
+        "key": [
+          "NODE23",
+          "NODE30"
+        ],
+        "cost": "100",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.1"
+        }
+      },
+      {
+        "key": [
+          "NODE16",
+          "NODE31"
+        ],
+        "cost": "52",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.0"
+        }
+      },
+      {
+        "key": [
+          "NODE22",
+          "NODE32"
+        ],
+        "cost": "12050",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.0"
+        }
+      }
+    ],
+    "edges_deleted": [
+      {
+        "key": [
+          "NODE1",
+          "NODE25"
+        ],
+        "cost": "55",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.2"
+        }
+      },
+      {
+        "key": [
+          "NODE15",
+          "NODE19"
+        ],
+        "cost": "12050",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.1"
+        }
+      },
+      {
+        "key": [
+          "NODE20",
+          "NODE29"
+        ],
+        "cost": "100",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.2"
+        }
+      },
+      {
+        "key": [
+          "NODE25",
+          "NODE8"
+        ],
+        "cost": "50",
+        "labels": {
+          "protocol": "ospf",
+          "area": "0.0.0.1"
+        }
+      }
+    ],
+    "edges_updated": [
+      {
+        "key": [
+          "NODE4",
+          "NODE8"
+        ],
+        "changes": {
+          "cost": {
+            "old": "51",
+            "new": "52"
+          }
+        }
+      },
+      {
+        "key": [
+          "NODE10",
+          "NODE14"
+        ],
+        "changes": {
+          "cost": {
+            "old": "12050",
+            "new": "55"
+          }
+        }
+      },
+      {
+        "key": [
+          "NODE11",
+          "NODE21"
+        ],
+        "changes": {
+          "area": {
+            "old": "0.0.0.1",
+            "new": "0.0.0.2"
+          }
+        }
+      }
+    ]
+  }
+}

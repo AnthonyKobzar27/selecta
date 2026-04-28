@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_142_205_20260123.json",
+  "summary": "Two hundred fifty network events recorded over a 25-minute period reflect high-velocity activity characterized by rapid interface state transitions. Logging is dominated by LINEPROTO-5-UPDOWN notifications (74%), followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (15%) and PTP-6-PORT_STATE_CHANGE (5%) events. Site lax1, specifically device lf06.lax1, represents the highest impact density, contributing a significant majority of the telemetry. The scale of impact extends to 28 unique network entities across 15 geographic sites, including core, spine, and leaf-layer infrastructure. Observable patterns include persistent interface state toggling and accompanying root guard activations on core-switch and leaf-router roles. High-severity indicators are present, including environment monitoring failures on firewall cltfw01-nbwta (Severity 3), BGP MD5 digest authentication mismatches on core routers tr01.sea and tr01.sfg, and recurrent process restart delays for the 'PhyIsland-FixedSystem' agent on legacy01.min. Additionally, explicit host flapping was recorded on lf01.chr.aaa between interfaces Ethernet6 and Ethernet8.",
+  "record_count": 2893,
+  "generated_at": "2026-01-24T10:20:21.747413+00:00"
+}

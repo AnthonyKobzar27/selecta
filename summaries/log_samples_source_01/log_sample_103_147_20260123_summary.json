@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_103_147_20260123.json",
+  "summary": "Approximately 500 network events were captured over a 10-minute window, reflecting a high-velocity log stream dominated by IKEv2 VPN negotiation traces (~65%) and interface line protocol state transitions (~20%). The highest impact density originates from the vpn-router `cltrtr01.nbopry` at site `tdc-nbopry`, with activity distributed across 28 unique network entities and 14 geographic sites. Observable patterns include rapid interface state toggling on core and leaf switches—specifically on Ethernet39 and Ethernet30 interfaces—frequently accompanied by spanning tree root guard configuration updates. Supplemental indicators include BGP authentication digest mismatches on core routers, persistent URL cloud connection failures on firewall `sea-bp-fw02`, and threshold-triggered process restart delays for system agents on legacy hardware at the `min` site.",
+  "record_count": 3267,
+  "generated_at": "2026-01-24T10:06:17.223061+00:00"
+}

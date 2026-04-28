@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_209_316_20260123.json",
+  "summary": "A total of 250 log events were processed over a 12-minute interval, characterized by a high-velocity sequence of network interface and protocol state transitions. The dataset is dominated by `UPDOWN` line protocol notifications (66%) and `ROOTGUARD_CONFIG_CHANGE` spanning tree events (18%), with activity distributed across 31 unique network entities. Impact density is highest on devices `lf06.lax1` and `lf02.chc`, which exhibit recurring cycles of interface state changes and associated root guard re-enabling. Observable patterns include localized Severity 6 Informational alerts for PTP master/disabled transitions and TCP MD5 authentication mismatches on core routers, alongside specific Severity 3 Error-level indicators involving process management restart delays on `legacy01.min` and link-layer transitions on `phi-boh` access switches.",
+  "record_count": 1271,
+  "generated_at": "2026-01-24T10:43:22.731390+00:00"
+}

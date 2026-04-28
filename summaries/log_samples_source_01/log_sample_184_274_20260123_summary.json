@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_184_274_20260123.json",
+  "summary": "This observation window contains 300 log events, reflecting a stable but high-velocity trend of automated network state changes across 24 unique devices and 21 distinct sites. Activity is heavily dominated by LINEPROTO-5-UPDOWN interface transitions, which account for approximately 62% of the total volume, often occurring in rapid succession with SPANTREE-6-ROOTGUARD configuration changes and PTP-6-PORT_STATE transitions. The highest impact density is centered on core-switch lf02.chc, which experienced persistent state toggling on Ethernet39, followed closely by lf13.laa and lf06.lax1. While the majority of data consists of severity level 5 (Notice) and 6 (Informational) events, the logs also contain recurring BGP MD5 digest mismatches (TCP-6-BADAUTH) on core routers tr01.sea and tr01.sfg, as well as consistent ACL denials (SEC-6-IPACCESSLOGP) at the gmu and scard sites. Rare higher-severity indicators include PROCMGR-3-PROCESS_DELAYRESTART errors on legacy01.min and isolated ETH-4-HOST_FLAPPING warnings on l2-switch-wired entities in the nyc1 site.",
+  "record_count": 2884,
+  "generated_at": "2026-01-24T10:34:33.269250+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_287_429_20260123.json",
+  "summary": "Network monitoring systems recorded 281 events between 14:30 and 14:57, representing a high-velocity period characterized by recurring interface state transitions. Approximately 76% of logs are LINEPROTO-5-UPDOWN notifications, followed by 11% PTP-6-PORT_STATE_CHANGE events and 6% hardware flow tracking alerts. The leaf-router-switch lf06.lax1 and core-switch lf13.laa are the most active entities, contributing to a broad scope of impact affecting 34 unique devices across 14 geographic sites. Observable data patterns include frequent line protocol oscillations across core and leaf layers, repetitive Precision Time Protocol state transitions from Master to Disabled, and hardware flow tracker sensor status changes. Notable low-severity indicators include MD5 digest mismatches on transit routers in the SEA and SFG clusters, repeated process initializations on legacy hardware at the MIN site, and specific instances of host mac-address flapping between designated interfaces on VLAN 25.",
+  "record_count": 3156,
+  "generated_at": "2026-01-24T11:08:58.758408+00:00"
+}

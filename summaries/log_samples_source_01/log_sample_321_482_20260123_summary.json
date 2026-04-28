@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_321_482_20260123.json",
+  "summary": "A total of 316 events were recorded over a 25-minute period, reflecting a consistent velocity of network state updates. Activity is heavily dominated by interface line protocol transitions (UPDOWN) and Spanning Tree configuration changes (ROOTGUARD_CONFIG_CHANGE), which together constitute approximately 85% of the log volume. The highest impact density is concentrated on leaf-router-switch lf06.lax1 and core-switch lf02.chc, both exhibiting frequent state transitions across multiple Ethernet interfaces. The scale of impact spans 18 unique sites and approximately 30 distinct devices, primarily affecting core and leaf switch roles. Observable patterns include high-frequency interface flapping synchronized with PTP port state transitions and Spanning Tree root guard re-activations. While the dataset consists largely of low-severity notices (Severity 5-6), explicit Severity 3 errors are present, including repeated process restart delays for the PhyIsland agent on legacy01.min and MD5 digest authentication failures on core transit routers in the sea and sfg sectors.",
+  "record_count": 2857,
+  "generated_at": "2026-01-24T11:19:43.437857+00:00"
+}

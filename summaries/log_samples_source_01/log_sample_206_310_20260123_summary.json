@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_206_310_20260123.json",
+  "summary": "253 total network events were recorded over a 21-minute window, characterized by high-velocity interface state transitions. Dominant message types include LINEPROTO-5-UPDOWN (67%), SPANTREE-6-ROOTGUARD_CONFIG_CHANGE (15%), and PTP-6-PORT_STATE_CHANGE (8%). The leaf-router lf06.lax1 is identified as the most active source, with impact density concentrated on its Ethernet8 and Ethernet9 interfaces. The scale of activity spans 33 unique devices across 18 geographic sites, with lax1, laa, and chc exhibiting the highest event frequency. Observable patterns include rapid line protocol toggling, frequent root guard enabling cycles, and PTP port state shifts. Severity is primarily concentrated at level 5 and 6, though significant level 3 process manager restart delays are present at the min site, alongside warning-level host flapping at aaa-chr and persistent BGP MD5 digest authentication failures at sfg and sea.",
+  "record_count": 2434,
+  "generated_at": "2026-01-24T10:42:26.877584+00:00"
+}

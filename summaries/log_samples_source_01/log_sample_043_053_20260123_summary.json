@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_043_053_20260123.json",
+  "summary": "Network event volume totaled 279 logs between 08:27 and 08:49 GMT, exhibiting a high-frequency and sustained logging velocity across the infrastructure. The data is characterized by two dominant event types: `LINEPROTO-5-UPDOWN` interface state transitions accounting for approximately 66% of the volume, and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` events representing 19%. Core-switch `lf02.chc` serves as the most active source, generating a high density of logs related to iterative state changes on interface `Ethernet39`. The total scale of impact encompasses 38 unique network entities across multiple sites, including `lax1`, `nyc1`, `ari`, and `chc`. Observable technical patterns include recurring PTP port state changes on `nyc1` switches, invalid MD5 digest notifications on core routers `tr01.sfg` and `tr01.sea`, and PROCMGR-3 process delay-restarts on `legacy01.min`. Layer-2 host flapping was also present on `lf01.chr.aaa`, alongside intermittent LAG member updates and flow tracking sensor activations.",
+  "record_count": 1790,
+  "generated_at": "2026-01-24T09:42:44.908504+00:00"
+}

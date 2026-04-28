@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_046_056_20260123.json",
+  "summary": "A total of 250 network events were recorded over a 337-second window, reflecting a high-velocity stream dominated by LINEPROTO-5-UPDOWN interface state changes (approximately 58%) and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE notifications (approximately 22%). Activity is primarily concentrated at the lax1 and chc sites, with lf06.lax1 and lf02.chc identified as the most active sources reporting frequent transitions. The scale of impact spans 18 unique site identifiers across core, leaf, and access layers. Observable patterns include rapid line protocol state transitions on specific interfaces—notably Ethernet39 on lf02.chc and Ethernet8/9 on lf06.lax1—frequently occurring alongside Spanning Tree root guard activations. Significant activity is also present in the laa site involving Precision Time Protocol (PTP) state and parent changes, while recurring TCP-6-BADAUTH messages are noted from core routers in sfg and sea. Additionally, legacy01.min reports a sequence of process restarts and initialization events for the PhyIsland-FixedSystem agent.",
+  "record_count": 636,
+  "generated_at": "2026-01-24T09:44:11.350495+00:00"
+}

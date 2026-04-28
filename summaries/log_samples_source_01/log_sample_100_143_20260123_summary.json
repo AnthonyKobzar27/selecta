@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_100_143_20260123.json",
+  "summary": "347 network events recorded between 01:39 and 01:57 EST indicate a high-velocity stream of state transitions across the infrastructure. Activity is heavily dominated by LINEPROTO UPDOWN messages and SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events, which together represent approximately 80% of the total volume. Impact density is concentrated on core and leaf-router switches at the lax1, chc, and laa sites, specifically involving devices lf06.lax1, lf02.chc, and lf13.laa. The scale of impact extends to 28 unique network entities, with observable patterns of frequent interface state oscillations on Ethernet8, Ethernet9, Ethernet30, and Ethernet39. Additional data points include recurrent process initialization sequences on legacy01.min and persistent TCP-6-BADAUTH indicators on core routers in the sfg and sea locations.",
+  "record_count": 1901,
+  "generated_at": "2026-01-24T10:04:40.256644+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_192_284_20260123.json",
+  "summary": "A total of 242 network events were recorded over a 13-minute window, representing a high-velocity stream of state transitions and configuration updates. Dominant event types include line protocol status changes (68%) and spanning tree root guard notifications (21%), specifically the `LINEPROTO-5-UPDOWN` and `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` message types. Impact density is highest at the `lax1` and `chc` sites, with leaf-router `lf06.lax1` and core-switch `lf02.chc` acting as the most active entities due to frequent interface toggles. The scale of impact extends to 26 unique network devices across 15 geographical sites, spanning core, transit, and access roles. Observable patterns consist of repeated port state cycling on specific interfaces, BGP and PIM adjacency fluctuations on transit routers, and recurring PTP master-to-disabled transitions. High-density indicators also include process initializations at the `min` site and isolated instances of host flapping and BGP MD5 authentication failures across the core infrastructure.",
+  "record_count": 1068,
+  "generated_at": "2026-01-24T10:37:15.815515+00:00"
+}

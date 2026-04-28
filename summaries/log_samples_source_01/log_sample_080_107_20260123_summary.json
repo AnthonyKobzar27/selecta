@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_080_107_20260123.json",
+  "summary": "A total of 295 network events were recorded over a 29-minute window, characterized by high-velocity bursts and multiple state transitions per second. The activity is dominated by `LINEPROTO-5-UPDOWN` interface changes, which constitute approximately 76% of the log volume, followed by `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` (10%) and `PTP-6-PORT_STATE_CHANGE` (8%). The most active source is the leaf-router-switch `lf06.lax1`, which accounts for 24% of the total event density. In total, 46 unique devices across diverse roles—including core switches, leaf routers, and vpn-routers—are represented in the data. Observable patterns include frequent state cycling on specific interfaces such as Ethernet8 on `lf06.lax1` and Ethernet39 on `lf02.chc`, alongside recurring low-severity indicators such as `TCP-6-BADAUTH` digest warnings on core routers and `ETH-4-HOST_FLAPPING` alerts on the `lf01.chr.aaa` switch.",
+  "record_count": 3318,
+  "generated_at": "2026-01-24T09:57:12.932100+00:00"
+}

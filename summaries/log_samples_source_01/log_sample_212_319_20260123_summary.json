@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_212_319_20260123.json",
+  "summary": "A total of 272 network events were recorded over a 13-minute window, reflecting a high velocity of system state transitions. The data is dominated by `LINEPROTO-5-UPDOWN` interface status changes, which account for approximately 72% of all logged activity, followed by frequent `SPANTREE-6-ROOTGUARD_CONFIG_CHANGE` and `PTP-6-PORT_STATE_CHANGE` notifications. Telemetry is most densely concentrated around `lf06.lax1` (leaf-router-switch) and `lf02.chc` (core-switch), both of which exhibit repeated toggling of line protocols on specific interfaces. The scale of impact involves 28 unique network entities across several geographic sites, including `lax1`, `laa`, `chc`, and `nyc1`. Observable patterns include rapid sequences of ports moving between up and down states, triggering corresponding PTP master-to-disabled transitions and root guard re-enforcements. Additionally, the log contains low-frequency severity 3 indicators regarding process restart delays on `legacy01.min` and BGP MD5 digest mismatches at the `sfg` and `sea` core sites.",
+  "record_count": 1597,
+  "generated_at": "2026-01-24T10:44:19.179259+00:00"
+}

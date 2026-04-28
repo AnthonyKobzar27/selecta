@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_145_213_20260123.json",
+  "summary": "Logging systems recorded 340 events between 14:35:32 and 14:44:18 GMT, demonstrating a high-velocity stream of IKEv2 negotiation and interface state signaling. Approximately 78% of the volume consists of IKEv2 state machine traces and informational exchanges, with remaining activity distributed among LINEPROTO status changes (12%), SPANTREE root guard updates (6%), and hardware flow tracking activations. The vpn-router `cltrtr01.nbopry` (172.20.1.193) is the most active source, generating the highest density of session management traffic. This activity affects unique identifiers across 15 sites, including `tdc-nbopry`, `lax1`, `nyc1`, and `chc`, impacting various device roles from vpn-routers to core switches. Observable patterns include sequential interface state transitions on Ethernet ports across leaf and core switches—frequently followed by Root Guard configuration triggers—alongside recurring URL filtering cloud connection failure notifications on `sea-bp-fw02`, repeated process initializations for `PhyIsland-FixedSystem` on `legacy01.min`, and persistent temperature sensor read failures on the `swidf-a4.jrtc` end-user switch.",
+  "record_count": 3395,
+  "generated_at": "2026-01-24T10:21:35.389898+00:00"
+}

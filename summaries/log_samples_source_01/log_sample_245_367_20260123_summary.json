@@ -1,0 +1,6 @@
+{
+  "source_file": "data/log_samples_source_01/log_sample_245_367_20260123.json",
+  "summary": "Total event volume reached 200 entries over a 12-minute window, reflecting high-velocity activity characterized by frequent interface transitions. The dataset is dominated by LINEPROTO-5-UPDOWN state changes, which account for approximately 82% of all logs, followed by SPANTREE-6-ROOTGUARD_CONFIG_CHANGE events at 10%. Leaf-router-switch lf06.lax1 and core-switch lf02.chc are the most active sources, responsible for the highest density of reports. Across 24 unique network entities, observable patterns include rapid up/down cycling on specific interfaces, most notably Ethernet8 and 9 at site lax1 and Ethernet39 at site chc. These transitions are frequently interleaved with Spanning Tree configuration changes and PTP-6-PORT_STATE_CHANGE cycles at site ari. Technical indicators also reveal recurring TCP-6-BADAUTH MD5 digest mismatches on core routers tr01.sea and tr01.sfg, while site phi-boh recorded several severity 3 LINK-UPDOWN error messages amidst PIM-5 neighbor transitions.",
+  "record_count": 968,
+  "generated_at": "2026-01-24T10:54:44.532071+00:00"
+}
